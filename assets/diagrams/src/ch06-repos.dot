@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; m [label="Module library\n(versioned)"]; l [label="Landing zone\nrepository"]; s1 [class="focal", label="Solution\nrepositories"]; p [label="Pipelines"]; e [label="Environments"]; m -> l; m -> s1; l -> p; s1 -> p; p -> e;
+}

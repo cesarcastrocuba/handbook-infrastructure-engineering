@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Change merged"]; d [label="Development"]; t [label="Test"]; s [label="Staging"]; p [class="focal", label="Production"]; v [label="Values per\nenvironment"]; c -> d; d -> t; t -> s; s -> p; v -> d [style=dashed]; v -> p [style=dashed];
+}

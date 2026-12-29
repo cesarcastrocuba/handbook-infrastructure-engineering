@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [label="Inputs:\ntyped, validated,\nfew"]; m [class="focal", label="Module:\nsecure defaults,\nresources"]; o [label="Outputs:\nidentifiers, endpoints"]; t [label="Tests and\nexamples"]; v [label="Version and\nrelease notes"]; i -> m; m -> o; t -> m; m -> v;
+}

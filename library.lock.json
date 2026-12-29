@@ -16,6 +16,13 @@
       "status": "active",
       "url": "https://www.ansible.com/"
     },
+    "aws-account-factory-for-terraform": {
+      "category": "account-vending",
+      "licence": "Apache-2.0",
+      "name": "AWS Control Tower Account Factory for Terraform",
+      "status": "active",
+      "url": "https://docs.aws.amazon.com/controltower/latest/userguide/aft-overview.html"
+    },
     "aws-cdk": {
       "category": "infrastructure-code",
       "licence": "Apache-2.0",
@@ -43,6 +50,20 @@
       "name": "AWS Config",
       "status": "active",
       "url": "https://aws.amazon.com/config/"
+    },
+    "aws-control-tower": {
+      "category": "provider-landing-zone-services-and-accelerators",
+      "licence": "proprietary service",
+      "name": "AWS Control Tower",
+      "status": "active",
+      "url": "https://aws.amazon.com/controltower/"
+    },
+    "aws-secrets-manager": {
+      "category": "secrets",
+      "licence": "proprietary service",
+      "name": "AWS Secrets Manager",
+      "status": "active",
+      "url": "https://aws.amazon.com/secrets-manager/"
     },
     "aws-systems-manager-session-manager": {
       "category": "managed-sessions",
@@ -78,6 +99,20 @@
       "name": "Azure Container Registry",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/container-registry/"
+    },
+    "azure-key-vault": {
+      "category": "key-management",
+      "licence": "proprietary service",
+      "name": "Azure Key Vault",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/key-vault/"
+    },
+    "azure-landing-zones": {
+      "category": "provider-landing-zone-services-and-accelerators",
+      "licence": "MIT (reference code) / guidance",
+      "name": "Azure Landing Zones",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/"
     },
     "azure-resource-graph": {
       "category": "cloud-native-inventories",
@@ -219,6 +254,13 @@
       "status": "active",
       "url": "https://github.com/features/codespaces"
     },
+    "gitleaks": {
+      "category": "secret-scanning",
+      "licence": "MIT",
+      "name": "Gitleaks",
+      "status": "active",
+      "url": "https://gitleaks.io/"
+    },
     "google-artifact-registry": {
       "category": "container-registries",
       "licence": "proprietary service",
@@ -240,12 +282,26 @@
       "status": "active",
       "url": "https://cloud.google.com/cli"
     },
+    "google-cloud-foundation-fabric": {
+      "category": "provider-landing-zone-services-and-accelerators",
+      "licence": "Apache-2.0",
+      "name": "Google Cloud Foundation Fabric",
+      "status": "active",
+      "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric"
+    },
     "google-cloud-iap": {
       "category": "managed-sessions",
       "licence": "proprietary service",
       "name": "Google Cloud Identity-Aware Proxy",
       "status": "active",
       "url": "https://cloud.google.com/iap"
+    },
+    "google-secret-manager": {
+      "category": "secrets",
+      "licence": "proprietary service",
+      "name": "Secret Manager",
+      "status": "active",
+      "url": "https://cloud.google.com/secret-manager"
     },
     "grype": {
       "category": "image-scanners",
@@ -274,6 +330,13 @@
       "name": "HashiCorp Boundary",
       "status": "active",
       "url": "https://www.boundaryproject.io/"
+    },
+    "hashicorp-vault": {
+      "category": "secrets",
+      "licence": "BUSL-1.1; enterprise editions are commercial",
+      "name": "HashiCorp Vault",
+      "status": "active",
+      "url": "https://developer.hashicorp.com/vault"
     },
     "k9s": {
       "category": "kubernetes-clients",
@@ -337,6 +400,20 @@
       "name": "OCI CLI",
       "status": "active",
       "url": "https://docs.oracle.com/iaas/Content/API/Concepts/cliconcepts.htm"
+    },
+    "oci-landing-zones": {
+      "category": "provider-landing-zone-services-and-accelerators",
+      "licence": "UPL-1.0",
+      "name": "OCI Landing Zones",
+      "status": "active",
+      "url": "https://github.com/oci-landing-zones"
+    },
+    "openbao": {
+      "category": "secrets",
+      "licence": "MPL-2.0",
+      "name": "OpenBao",
+      "status": "active",
+      "url": "https://openbao.org/"
     },
     "openshift-virtualization": {
       "category": "virtual-machines-on-kubernetes",
@@ -408,6 +485,13 @@
       "status": "active",
       "url": "https://www.suse.com/products/server/"
     },
+    "sops": {
+      "category": "encrypted-files",
+      "licence": "MPL-2.0",
+      "name": "SOPS",
+      "status": "active",
+      "url": "https://getsops.io/"
+    },
     "syft": {
       "category": "image-scanners",
       "licence": "Apache-2.0",
@@ -436,12 +520,40 @@
       "status": "active",
       "url": "https://developer.hashicorp.com/terraform"
     },
+    "terraform-docs": {
+      "category": "infrastructure-code-documentation",
+      "licence": "MIT",
+      "name": "terraform-docs",
+      "status": "active",
+      "url": "https://terraform-docs.io/"
+    },
+    "terragrunt": {
+      "category": "infrastructure-code-orchestration",
+      "licence": "MIT",
+      "name": "Terragrunt",
+      "status": "active",
+      "url": "https://terragrunt.gruntwork.io/"
+    },
+    "terramate": {
+      "category": "infrastructure-code-orchestration",
+      "licence": "MPL-2.0 and commercial",
+      "name": "Terramate",
+      "status": "active",
+      "url": "https://terramate.io/"
+    },
     "trivy": {
       "category": "image-scanners",
       "licence": "Apache-2.0",
       "name": "Trivy",
       "status": "active",
       "url": "https://trivy.dev/"
+    },
+    "trufflehog": {
+      "category": "secret-scanning",
+      "licence": "AGPL-3.0",
+      "name": "TruffleHog",
+      "status": "active",
+      "url": "https://trufflesecurity.com/trufflehog"
     },
     "ubuntu": {
       "category": "enterprise-linux-distributions",
@@ -916,6 +1028,14 @@
     }
   },
   "terms": {
+    "account-vending": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The creation of new cloud accounts from a request through an automated pipeline, with guardrails inherited.",
+      "source": "book:ECS:16.5.1",
+      "term": "Account vending"
+    },
     "agent-sandbox": {
       "areas": [
         "ai",
@@ -1257,6 +1377,15 @@
       "definition": "A separate domain, with its own identity and network, where clean copies are kept and services can be rebuilt after an attack.",
       "source": "book:ECS:19.3.3",
       "term": "Isolated recovery environment"
+    },
+    "landing-zone": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
+      "source": "book:ECS:16.1.1",
+      "term": "Landing zone"
     },
     "latency-budget": {
       "areas": [
