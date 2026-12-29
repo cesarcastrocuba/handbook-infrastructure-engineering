@@ -522,12 +522,12 @@ suggested raising pod memory limits.
 | :--- | :--- | :--- |
 | 0 h | 18 node reboots in 24 hours, all in one pool | Node events |
 | 0.5 h | Assistant suggests pod memory limits | Assistant summary |
-| 1 h | Only nodes on the new weekly image fail; old-image nodes stable | Comparison by image label |
+| 1 h | Only nodes on the new node image fail; old-image nodes stable | Comparison by image label |
 | 2 h | Kernel logs show memory held by a kernel module of the security agent | Kernel journal via collectors |
 | 3 h | Agent version changed in the new image; known issue with the new kernel | Change timeline, vendor notes |
 
 **Decisions.** The engineer compared failing and stable nodes rather than following the first
-suggestion. Every failing node ran the new weekly image with a new kernel and a new security agent
+suggestion. Every failing node ran the new node image with a new kernel and a new security agent
 version. The team rolled the pool back to the previous image.
 
 ![Figure 19.6 — From symptom to cause: comparison by image found what the summary missed](../../assets/diagrams/rendered/ch19-restart.png){#fig-19-6 width="51%"}

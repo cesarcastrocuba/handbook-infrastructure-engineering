@@ -646,9 +646,9 @@
       "styled_source_sha256": "afb578305cab943c73c1f84e0ecc8386d8637ce9e82ff8f401709cb20a427ca3"
     },
     "ch22-patch": {
-      "png_sha256": "b48bb81c1eb64aaee107c86d3bc1a66907d2bff24de57169deb02a17b6e8b9e9",
-      "source_sha256": "3a9bf52d042ed7f8a731426ef6ecb64ca3d0f3ab78cd24dc2b43d5075210d089",
-      "styled_source_sha256": "a5788ebe223290058fc639c864885d5cdb70e72b2661f1167d220c14c0f056d9"
+      "png_sha256": "0e479626b03eab6ea2755b5866622c15eb4a2e2ae6835b51c9ad4c12a583f3fb",
+      "source_sha256": "b23d30dd6128ec66987427fb615eb558df5614b8a4dc2f5715acfa754252cefd",
+      "styled_source_sha256": "fa173900f9df2b4eceb2d1afcd16dbbabd58a8d22dcd64ced5e1a1a7aa18761b"
     },
     "ch22-secrets": {
       "png_sha256": "4f807f8726e75aeab33531cf9a7a00bdcba4818ded2e7aa4540ad49f109fc5d0",
