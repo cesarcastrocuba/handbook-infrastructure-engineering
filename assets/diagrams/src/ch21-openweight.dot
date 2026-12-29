@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; g [label="Model gateway"]; s [class="focal", label="Serving engine on\n4 accelerator nodes"]; f [label="Fallback: catalogue\nmodel"]; o [label="Regional object\nstorage"]; c [label="Node cache"]; h [label="Public model hub"]; g -> s; g -> f; o -> c; c -> s; h -> s [style=dashed, label="first version"];
+}

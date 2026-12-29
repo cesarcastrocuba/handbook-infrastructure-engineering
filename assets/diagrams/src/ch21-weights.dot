@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Approved model\nsource"]; r [label="Internal model\nregistry: versions,\nlicences, checksums"]; o [class="focal", label="Regional object\nstorage"]; n [label="Node cache\nor local disk"]; p [label="Serving pods"]; s -> r; r -> o; o -> n; n -> p;
+}

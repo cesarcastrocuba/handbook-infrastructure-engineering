@@ -1,5 +1,5 @@
 {
-  "commit": "87564e9ab5034de336ee1c6b115feb90c170f508",
+  "commit": "63916d575e7e126b6cdcb63ac93009ca05dd8d23",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -772,6 +772,13 @@
       "status": "active",
       "url": "https://kics.io/"
     },
+    "kserve": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "KServe",
+      "status": "active",
+      "url": "https://kserve.github.io/website/"
+    },
     "kubectl": {
       "category": "kubernetes-clients",
       "licence": "Apache-2.0",
@@ -800,6 +807,13 @@
       "status": "active",
       "url": "https://kubevirt.io/"
     },
+    "kueue": {
+      "category": "batch-scheduling",
+      "licence": "Apache-2.0",
+      "name": "Kueue",
+      "status": "active",
+      "url": "https://kueue.sigs.k8s.io/"
+    },
     "kyverno": {
       "category": "kubernetes-admission-policies",
       "licence": "Apache-2.0",
@@ -820,6 +834,13 @@
       "name": "LibreNMS",
       "status": "active",
       "url": "https://www.librenms.org/"
+    },
+    "llm-d": {
+      "category": "model-serving",
+      "licence": "Apache-2.0",
+      "name": "llm-d",
+      "status": "active",
+      "url": "https://llm-d.ai/"
     },
     "longhorn": {
       "category": "kubernetes-storage",
@@ -890,6 +911,13 @@
       "name": "Nutanix AHV",
       "status": "active",
       "url": "https://www.nutanix.com/products/ahv"
+    },
+    "nvidia-gpu-operator": {
+      "category": "accelerator-operators",
+      "licence": "Apache-2.0",
+      "name": "NVIDIA GPU Operator",
+      "status": "active",
+      "url": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/index.html"
     },
     "oci-cli": {
       "category": "cloud-command-lines",
@@ -1073,6 +1101,13 @@
       "status": "active",
       "url": "https://secrets-store-csi-driver.sigs.k8s.io/"
     },
+    "sglang": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "SGLang",
+      "status": "active",
+      "url": "https://docs.sglang.ai/"
+    },
     "sles": {
       "category": "enterprise-linux-distributions",
       "licence": "proprietary subscription",
@@ -1240,6 +1275,13 @@
       "name": "Velero",
       "status": "active",
       "url": "https://velero.io/"
+    },
+    "vllm": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "vLLM",
+      "status": "active",
+      "url": "https://docs.vllm.ai/"
     },
     "vmware-vsphere": {
       "category": "commercial-virtualization-platforms",
@@ -2333,6 +2375,15 @@
       "definition": "The practice of replacing servers and containers with new ones built from updated images instead of changing them in place.",
       "source": "book:INE:1.4.5",
       "term": "Immutable infrastructure"
+    },
+    "inference": {
+      "areas": [
+        "ai",
+        "cloud-infrastructure"
+      ],
+      "definition": "Running a trained model to produce outputs for users or systems.",
+      "source": "book:ECS:22.1.3",
+      "term": "Inference"
     },
     "infrastructure-as-code": {
       "areas": [

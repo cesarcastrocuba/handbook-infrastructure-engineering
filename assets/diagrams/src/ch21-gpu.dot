@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; h [label="Accelerator\nhardware"]; d [label="Kernel driver"]; t [label="Container toolkit"]; p [class="focal", label="Device plugin or\nresource driver"]; o [label="Operator manages\nall layers"]; s [label="Scheduler sees\naccelerators"]; h -> d; d -> t; t -> p; p -> s; o -> d; o -> p;
+}

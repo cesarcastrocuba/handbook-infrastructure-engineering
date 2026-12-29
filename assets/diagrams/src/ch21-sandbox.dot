@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Containers:\nshared kernel"]; u [label="User-space kernels:\nsystem calls\nintercepted"]; m [class="focal", label="MicroVMs: own\nkernel per sandbox"]; v [label="Full virtual\nmachines"]; c -> u; u -> m; m -> v;
+}

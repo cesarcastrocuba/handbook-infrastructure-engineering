@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Steady serving:\ncommitted capacity"]; p [label="Peaks:\non-demand"]; b [class="focal", label="Batch training\nand jobs: spot\nwith checkpoints"]; q [label="Quotas requested\nweeks ahead"]; r [label="Quarterly review"]; s -> r; p -> r; b -> r; q -> r;
+}
