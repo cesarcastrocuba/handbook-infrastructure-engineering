@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; u [label="Clients: kubectl,\npipelines, agents"]; a [class="focal", label="API server"]; e [label="etcd"]; s [label="Scheduler"]; c [label="Controller\nmanager"]; k [label="Kubelets\non nodes"]; u -> a; a -> e; s -> a; c -> a; k -> a;
+}

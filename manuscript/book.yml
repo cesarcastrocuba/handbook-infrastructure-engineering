@@ -13,6 +13,7 @@ chapters:
   - chapters/ch07-configuration-management-and-image-pipelines.qmd
   - chapters/ch08-testing-infrastructure-code.qmd
   - chapters/ch09-gitops-for-infrastructure.qmd
+  - chapters/ch10-kubernetes-internals.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

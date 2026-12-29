@@ -9,6 +9,13 @@
       "status": "active",
       "url": "https://aws.amazon.com/ecr/"
     },
+    "amazon-eks": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Amazon EKS",
+      "status": "active",
+      "url": "https://aws.amazon.com/eks/"
+    },
     "ansible": {
       "category": "fleet-gitops-and-configuration",
       "licence": "GPL-3.0",
@@ -128,6 +135,13 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/key-vault/"
     },
+    "azure-kubernetes-service": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Azure Kubernetes Service",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/aks/"
+    },
     "azure-landing-zones": {
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "MIT (reference code) / guidance",
@@ -239,6 +253,20 @@
       "name": "Conftest",
       "status": "active",
       "url": "https://www.conftest.dev/"
+    },
+    "containerd": {
+      "category": "container-runtimes",
+      "licence": "Apache-2.0",
+      "name": "containerd",
+      "status": "active",
+      "url": "https://containerd.io/"
+    },
+    "cri-o": {
+      "category": "container-runtimes",
+      "licence": "Apache-2.0",
+      "name": "CRI-O",
+      "status": "active",
+      "url": "https://cri-o.io/"
     },
     "crossplane": {
       "category": "infrastructure-code",
@@ -372,6 +400,13 @@
       "name": "Google Cloud Identity-Aware Proxy",
       "status": "active",
       "url": "https://cloud.google.com/iap"
+    },
+    "google-kubernetes-engine": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Google Kubernetes Engine",
+      "status": "active",
+      "url": "https://cloud.google.com/kubernetes-engine"
     },
     "google-secret-manager": {
       "category": "secrets",
@@ -547,6 +582,13 @@
       "name": "OpenTofu",
       "status": "active",
       "url": "https://opentofu.org/"
+    },
+    "oracle-kubernetes-engine": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Oracle Kubernetes Engine",
+      "status": "active",
+      "url": "https://www.oracle.com/cloud/cloud-native/kubernetes-engine/"
     },
     "packer": {
       "category": "image-build-tools",
@@ -807,6 +849,14 @@
       "label": "ebpf.io",
       "title": "What is eBPF?",
       "url": "https://ebpf.io/what-is-ebpf/",
+      "year": 2026
+    },
+    "etcd-documentation": {
+      "citation": "etcd project (CNCF). *etcd documentation*. Consulted December 2026.",
+      "kind": "web",
+      "label": "etcd documentation",
+      "title": "etcd documentation",
+      "url": "https://etcd.io/docs/",
       "year": 2026
     },
     "eu-directive-2022-2555": {
@@ -1301,6 +1351,14 @@
       "definition": "A distributed set of edge caches that serve content to users from locations close to them (CDN).",
       "source": "book:CNA:13.3.1",
       "term": "Content delivery network"
+    },
+    "control-plane": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The management functions of a platform that create, change and monitor resources, as distinct from the resources that run workloads.",
+      "source": "book:ECS:7.4.3",
+      "term": "Control plane"
     },
     "cut-over": {
       "areas": [
