@@ -16,6 +16,20 @@
       "status": "active",
       "url": "https://www.ansible.com/"
     },
+    "argo-cd": {
+      "category": "gitops",
+      "licence": "Apache-2.0",
+      "name": "Argo CD",
+      "status": "active",
+      "url": "https://argo-cd.readthedocs.io/"
+    },
+    "atlantis": {
+      "category": "infrastructure-code-run-controllers",
+      "licence": "Apache-2.0",
+      "name": "Atlantis",
+      "status": "active",
+      "url": "https://www.runatlantis.io/"
+    },
     "aws-account-factory-for-terraform": {
       "category": "account-vending",
       "licence": "Apache-2.0",
@@ -303,6 +317,13 @@
       "status": "active",
       "url": "https://www.flatcar.org/"
     },
+    "flux": {
+      "category": "fleet-gitops-and-configuration",
+      "licence": "Apache-2.0",
+      "name": "Flux",
+      "status": "active",
+      "url": "https://fluxcd.io/"
+    },
     "github-codespaces": {
       "category": "development-environments",
       "licence": "proprietary service",
@@ -393,6 +414,13 @@
       "name": "HashiCorp Vault",
       "status": "active",
       "url": "https://developer.hashicorp.com/vault"
+    },
+    "hcp-terraform": {
+      "category": "infrastructure-code-run-controllers",
+      "licence": "proprietary service",
+      "name": "HCP Terraform",
+      "status": "active",
+      "url": "https://www.hashicorp.com/products/terraform"
     },
     "k9s": {
       "category": "kubernetes-clients",
@@ -485,6 +513,13 @@
       "status": "active",
       "url": "https://open-policy-agent.github.io/gatekeeper/"
     },
+    "open-cluster-management": {
+      "category": "kubernetes-fleet",
+      "licence": "Apache-2.0",
+      "name": "Open Cluster Management",
+      "status": "active",
+      "url": "https://open-cluster-management.io/"
+    },
     "open-policy-agent": {
       "category": "open-source-policy-engines-for-guardrails",
       "licence": "Apache-2.0",
@@ -541,6 +576,13 @@
       "status": "active",
       "url": "https://www.puppet.com/"
     },
+    "rancher-fleet": {
+      "category": "fleet-gitops-and-configuration",
+      "licence": "Apache-2.0",
+      "name": "Fleet",
+      "status": "active",
+      "url": "https://fleet.rancher.io/"
+    },
     "red-hat-hardened-images": {
       "category": "hardened-and-minimal-container-images",
       "licence": "proprietary (Project Hummingbird)",
@@ -575,6 +617,13 @@
       "name": "SOPS",
       "status": "active",
       "url": "https://getsops.io/"
+    },
+    "spacelift": {
+      "category": "infrastructure-code-run-controllers",
+      "licence": "proprietary service",
+      "name": "Spacelift",
+      "status": "active",
+      "url": "https://spacelift.io/"
     },
     "syft": {
       "category": "image-scanners",
@@ -1003,6 +1052,14 @@
       "url": "https://github.com/opencontainers/image-spec",
       "year": 2024
     },
+    "opengitops-principles": {
+      "citation": "OpenGitOps (CNCF GitOps Working Group). *GitOps Principles*, version 1.0.0. 2021.",
+      "kind": "framework",
+      "label": "OpenGitOps",
+      "title": "GitOps Principles",
+      "url": "https://opengitops.dev/",
+      "year": 2021
+    },
     "opentelemetry-specification": {
       "aliases": [
         "OpenTelemetry"
@@ -1400,6 +1457,14 @@
       "source": "book:CNA:12.3.2",
       "term": "Gateway API"
     },
+    "gitops": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "An operating model in which systems are declared in Git and software agents continuously reconcile them to match.",
+      "source": "book:INE:9.1.1",
+      "term": "GitOps"
+    },
     "golden-image": {
       "areas": [
         "cloud-infrastructure"
@@ -1614,6 +1679,15 @@
       "source": "book:ECS:12.3.4",
       "term": "Private endpoint"
     },
+    "progressive-delivery": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "Releasing a change to a small share of users or capacity first and widening it as checks pass.",
+      "source": "book:INE:9.3.4",
+      "term": "Progressive delivery"
+    },
     "rate-limiting": {
       "areas": [
         "networking",
@@ -1622,6 +1696,14 @@
       "definition": "The restriction of the number of requests a client, consumer or source can make in a period.",
       "source": "book:CNA:12.5.1",
       "term": "Rate limiting"
+    },
+    "reconciliation-loop": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The repeated comparison of desired and actual state, followed by actions that remove the differences.",
+      "source": "book:INE:9.1.2",
+      "term": "Reconciliation loop"
     },
     "recovery-time-objective": {
       "areas": [

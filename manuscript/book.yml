@@ -12,6 +12,7 @@ chapters:
   - chapters/ch06-modules-environments-and-repositories.qmd
   - chapters/ch07-configuration-management-and-image-pipelines.qmd
   - chapters/ch08-testing-infrastructure-code.qmd
+  - chapters/ch09-gitops-for-infrastructure.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

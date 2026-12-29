@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [label="Incident"]; f [label="Fast pull request\nwith one reviewer"]; b [label="Break-glass:\npause agent,\nchange directly"]; r [class="focal", label="Change written\nback to Git"]; u [label="Agent resumed"]; v [label="Review after\nincident"]; i -> f; i -> b; b -> r; f -> r; r -> u; u -> v;
+}

@@ -72,6 +72,11 @@
       "title": "14. Observability, Reliability and SRE",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_ch_14"
     },
+    "SA:15": {
+      "number": "15",
+      "title": "15. Deployment and Operations",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_ch_15"
+    },
     "SEC:11": {
       "number": "11",
       "title": "11. Network Security Architecture",
@@ -96,6 +101,11 @@
       "number": "13",
       "title": "13. Build Integrity and Provenance",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch13-build-integrity-and-provenance.html#sec-build-integrity-provenance"
+    },
+    "SSD:15": {
+      "number": "15",
+      "title": "15. Securing the CI/CD System",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch15-securing-the-ci-cd-system.html#sec-securing-cicd"
     },
     "SSD:16": {
       "number": "16",

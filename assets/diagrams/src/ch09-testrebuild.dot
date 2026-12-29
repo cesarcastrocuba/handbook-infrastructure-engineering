@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; v [label="Vault: code,\nimages, backups"]; b [label="Bootstrap\npipeline"]; c [label="Account, network,\ncluster"]; g [class="focal", label="GitOps agent\nsyncs workloads"]; d [label="Masked data\nrestored"]; x [label="Image pulled from\nproduction registry"]; v -> b; b -> c; c -> g; g -> d; g -> x [style=dashed];
+}
