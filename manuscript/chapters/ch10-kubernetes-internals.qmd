@@ -131,7 +131,7 @@ their limits.
 ### 10.2.1 etcd
 
 **Definition.** etcd is the distributed key-value store that holds all Kubernetes objects, kept
-consistent by the Raft consensus protocol, as its [documentation]{source=etcd-documentation}
+consistent by the Raft consensus protocol, as the [etcd documentation]{source=etcd-documentation}
 describes.
 
 **Purpose.** It is the cluster's single source of truth.
