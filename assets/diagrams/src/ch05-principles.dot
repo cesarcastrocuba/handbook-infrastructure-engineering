@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; g [class="focal", label="Good\ninfrastructure\ncode"]; e [label="Explicit over\nclever"]; s [label="Small changes,\nsmall stacks"]; t [label="Tested before\napply"]; r [label="Reproducible:\npinned versions"]; d [label="Disposable:\nrebuildable"]; g -> e; g -> s; g -> t; g -> r; g -> d;
+}

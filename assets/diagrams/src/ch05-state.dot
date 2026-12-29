@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Code:\nwhat should exist"]; s [class="focal", label="State:\nwhat the tool\nmanages"]; r [label="Reality:\nwhat exists in\nthe provider"]; p [label="Plan:\ndifferences"]; c -> p; s -> p; r -> p;
+}

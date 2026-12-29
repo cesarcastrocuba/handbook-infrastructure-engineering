@@ -16,12 +16,26 @@
       "status": "active",
       "url": "https://www.ansible.com/"
     },
+    "aws-cdk": {
+      "category": "infrastructure-code",
+      "licence": "Apache-2.0",
+      "name": "AWS CDK",
+      "status": "active",
+      "url": "https://aws.amazon.com/cdk/"
+    },
     "aws-cli": {
       "category": "cloud-command-lines",
       "licence": "Apache-2.0",
       "name": "AWS CLI",
       "status": "active",
       "url": "https://aws.amazon.com/cli/"
+    },
+    "aws-cloudformation": {
+      "category": "infrastructure-code",
+      "licence": "proprietary service",
+      "name": "AWS CloudFormation",
+      "status": "active",
+      "url": "https://aws.amazon.com/cloudformation/"
     },
     "aws-config": {
       "category": "cloud-native-inventories",
@@ -43,6 +57,13 @@
       "name": "Azure Bastion",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/bastion/"
+    },
+    "azure-bicep": {
+      "category": "infrastructure-code",
+      "licence": "MIT",
+      "name": "Azure Bicep",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/azure-resource-manager/bicep/"
     },
     "azure-cli": {
       "category": "cloud-command-lines",
@@ -113,6 +134,13 @@
       "name": "Coder",
       "status": "active",
       "url": "https://coder.com/"
+    },
+    "crossplane": {
+      "category": "infrastructure-code",
+      "licence": "Apache-2.0",
+      "name": "Crossplane",
+      "status": "active",
+      "url": "https://www.crossplane.io/"
     },
     "daytona": {
       "category": "agent-sandbox",
@@ -1009,6 +1037,14 @@
       "source": "book:CNA:18.3.1",
       "term": "Data transfer charge"
     },
+    "declarative-infrastructure-code": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Infrastructure code that describes the desired end state of resources and leaves the tool to work out the changes needed to reach it.",
+      "source": "book:INE:5.1.1",
+      "term": "Declarative infrastructure code"
+    },
     "decommissioning": {
       "areas": [
         "cloud-infrastructure"
@@ -1032,6 +1068,15 @@
       "definition": "Diagrams described in text files that tools render, kept in version control.",
       "source": "book:CNA:22.2.1",
       "term": "Diagrams as code"
+    },
+    "drift": {
+      "areas": [
+        "ai",
+        "data"
+      ],
+      "definition": "A gradual change in data, behaviour or context that makes an earlier evaluation less valid.",
+      "source": "book:AIG:13.1.4",
+      "term": "Drift"
     },
     "east-west-traffic": {
       "areas": [
@@ -1138,6 +1183,15 @@
       "source": "book:ECS:7.1.4",
       "term": "Hypervisor"
     },
+    "idempotence": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The property of an operation that gives the same result whether it runs once or many times.",
+      "source": "book:INE:5.1.3",
+      "term": "Idempotence"
+    },
     "image-based-operating-system": {
       "areas": [
         "cloud-infrastructure"
@@ -1178,6 +1232,22 @@
       "definition": "The discipline of building, running and changing compute, storage, networks and platforms through repeatable, tested methods.",
       "source": "book:INE:1.1.1",
       "term": "Infrastructure engineering"
+    },
+    "infrastructure-module": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A reusable package of infrastructure resources with defined inputs and outputs.",
+      "source": "book:INE:5.4.2",
+      "term": "Infrastructure module"
+    },
+    "infrastructure-state": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The record a declarative infrastructure tool keeps of the resources it manages and their last known properties.",
+      "source": "book:INE:5.2.1",
+      "term": "Infrastructure state"
     },
     "isolated-recovery-environment": {
       "areas": [

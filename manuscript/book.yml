@@ -8,6 +8,7 @@ chapters:
   - chapters/ch02-linux-and-cloud-administration.qmd
   - chapters/ch03-base-images-for-servers-and-containers.qmd
   - chapters/ch04-virtualization-in-practice.qmd
+  - chapters/ch05-infrastructure-as-code-foundations.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

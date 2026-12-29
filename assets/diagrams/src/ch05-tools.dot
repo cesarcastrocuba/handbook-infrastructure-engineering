@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; t [class="focal", label="Infrastructure\ncode tools"]; m [label="Multi-provider,\nconfiguration\nlanguage"]; g [label="Multi-provider,\nprogramming\nlanguages"]; n [label="Provider-native\ntemplates"]; k [label="Kubernetes-based\ncontrol planes"]; t -> m; t -> g; t -> n; t -> k;
+}
