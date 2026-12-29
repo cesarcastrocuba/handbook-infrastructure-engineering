@@ -203,7 +203,7 @@ repositories.
 | :--- | :--- | :--- |
 | Cluster GitOps agents | [Argo CD]{product=argo-cd}, [Flux]{product=flux} | Interface, multi-cluster model and extensions |
 | Infrastructure code run controllers | [Atlantis]{product=atlantis}, [HCP Terraform]{product=hcp-terraform}, [Spacelift]{product=spacelift} | Hosting, policies, supported tools and licence |
-| Fleet distribution | [Rancher Fleet]{product=rancher-fleet}, [Open Cluster Management]{product=open-cluster-management} | Scale, targeting and edge support |
+| Fleet distribution | Rancher [Fleet]{product=rancher-fleet}, [Open Cluster Management]{product=open-cluster-management} | Scale, targeting and edge support |
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
