@@ -1,5 +1,5 @@
 {
-  "commit": "57b6aefb5e6c995af8668c4d1d787cbc461a47b6",
+  "commit": "fa72bc58ae90cec3b984e7eb06134082f18c639e",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -442,6 +442,13 @@
       "name": "Debian",
       "status": "active",
       "url": "https://www.debian.org/"
+    },
+    "dependabot": {
+      "category": "dependency-updates",
+      "licence": "Commercial (included in GitHub)",
+      "name": "Dependabot",
+      "status": "active",
+      "url": "https://docs.github.com/en/code-security/dependabot"
     },
     "dev-containers": {
       "category": "development-environments",
@@ -1079,6 +1086,13 @@
       "name": "Red Hat Hardened Images",
       "status": "active",
       "url": "https://www.redhat.com/en/blog/red-hat-hardened-images"
+    },
+    "renovate": {
+      "category": "dependency-updates",
+      "licence": "AGPL-3.0",
+      "name": "Renovate",
+      "status": "active",
+      "url": "https://docs.renovatebot.com/"
     },
     "rhel": {
       "category": "enterprise-linux-distributions",

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; v [label="Version currency:\ntools, providers,\nmodules"]; d [label="Drift rate"]; f [class="focal", label="Policy findings\nand exceptions"]; u [label="Unused modules\nand old versions"]; r [label="Quarterly health\nreview"]; v -> r; d -> r; f -> r; u -> r;
+}

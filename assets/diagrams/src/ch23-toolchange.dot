@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; e [label="Event: new major\nversion or licence\nchange"]; i [label="Inventory: where\nthe tool is used"]; o [class="focal", label="Options: stay,\nupgrade, switch"]; d [label="Decision record"]; s [label="Staged move with\ntests and pins"]; e -> i; i -> o; o -> d; d -> s;
+}

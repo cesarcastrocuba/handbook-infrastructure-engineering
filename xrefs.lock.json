@@ -185,6 +185,11 @@
       "number": "19",
       "title": "19. Performance and Concurrency by Design",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch19-performance-concurrency.html#sec-performance-concurrency"
+    },
+    "SW:23": {
+      "number": "23",
+      "title": "23. Evolving Architecture and Technical Debt",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-evolving-architecture"
     }
   }
 }
