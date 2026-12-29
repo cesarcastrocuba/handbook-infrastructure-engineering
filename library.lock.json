@@ -1,5 +1,5 @@
 {
-  "commit": "ec45a65778c3d4dc9ba520a6e0fa6cbca9c7a388",
+  "commit": "aaa2d0306ca7405f3f3ea0ac2afc127f7c9d7141",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-ecr": {
@@ -100,12 +100,26 @@
       "status": "active",
       "url": "https://www.chef.io/"
     },
+    "cloud-hypervisor": {
+      "category": "microvm",
+      "licence": "Apache-2.0 or BSD-3-Clause",
+      "name": "Cloud Hypervisor",
+      "status": "active",
+      "url": "https://www.cloudhypervisor.org/"
+    },
     "coder": {
       "category": "development-environments",
       "licence": "AGPL-3.0 and commercial",
       "name": "Coder",
       "status": "active",
       "url": "https://coder.com/"
+    },
+    "daytona": {
+      "category": "agent-sandbox",
+      "licence": "AGPL-3.0; hosted service commercial",
+      "name": "Daytona",
+      "status": "active",
+      "url": "https://www.daytona.io/"
     },
     "debian": {
       "category": "enterprise-linux-distributions",
@@ -135,12 +149,33 @@
       "status": "active",
       "url": "https://www.docker.com/products/hardened-images/"
     },
+    "docker-sandboxes": {
+      "category": "agent-sandbox",
+      "licence": "proprietary",
+      "name": "Docker Sandboxes",
+      "status": "active",
+      "url": "https://docs.docker.com/ai/sandboxes/"
+    },
+    "e2b": {
+      "category": "agent-sandbox",
+      "licence": "Apache-2.0; hosted service commercial",
+      "name": "E2B",
+      "status": "active",
+      "url": "https://e2b.dev/"
+    },
     "fedora-coreos": {
       "category": "container-optimized-hosts",
       "licence": "open source (various)",
       "name": "Fedora CoreOS",
       "status": "active",
       "url": "https://fedoraproject.org/coreos/"
+    },
+    "firecracker": {
+      "category": "microvm",
+      "licence": "Apache-2.0",
+      "name": "Firecracker",
+      "status": "active",
+      "url": "https://firecracker-microvm.github.io/"
     },
     "flatcar-container-linux": {
       "category": "container-optimized-hosts",
@@ -191,6 +226,13 @@
       "status": "active",
       "url": "https://github.com/anchore/grype"
     },
+    "gvisor": {
+      "category": "sandboxed-runtime",
+      "licence": "Apache-2.0",
+      "name": "gVisor",
+      "status": "active",
+      "url": "https://gvisor.dev/"
+    },
     "harbor": {
       "category": "container-registries",
       "licence": "Apache-2.0",
@@ -212,12 +254,26 @@
       "status": "active",
       "url": "https://k9scli.io/"
     },
+    "kata-containers": {
+      "category": "sandboxed-runtime",
+      "licence": "Apache-2.0",
+      "name": "Kata Containers",
+      "status": "active",
+      "url": "https://katacontainers.io/"
+    },
     "kubectl": {
       "category": "kubernetes-clients",
       "licence": "Apache-2.0",
       "name": "kubectl",
       "status": "active",
       "url": "https://kubernetes.io/docs/reference/kubectl/"
+    },
+    "kubevirt": {
+      "category": "virtual-machines-on-kubernetes",
+      "licence": "Apache-2.0",
+      "name": "KubeVirt",
+      "status": "active",
+      "url": "https://kubevirt.io/"
     },
     "lens": {
       "category": "kubernetes-clients",
@@ -226,12 +282,40 @@
       "status": "active",
       "url": "https://k8slens.dev/"
     },
+    "microsoft-hyper-v": {
+      "category": "commercial-virtualization-platforms",
+      "licence": "proprietary",
+      "name": "Microsoft Hyper-V",
+      "status": "active",
+      "url": "https://learn.microsoft.com/windows-server/virtualization/hyper-v/"
+    },
+    "modal-sandboxes": {
+      "category": "agent-sandbox",
+      "licence": "proprietary service",
+      "name": "Modal Sandboxes",
+      "status": "active",
+      "url": "https://modal.com/docs/guide/sandbox"
+    },
+    "nutanix-ahv": {
+      "category": "commercial-virtualization-platforms",
+      "licence": "proprietary",
+      "name": "Nutanix AHV",
+      "status": "active",
+      "url": "https://www.nutanix.com/products/ahv"
+    },
     "oci-cli": {
       "category": "cloud-command-lines",
       "licence": "UPL-1.0 or Apache-2.0",
       "name": "OCI CLI",
       "status": "active",
       "url": "https://docs.oracle.com/iaas/Content/API/Concepts/cliconcepts.htm"
+    },
+    "openshift-virtualization": {
+      "category": "virtual-machines-on-kubernetes",
+      "licence": "proprietary subscription",
+      "name": "Red Hat OpenShift Virtualization",
+      "status": "active",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization"
     },
     "opentofu": {
       "category": "infrastructure-code",
@@ -246,6 +330,13 @@
       "name": "Packer",
       "status": "active",
       "url": "https://www.packer.io/"
+    },
+    "proxmox-ve": {
+      "category": "open-source-virtualization",
+      "licence": "AGPL-3.0",
+      "name": "Proxmox Virtual Environment",
+      "status": "active",
+      "url": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview"
     },
     "pulumi": {
       "category": "infrastructure-code",
@@ -331,16 +422,38 @@
       "status": "active",
       "url": "https://ubuntu.com/"
     },
+    "vmware-vsphere": {
+      "category": "commercial-virtualization-platforms",
+      "licence": "proprietary",
+      "name": "VMware vSphere",
+      "status": "active",
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vsphere"
+    },
     "wolfi": {
       "category": "open-source-minimal-images",
       "licence": "Apache-2.0",
       "name": "Wolfi",
       "status": "active",
       "url": "https://github.com/wolfi-dev"
+    },
+    "xcp-ng": {
+      "category": "open-source-virtualization",
+      "licence": "GPL-2.0",
+      "name": "XCP-ng",
+      "status": "active",
+      "url": "https://xcp-ng.org/"
     }
   },
   "schema_version": "1.0",
   "sources": {
+    "agache-2020-firecracker": {
+      "citation": "Alexandru Agache, Marc Brooker, Andreea Florescu, Alexandra Iordache, Anthony Liguori, Rolf Neugebauer, Phil Piwonka and Diana-Maria Popa. \"Firecracker: Lightweight Virtualization for Serverless Applications\". *17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)*, 2020.",
+      "kind": "article",
+      "label": "Agache et al.",
+      "title": "17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)",
+      "url": "https://www.usenix.org/conference/nsdi20/presentation/agache",
+      "year": 2020
+    },
     "amazon-web-services-2025-aws-well-architected": {
       "citation": "Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.",
       "kind": "framework",
@@ -545,6 +658,14 @@
       "label": "Kubernetes Gateway API",
       "title": "Gateway API",
       "url": "https://gateway-api.sigs.k8s.io/",
+      "year": 2026
+    },
+    "linux-kvm": {
+      "citation": "KVM project. *Kernel Virtual Machine*, documentation. Consulted December 2026.",
+      "kind": "web",
+      "label": "KVM project",
+      "title": "Kernel Virtual Machine",
+      "url": "https://linux-kvm.org/",
       "year": 2026
     },
     "madr-contributors-markdown-architectural-decision": {
@@ -1008,6 +1129,14 @@
       "definition": "A network model that connects many spoke networks, one per account or solution, to a central hub that provides transit and shared services.",
       "source": "book:CNA:10.2.1",
       "term": "Hub and spoke"
+    },
+    "hypervisor": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Software that runs virtual machines on physical servers and shares the hardware among them.",
+      "source": "book:ECS:7.1.4",
+      "term": "Hypervisor"
     },
     "image-based-operating-system": {
       "areas": [

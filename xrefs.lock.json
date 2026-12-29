@@ -1,5 +1,13 @@
 {
   "books": {
+    "AIE": {
+      "edition": "1.9.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
+      "slug": "ai-software-engineering-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.9.2/book-source.zip",
+      "source_sha256": "f2091943aac5db83d76d4fdc05b8ff174773b2a7e5608687b8c2ac8f6026b5bd",
+      "tag": "v1.9.2"
+    },
     "DA": {
       "edition": "1.0.1",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-data-architecture/",
@@ -36,6 +44,11 @@
   "companions": [],
   "schema_version": "1.1",
   "targets": {
+    "AIE:19": {
+      "number": "19",
+      "title": "19. The Developer Platform for Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch19-the-developer-platform-for-agents.html#sec-developer-platform-agents"
+    },
     "DA:18": {
       "number": "18",
       "title": "18. Backup, Restore and Disaster Recovery",
@@ -65,6 +78,11 @@
       "number": "13",
       "title": "13. Platform and Workload Security",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch13-platform-and-workload-security.html#sec-platform-workload-security"
+    },
+    "SEC:9": {
+      "number": "9",
+      "title": "9. Workload and Machine Identity",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch09-workload-and-machine-identity.html#sec-workload-machine-identity"
     },
     "SSD:13": {
       "number": "13",

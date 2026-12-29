@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; h [label="Host with KVM"]; j1 [label="Jailed monitor\nprocess 1"]; j2 [label="Jailed monitor\nprocess 2"]; v1 [class="focal", label="MicroVM:\nown kernel,\nminimal devices"]; v2 [label="MicroVM 2"]; w1 [label="Workload:\ncode to run"]; h -> j1; h -> j2; j1 -> v1; j2 -> v2; v1 -> w1;
+}
