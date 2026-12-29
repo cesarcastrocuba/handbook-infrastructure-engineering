@@ -320,8 +320,8 @@ Infrastructure that is no longer needed should go. This section describes how to
 
 ### 23.4.1 Finding Unused Infrastructure
 
-**Definition.** Finding unused infrastructure identifies resources with no traffic, no owner or no
-purpose.
+**Definition.** Finding unused infrastructure identifies resources that have no traffic, no owner or
+no known purpose.
 
 **Purpose.** It reduces cost, risk and maintenance.
 
