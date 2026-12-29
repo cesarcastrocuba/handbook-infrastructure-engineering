@@ -526,11 +526,13 @@ images from the production registry. Their manifests named the registry directly
 the environment setting. In a real recovery after an attack on production, those add-ons would not
 have started.
 
-**Outcome.** All manifests moved to an environment-specific registry setting, and an admission
-policy in rebuild environments rejected images from production registries. From month 18, the
-monthly rebuild took about two hours with no manual steps. The same method shaped the order
-platform's rebuild exercises of months 27 and 33. The *Cloud and Network Architecture Handbook*,
-Chapter 16 (Disaster Recovery and Multi-Region), describes those exercises.
+**Outcome.** The manifests of every environment moved to an environment-specific registry setting,
+and an admission policy in rebuild environments rejected images from production registries. From
+month 18, the monthly rebuild took about two hours with no manual steps. The same method shaped the
+order platform's rebuild exercises of months 27 and 33. The *Cloud and Network Architecture
+Handbook*, Chapter 16 (Disaster Recovery and Multi-Region), describes those exercises. Their month
+27 finding, manifests in the vault still pointing to the production registry, showed that the vault
+copies had been missed.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — GitOps for Infrastructure"}
 - [ ] Desired state lives in Git, and agents reconcile it continuously.

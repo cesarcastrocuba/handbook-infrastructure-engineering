@@ -513,8 +513,8 @@ about 34 stores.
 
 **Outcome.** The team set the tunnel segment size to 1,340 bytes in every store. The hubs now
 allowed the ICMP messages that path MTU discovery needs. Failover tests gained a large-file transfer
-check. The next test passed in all stores of the country, and the change rolled out to all 220
-stores in two weeks.
+check. The next test passed in all stores of the country. Within two weeks the change reached every
+store already on the new wide-area network. Later stores received it with the store template.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — TCP/IP for Infrastructure Engineers"}
 - [ ] The address plan avoids overlaps, and routes are summarized at boundaries.
