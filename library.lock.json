@@ -1,7 +1,14 @@
 {
-  "commit": "e48f9094042dd1888c784069c5423cb3eceb798e",
+  "commit": "0e3f85bc15620c00379cc9fb4468b8f045b44353",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
+    "amazon-cloudwatch": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Amazon CloudWatch",
+      "status": "active",
+      "url": "https://aws.amazon.com/cloudwatch/"
+    },
     "amazon-ecr": {
       "category": "container-registries",
       "licence": "proprietary service",
@@ -183,6 +190,13 @@
       "name": "Azure Landing Zones",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/"
+    },
+    "azure-monitor": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Azure Monitor",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/azure-monitor/"
     },
     "azure-policy": {
       "category": "cloud-governance-rules",
@@ -387,6 +401,13 @@
       "status": "active",
       "url": "https://www.crossplane.io/"
     },
+    "datadog": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Datadog",
+      "status": "active",
+      "url": "https://www.datadoghq.com/"
+    },
     "daytona": {
       "category": "agent-sandbox",
       "licence": "AGPL-3.0; hosted service commercial",
@@ -428,6 +449,13 @@
       "name": "Docker Sandboxes",
       "status": "active",
       "url": "https://docs.docker.com/ai/sandboxes/"
+    },
+    "dynatrace": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Dynatrace",
+      "status": "active",
+      "url": "https://www.dynatrace.com/"
     },
     "e2b": {
       "category": "agent-sandbox",
@@ -484,6 +512,13 @@
       "name": "Flatcar Container Linux",
       "status": "active",
       "url": "https://www.flatcar.org/"
+    },
+    "fluent-bit": {
+      "category": "telemetry",
+      "licence": "Apache-2.0",
+      "name": "Fluent Bit",
+      "status": "active",
+      "url": "https://fluentbit.io/"
     },
     "flux": {
       "category": "fleet-gitops-and-configuration",
@@ -548,6 +583,13 @@
       "status": "active",
       "url": "https://cloud.google.com/iap"
     },
+    "google-cloud-observability": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Google Cloud Observability",
+      "status": "active",
+      "url": "https://cloud.google.com/products/observability"
+    },
     "google-kubernetes-engine": {
       "category": "managed-kubernetes",
       "licence": "proprietary service",
@@ -561,6 +603,20 @@
       "name": "Secret Manager",
       "status": "active",
       "url": "https://cloud.google.com/secret-manager"
+    },
+    "grafana-cloud": {
+      "category": "observability",
+      "licence": "proprietary service; Grafana is AGPL-3.0",
+      "name": "Grafana Cloud",
+      "status": "active",
+      "url": "https://grafana.com/products/cloud/"
+    },
+    "grafana-loki": {
+      "category": "log-stores",
+      "licence": "AGPL-3.0",
+      "name": "Grafana Loki",
+      "status": "active",
+      "url": "https://grafana.com/oss/loki/"
     },
     "grype": {
       "category": "image-scanners",
@@ -611,6 +667,13 @@
       "status": "active",
       "url": "https://www.hashicorp.com/products/terraform"
     },
+    "holmesgpt": {
+      "category": "ai-diagnosis",
+      "licence": "MIT",
+      "name": "HolmesGPT",
+      "status": "active",
+      "url": "https://github.com/robusta-dev/holmesgpt"
+    },
     "iperf3": {
       "category": "network-diagnostics",
       "licence": "BSD-3-Clause",
@@ -618,12 +681,26 @@
       "status": "active",
       "url": "https://software.es.net/iperf/"
     },
+    "jaeger": {
+      "category": "trace-stores",
+      "licence": "Apache-2.0",
+      "name": "Jaeger",
+      "status": "active",
+      "url": "https://www.jaegertracing.io/"
+    },
     "k3s": {
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
       "name": "K3s",
       "status": "active",
       "url": "https://k3s.io/"
+    },
+    "k8sgpt": {
+      "category": "ai-diagnosis",
+      "licence": "Apache-2.0",
+      "name": "K8sGPT",
+      "status": "active",
+      "url": "https://k8sgpt.ai/"
     },
     "k9s": {
       "category": "kubernetes-clients",
@@ -834,6 +911,13 @@
       "name": "Red Hat OpenShift Virtualization",
       "status": "active",
       "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization"
+    },
+    "opentelemetry-collector": {
+      "category": "telemetry",
+      "licence": "Apache-2.0",
+      "name": "OpenTelemetry Collector",
+      "status": "active",
+      "url": "https://opentelemetry.io/docs/collector/"
     },
     "opentofu": {
       "category": "infrastructure-code",
@@ -1086,6 +1170,13 @@
       "name": "Unbound",
       "status": "active",
       "url": "https://nlnetlabs.nl/projects/unbound/about/"
+    },
+    "vector": {
+      "category": "telemetry",
+      "licence": "MPL-2.0",
+      "name": "Vector",
+      "status": "active",
+      "url": "https://vector.dev/"
     },
     "veeam-kasten": {
       "category": "kubernetes-backup",

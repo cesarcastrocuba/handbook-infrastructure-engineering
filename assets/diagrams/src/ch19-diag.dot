@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Symptom and\nscope"]; c [label="What changed?\nDeploys, images,\nconfig, provider"]; u [class="focal", label="Resources: use,\nsaturation, errors"]; k [label="Components: kubelet,\nruntime, agents,\nkernel"]; v [label="Hypothesis tested\nand verified"]; s -> c; c -> u; u -> k; k -> v;
+}

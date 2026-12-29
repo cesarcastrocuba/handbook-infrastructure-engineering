@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Nodes rebooting"]; a [label="Assistant: raise\nmemory limits"]; c [class="focal", label="Compare failing\nand stable nodes"]; i [label="New image: kernel\nand agent changed"]; k [label="Kernel logs: agent\nmodule leaking memory"]; s -> a [style=dashed]; s -> c; c -> i; i -> k;
+}

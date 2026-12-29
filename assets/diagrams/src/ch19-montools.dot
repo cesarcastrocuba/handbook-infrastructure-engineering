@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Collectors"]; m [label="Metrics stores"]; l [label="Log stores"]; t [label="Trace stores"]; v [class="focal", label="Dashboards and\nalerting"]; p [label="Full platforms:\nall in one"]; c -> m; c -> l; c -> t; m -> v; l -> v; t -> v; c -> p [style=dashed];
+}

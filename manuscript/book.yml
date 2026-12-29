@@ -22,6 +22,7 @@ chapters:
   - chapters/ch16-networks-as-code.qmd
   - chapters/ch17-dns-proxies-vpns-and-certificates.qmd
   - chapters/ch18-network-monitoring-and-troubleshooting.qmd
+  - chapters/ch19-diagnosing-infrastructure.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:
