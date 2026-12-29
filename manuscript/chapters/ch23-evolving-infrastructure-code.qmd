@@ -284,7 +284,8 @@ Production after a soak period. Rollback by pinning back.
 **Why it is needed.** Upgrades applied everywhere at once spread one breaking change across the
 estate.
 
-**Example.** From year 2 the retailer's repositories received automated update requests weekly.
+**Example.** The retailer's repositories received automated update requests for shared modules from
+year 1, and weekly for every dependency from year 2.
 Provider upgrades went to non-production stacks first and to production a week later.
 
 **Market examples (as of December 2026).**

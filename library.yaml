@@ -5,6 +5,7 @@ references:
     foundations:
     - beyer-2016-site-reliability-engineering
     - dora-research-program
+    - skelton-2019-team-topologies
     - morris-infrastructure-as-code
     - fhs-3-0
     - nist-sp-800-123
@@ -21,6 +22,8 @@ references:
     kubernetes-inside:
     - etcd-documentation
     - kubernetes-documentation
+    - cis-kubernetes-benchmark
+    - nsa-cisa-kubernetes-hardening-guide
     networks-in-practice:
     - rfc-1191
     - rfc-1918
@@ -54,6 +57,7 @@ references:
     - opentelemetry-specification
     - owasp-foundation-2025-agentic-ai-threats
     - spiffe
+    - cisa-kev
 glossary:
   groups:
     terms:

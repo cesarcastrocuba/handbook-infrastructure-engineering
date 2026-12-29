@@ -244,7 +244,8 @@ microVMs.
 **Purpose.** Generated code may be wrong or steered by injected instructions.
 
 **What it includes.** Code execution for analysis. Tool use. File access. Network access.
-Credentials. Chapter 4 describes isolation technologies.
+Credentials. Section 4.4 covers sandbox controls in depth; this section adds
+the Kubernetes options.
 
 **Why it is needed.** An agent that runs code in a shared container can reach whatever that
 container reaches. Isolate each session.
@@ -484,8 +485,9 @@ Reports to finance.
 **Why it is needed.** Commitments made for last year's model can outlive it. Review before renewing.
 
 **Example.** The retailer's AI platform team reviewed accelerator capacity quarterly and requested
-quotas six weeks before December. Demand forecasting retrained weekly on spot accelerators with
-checkpoints.
+quotas six weeks before December. The *Enterprise Cloud Strategy Handbook*, Chapter 22 (AI and
+Accelerated Infrastructure Strategy), sets the quarterly reviews and early quota requests. Demand
+forecasting retrained weekly on spot accelerators with checkpoints.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Committed to the old model. A team commits to a year of large accelerators for a model. Three months
@@ -512,9 +514,10 @@ this batch-heavy work. Legal approved the model's licence.
 
 **Approach.** The team registered the model with checksums and evaluation results. It ran a serving
 engine on four accelerator nodes in the primary region, behind the model gateway, with the catalogue
-model as fallback. Weights were mirrored to regional object storage.
+model as fallback. The plan mirrored weights to regional object storage, but the first replicas
+still pulled them from the public hub.
 
-| Measure | Catalogue model | Self-hosted (month 4) |
+| Measure | Catalogue model | Self-hosted (fourth month of service) |
 | :--- | :--- | :--- |
 | Cost per 1,000 texts | 100 (index) | About 45 |
 | Translation quality score (sampled review) | 4.3 of 5 | 4.2 of 5 |

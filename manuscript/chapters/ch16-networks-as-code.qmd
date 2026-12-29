@@ -524,7 +524,7 @@ controller API in waves.
 | :--- | :--- | :--- |
 | Average lead time for a store change | 6 working days | 1 working day |
 | Changes needing a second attempt | About 8 % | About 2 % |
-| Changes per month | About 60 | About 90 |
+| Changes per month | About 60 (month 14) | About 90 |
 | Stores matching intended configuration | Not measured | About 99 % |
 
 **Decisions.** The provider kept operating the platform and its controller. The retailer owned

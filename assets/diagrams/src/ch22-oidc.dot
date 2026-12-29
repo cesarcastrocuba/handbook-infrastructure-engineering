@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; j [label="Pipeline job"]; t [label="Signed job token:\nrepository, branch,\nenvironment"]; c [class="focal", label="Cloud trust policy:\nconditions on claims"]; r [label="Short-lived role\ncredentials"]; a [label="Apply to\none account"]; j -> t; t -> c; c -> r; r -> a;
+ rankdir=TB; j [label="Pipeline job"]; t [label="Signed job token:\nrepository, branch,\nenvironment"]; c [class="focal", label="Cloud trust policy:\nconditions on claims"]; pr [label="Plan role: read-only,\npull requests"]; ar [label="Apply role:\nprotected branch"]; pl [label="Plan"]; a [label="Apply to\none account"]; j -> t; t -> c; c -> pr; c -> ar; pr -> pl; ar -> a;
 }

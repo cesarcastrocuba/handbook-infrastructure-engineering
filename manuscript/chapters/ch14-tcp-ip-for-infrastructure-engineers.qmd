@@ -97,8 +97,9 @@ and sequence numbers. UDP lengths. Capture tools and filters. Chapter 18 covers 
 
 **Why it is needed.** Logs say what applications think happened. Packets say what did happen.
 
-**Example.** The retailer's store devices used addresses from one unique /22 per store from year 1.
-Routes to cloud prefixes were summarized at the colocation hubs.
+**Example.** The retailer's store devices used addresses from one unique /22 per store as each store
+moved to the new wide-area network: 40 stores in year 1, the rest by the end of year 2. Routes to
+cloud prefixes were summarized at the colocation hubs.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The forgotten specific route. An engineer adds a /24 route to a test firewall and forgets it. Months
@@ -284,7 +285,8 @@ Short timeouts for UDP. Clashes with internal use of the shared range.
 **Why it is needed.** Mobile backup links usually sit behind carrier-grade NAT. Tunnels must start
 from the site and keep state alive.
 
-**Example.** The retailer's stores used fibre or broadband with 5G backup from year 1. Store traffic
+**Example.** The retailer's stores moved to fibre or broadband with 5G backup with the new wide-area
+network: 40 stores in year 1, the rest by the end of year 2. Store traffic
 to the hubs ran in IPsec tunnels over both links.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -463,8 +465,8 @@ Redundant paths. Tests that fail links on purpose.
 **Why it is needed.** Default BGP timers can take minutes to detect a dead peer. Use fast failure
 detection on critical links.
 
-**Example.** The retailer's colocation hubs exchanged routes with the primary cloud over two
-interconnects using BGP. Each store announced only its /22.
+**Example.** From month 24 the retailer's two colocation hubs exchanged routes with both cloud
+regions over their interconnects using BGP. Each store announced only its /22.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The leaked default. A new site router announces a default route to the hub. The hub prefers it, and

@@ -10,6 +10,7 @@ Books of the companion series are cited in the text by title, chapter and sectio
 - Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability
   Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016.
 - DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.
+- Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
 - Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*,
   3rd edition. O'Reilly Media, 2025.
 - Linux Foundation. *Filesystem Hierarchy Standard*, version 3.0. 2015.
@@ -42,6 +43,10 @@ Books of the companion series are cited in the text by title, chapter and sectio
 <!-- library:references kubernetes-inside -->
 - etcd project (CNCF). *etcd documentation*. Consulted December 2026.
 - The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.
+- Center for Internet Security. *CIS Kubernetes Benchmark* and provider-specific managed Kubernetes
+  benchmarks. Current versions.
+- National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes
+  Hardening Guide*, version 1.2. 2022.
 
 <!-- /library -->
 
@@ -99,5 +104,7 @@ Books of the companion series are cited in the text by title, chapter and sectio
 - OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
 - SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December
   2026.
+- Cybersecurity and Infrastructure Security Agency. *Known Exploited Vulnerabilities Catalog*.
+  Continuously updated.
 
 <!-- /library -->

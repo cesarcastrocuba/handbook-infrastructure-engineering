@@ -192,8 +192,8 @@ a platform decision.
 
 **What it includes.** Conversion tools for guest disks and drivers. Support from backup, monitoring
 and security tools. Skills of the team. Network and storage integration. Test migrations of
-representative guests. The *Enterprise Cloud Strategy Handbook*, Chapter 7 (Data Centres, Colocation
-and Virtualization), covers the decision.
+representative guests. The *Enterprise Cloud Strategy Handbook*, Chapter 7 (Private and Hybrid
+Cloud), covers the decision.
 
 **Why it is needed.** Converting guests is rarely the hard part. Tools around the platform, such as
 backup, monitoring and automation, take most of the effort.
@@ -565,8 +565,8 @@ all tasks.
 
 **Outcome.** A host-level rule now dropped all guest traffic to link-local addresses. The host role
 could only write its own task prefix. The test became part of the image tests for every release. By
-year 3 the service ran about 4,000 sandboxes on a working day. Median sandbox start time stayed
-below two seconds.
+year 3, after the host pool grew, the service ran about 4,000 sandboxes on a working day. Median
+sandbox start time stayed below two seconds.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Virtualization in Practice"}
 - [ ] Hypervisors and virtualization platforms are patched as quickly as any internet-facing system.

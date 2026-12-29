@@ -546,7 +546,7 @@ solution stacks picked up the new module version through automated update reques
 **Outcome.** The plan policy denied all twelve plans before apply, with a message naming the rule.
 The module author fixed the default the same day. The organization policy would have stopped the
 change anyway, and the detective rule never fired. Public storage outside the public content unit
-stayed at zero from month 8 of year 1 onwards.
+stayed at zero from month 8 onwards.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Testing Infrastructure Code"}
 - [ ] Every infrastructure pull request runs formatting, validation, linting and security scanning.

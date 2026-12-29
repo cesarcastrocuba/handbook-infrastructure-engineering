@@ -95,7 +95,8 @@ for restarts. Graceful termination periods. Pre-stop hooks to drain connections.
 **Why it is needed.** Liveness probes that check dependencies restart healthy pods when a database
 is slow. Keep liveness checks local to the process.
 
-**Example.** The retailer's shared clusters ran about 180 services from 14 delivery teams in year 2.
+**Example.** The retailer's shared clusters ran about 180 services from nine of the 14
+delivery teams in year 2.
 About 90 % ran as deployments; the rest were jobs, a few StatefulSets and platform DaemonSets.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -518,9 +519,11 @@ abandoned at the payment step. Headroom was available the whole time; nothing as
 
 **Outcome.** The adapter moved to three replicas with a disruption budget and a higher priority
 class. Every autoscaler gained CPU as a second metric. Consolidation was paused for the order
-platform from mid-November to early January. In year 3 the peak week ran with checkout at 620 ms at
+platform from mid-November to early January. On Black Friday of year 3, checkout ran at 620 ms at
 the 95th percentile. The *Cloud and Network Architecture Handbook*, Chapter 17 (Performance,
-Capacity and Observability), records the result.
+Capacity and Observability), records the result. The next day a regional outage moved checkout to
+the second region, as the *Enterprise Cloud Strategy Handbook*, Chapter 19 (Infrastructure
+Resilience Strategy), describes.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Workloads, Scheduling and Autoscaling"}
 - [ ] Workloads use the resource that fits: deployments, StatefulSets, DaemonSets or jobs.

@@ -336,9 +336,9 @@
       "styled_source_sha256": "beca132de3bbd95d5dad6af56f4fd1a136e835678849f426c949d026f3e1199d"
     },
     "ch12-csi": {
-      "png_sha256": "60dda0965e290b0cbf06084dc82f6fe31a209395d046d83f5561558ecf6bd0f7",
-      "source_sha256": "c5ed02ed6b4e78ba07f6664623c61989dae7ad952aa3a2d23735320bfdfcd1ff",
-      "styled_source_sha256": "6909e6f6285b34c9df7ade2967c0894b779ddfce6b4453bfd84f2510fa1d7b7a"
+      "png_sha256": "cc7a5b4d743b67a9d22d9e2ebc023821b8dccd85b3cf067538a57308a722a213",
+      "source_sha256": "738847925002c8ed572086c567d382117632332b920f6545042083e7877ad1aa",
+      "styled_source_sha256": "0b36e920358a532e761a10e11427e4b40c35223c51ef13c83cfd07629edf674e"
     },
     "ch12-dbops": {
       "png_sha256": "c4cd85661b66017d265f17240dd7f6811d779c39d2f5b9d60aee2fd013d78c40",
@@ -636,19 +636,19 @@
       "styled_source_sha256": "9557bd37fe0b423739ff36d432380007d31d635471f9a47724e59503b135fe1e"
     },
     "ch22-keys": {
-      "png_sha256": "16e986060bde6f4c262b0dc68154e207bfbed22fa3991e7350775b2a368f7d0b",
-      "source_sha256": "8edd6f52269fd1866f776efa3c58a90b32509cac5a9890e1150d9b471f5a3e64",
-      "styled_source_sha256": "402aedee377ab771836397d128407fd3e69f1b8437ff5659b577bf262d1977fa"
+      "png_sha256": "f90c7243c91a86e86fbfbdf374fc5e5357b542a761d5e8fc7e4bed6016495fe4",
+      "source_sha256": "a477e7a463073f6394baa5c7a0ba568f90c79362c21781007bbd31f4f112918c",
+      "styled_source_sha256": "f15da13cb9a3dee3ae1c6e93f46df6df677e600b9f6b0f0b7f9bfb1786343733"
     },
     "ch22-oidc": {
-      "png_sha256": "a92635537637f70f0b7dff8ffb3b3a73fbc120955d5b622ff4a35d7ad1dd0adb",
-      "source_sha256": "8a14ab44490c51c989a6ad036b0e00e952adcc4a1233654c336ec195f9af740f",
-      "styled_source_sha256": "afb578305cab943c73c1f84e0ecc8386d8637ce9e82ff8f401709cb20a427ca3"
+      "png_sha256": "c98e263e39d986304be9a5faa6c3bb6283f3b9c0ddd293cf9d0f5b0851ae2f02",
+      "source_sha256": "37cfdaa340b7a150584c1d5c69622a5ba599cf0f9247980eb5e0a1fd4fb0052a",
+      "styled_source_sha256": "a335d0255075935811ca73af3709fff6f6823fd0f075d7f567bc26d4290f4ba2"
     },
     "ch22-patch": {
-      "png_sha256": "0e479626b03eab6ea2755b5866622c15eb4a2e2ae6835b51c9ad4c12a583f3fb",
-      "source_sha256": "b23d30dd6128ec66987427fb615eb558df5614b8a4dc2f5715acfa754252cefd",
-      "styled_source_sha256": "fa173900f9df2b4eceb2d1afcd16dbbabd58a8d22dcd64ced5e1a1a7aa18761b"
+      "png_sha256": "ae48e68439ac8ebff363115c8969a55b3fb1203d92eafb7331356589a8b18bdc",
+      "source_sha256": "b47938852d58d0e4a6288cee57b9ae125db5543c48345f74caeb1e167fdc2e3d",
+      "styled_source_sha256": "aa1a0e3f1482eb96b4a774276881762f08ec172ac09073a1ce1e1a1dd1a380c1"
     },
     "ch22-secrets": {
       "png_sha256": "4f807f8726e75aeab33531cf9a7a00bdcba4818ded2e7aa4540ad49f109fc5d0",

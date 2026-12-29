@@ -100,8 +100,8 @@ support. Configuration inside golden image builds. Store and data centre servers
 truth. Use it at build time there, not at run time.
 
 **Example.** In year 1 the retailer's server operations team ran an agentless configuration tool
-against about 830 data centre servers. Weekly runs failed on about 4 % of servers, often unnoticed
-for weeks.
+against about 830 Linux servers in the data centre. Weekly runs failed on about 4 % of servers,
+often unnoticed for weeks.
 
 **Market examples (as of December 2026).**
 
@@ -520,9 +520,9 @@ image builder.
 
 | Image | Year 1 method | Year 2 method | Rebuild |
 | :--- | :--- | :--- | :--- |
-| Linux golden images (2) | Builder and hand clones | Bootable container | Monthly, emergency within 48 hours |
-| Windows Server golden image | Builder | Builder in the same pipeline | Monthly |
-| Store edge image | Supplier tool | Bootable container | Monthly |
+| Linux golden images (2) | Builder and hand clones | Bootable container | Weekly, emergency within 48 hours |
+| Windows Server golden image | Builder | Builder in the same pipeline | Weekly |
+| Store edge image | Supplier tool | Bootable container | Weekly |
 | Container bases (6) | Separate pipeline | Same pipeline | Weekly |
 
 **Decisions.** Images moved through test, candidate and production channels. Boot tests ran on the

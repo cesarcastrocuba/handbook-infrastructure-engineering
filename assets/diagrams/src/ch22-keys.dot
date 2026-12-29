@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; i [label="Inventory with\nlast-used data"]; c [label="Classify by\nholder"]; r [label="Replacement path\nper class"]; d [class="focal", label="Disable, wait\ntwo weeks"]; x [label="Delete"]; i -> c; c -> r; r -> d; d -> x;
+ rankdir=TB; i [label="Inventory with\nlast-used data"]; c [label="Classify by\nholder"]; e [label="Engineers:\nsingle sign-on"]; p [label="Pipelines:\nfederated tokens"]; w [label="Workloads:\nworkload identity"]; t [label="Third-party tools:\nsecrets manager"]; o [label="Tag owner;\nunused over a quarter"]; d [class="focal", label="Disable, wait\ntwo weeks"]; x [label="Delete"]; i -> c; c -> e; c -> p; c -> w; c -> t; e -> o; p -> o; w -> o; t -> o; o -> d; d -> x;
 }

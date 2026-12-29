@@ -522,9 +522,9 @@ gateway.
 | Place | Servers | Method | Inbound SSH after |
 | :--- | :--- | :--- | :--- |
 | Primary cloud | About 450 | Provider managed sessions | Closed |
-| Data centre | About 830 Linux and Windows | SSH certificates, 8-hour lifetime; gateway for Windows | From management network only |
+| Data centre | About 830 Linux and about 360 Windows | SSH certificates, 8-hour lifetime; gateway for Windows | From management network only |
 | Stores | 260 | SSH certificates through the store management service | From management network only |
-| Colocation | About 40 | SSH certificates | From management network only |
+| Colocation | About 40 in year 1, in a cluster sized for 140 | SSH certificates | From management network only |
 
 **Decisions.** Authorized key files were emptied by configuration management after each server group
 moved. Sessions were recorded and kept for one year. Break-glass access used the provider's serial

@@ -477,7 +477,9 @@ clusters. Planned growth. Links to FinOps reports.
 every quarter.
 
 **Example.** The retailer's 220 store clusters ran a lightweight distribution on one node each, two
-in the 12 largest stores. One fleet tool applied the same repository to them in waves by country.
+in the 12 largest stores. One fleet tool applied the same repository to them in
+store rings: the lab, the 12 pilot stores, then waves by country. The *Enterprise Cloud Strategy
+Handbook*, Chapter 8 (Edge, Stores and Workplace Infrastructure), uses the same rings.
 
 **Market examples (as of December 2026).**
 
@@ -512,7 +514,8 @@ The retailer had to upgrade two sandbox clusters, six regional clusters and 220 
 within one quarter, avoiding the December freeze. Store upgrades could only run between 22:00 and
 06:00 local time.
 
-**Approach.** The platform team ran the upgrade pipeline through five rings. Store clusters went in
+**Approach.** The platform team, with the store and edge team for the store waves, ran the upgrade
+pipeline through five rings. Store clusters went in
 waves by country, starting with the two smallest.
 
 | Ring | Clusters | Started | Result |

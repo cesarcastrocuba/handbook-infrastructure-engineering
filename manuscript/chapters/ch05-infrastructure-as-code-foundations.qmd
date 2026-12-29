@@ -502,8 +502,9 @@ Decide how strictly versions are pinned.
 ## 5.6 Worked Example — From Click Operations to Code {#sec-clicks-to-code}
 
 **Context and constraints.** In year 1 about 40 % of the retailer's cloud resources had been created
-in consoles. They included networks, databases and firewall rules for 31 accounts. Some had no owner
-tag. Production could not be stopped for rebuilds.
+in consoles. They included networks, databases and firewall rules. They sat in the 31 hand-built
+accounts; the 11 accounts added in wave 1 were already in code. Some had no owner tag. Production
+could not be stopped for rebuilds.
 
 **Approach.** The cloud foundation team chose import over rebuild for long-lived resources and
 rebuild for simple ones. Each account was handled in a batch with its owning team. Generated code
