@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Console"]; l [label="Command line"]; s [label="SDK in scripts"]; i [label="Infrastructure\ncode tools"]; a [class="focal", label="Provider APIs"]; r [label="Resources"]; g [label="Audit log"]; c -> a; l -> a; s -> a; i -> a; a -> r; a -> g;
+}

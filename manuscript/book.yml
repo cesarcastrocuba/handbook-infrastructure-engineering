@@ -5,6 +5,7 @@ front:
   - front-matter/cloud-network-architect-role.qmd
 chapters:
   - chapters/ch01-infrastructure-engineering-foundations.qmd
+  - chapters/ch02-linux-and-cloud-administration.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

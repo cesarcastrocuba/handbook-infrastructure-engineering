@@ -61,6 +61,11 @@
       "title": "12. Cloud Security Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch12-cloud-security-architecture.html#sec-cloud-security-architecture"
     },
+    "SEC:13": {
+      "number": "13",
+      "title": "13. Platform and Workload Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch13-platform-and-workload-security.html#sec-platform-workload-security"
+    },
     "SSD:16": {
       "number": "16",
       "title": "16. Infrastructure as Code Security",

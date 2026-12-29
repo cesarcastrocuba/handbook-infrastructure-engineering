@@ -257,8 +257,8 @@ for that reason, so it needs stronger controls than an ordinary laptop.
 
 ### 1.3.3 Development Containers
 
-**Definition.** [Development containers]{term=development-container} are container images that
-package the toolbox for a repository.
+**Definition.** A [development container]{term=development-container} is a container image that
+packages the toolbox for a repository.
 
 **Purpose.** They give every engineer and pipeline the same tools.
 

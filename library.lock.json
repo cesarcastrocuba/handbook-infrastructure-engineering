@@ -9,6 +9,48 @@
       "status": "active",
       "url": "https://www.ansible.com/"
     },
+    "aws-cli": {
+      "category": "cloud-command-lines",
+      "licence": "Apache-2.0",
+      "name": "AWS CLI",
+      "status": "active",
+      "url": "https://aws.amazon.com/cli/"
+    },
+    "aws-config": {
+      "category": "cloud-native-inventories",
+      "licence": "proprietary service",
+      "name": "AWS Config",
+      "status": "active",
+      "url": "https://aws.amazon.com/config/"
+    },
+    "aws-systems-manager-session-manager": {
+      "category": "managed-sessions",
+      "licence": "proprietary service",
+      "name": "AWS Systems Manager Session Manager",
+      "status": "active",
+      "url": "https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html"
+    },
+    "azure-bastion": {
+      "category": "managed-sessions",
+      "licence": "proprietary service",
+      "name": "Azure Bastion",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/bastion/"
+    },
+    "azure-cli": {
+      "category": "cloud-command-lines",
+      "licence": "MIT",
+      "name": "Azure CLI",
+      "status": "active",
+      "url": "https://learn.microsoft.com/cli/azure/"
+    },
+    "azure-resource-graph": {
+      "category": "cloud-native-inventories",
+      "licence": "proprietary service",
+      "name": "Azure Resource Graph",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/governance/resource-graph/"
+    },
     "chef": {
       "category": "configuration-management",
       "licence": "Apache-2.0 and commercial",
@@ -23,6 +65,13 @@
       "status": "active",
       "url": "https://coder.com/"
     },
+    "debian": {
+      "category": "enterprise-linux-distributions",
+      "licence": "open source (DFSG)",
+      "name": "Debian",
+      "status": "active",
+      "url": "https://www.debian.org/"
+    },
     "dev-containers": {
       "category": "development-environments",
       "licence": "open specification",
@@ -36,6 +85,34 @@
       "name": "GitHub Codespaces",
       "status": "active",
       "url": "https://github.com/features/codespaces"
+    },
+    "google-cloud-asset-inventory": {
+      "category": "cloud-native-inventories",
+      "licence": "proprietary service",
+      "name": "Google Cloud Asset Inventory",
+      "status": "active",
+      "url": "https://cloud.google.com/asset-inventory/docs/overview"
+    },
+    "google-cloud-cli": {
+      "category": "cloud-command-lines",
+      "licence": "Apache-2.0",
+      "name": "Google Cloud CLI",
+      "status": "active",
+      "url": "https://cloud.google.com/cli"
+    },
+    "google-cloud-iap": {
+      "category": "managed-sessions",
+      "licence": "proprietary service",
+      "name": "Google Cloud Identity-Aware Proxy",
+      "status": "active",
+      "url": "https://cloud.google.com/iap"
+    },
+    "hashicorp-boundary": {
+      "category": "access-platforms",
+      "licence": "BUSL-1.1 and commercial",
+      "name": "HashiCorp Boundary",
+      "status": "active",
+      "url": "https://www.boundaryproject.io/"
     },
     "k9s": {
       "category": "kubernetes-clients",
@@ -58,6 +135,13 @@
       "status": "active",
       "url": "https://k8slens.dev/"
     },
+    "oci-cli": {
+      "category": "cloud-command-lines",
+      "licence": "UPL-1.0 or Apache-2.0",
+      "name": "OCI CLI",
+      "status": "active",
+      "url": "https://docs.oracle.com/iaas/Content/API/Concepts/cliconcepts.htm"
+    },
     "opentofu": {
       "category": "infrastructure-code",
       "licence": "MPL-2.0",
@@ -79,6 +163,13 @@
       "status": "active",
       "url": "https://www.puppet.com/"
     },
+    "rhel": {
+      "category": "enterprise-linux-distributions",
+      "licence": "proprietary subscription",
+      "name": "Red Hat Enterprise Linux",
+      "status": "active",
+      "url": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
+    },
     "salt": {
       "category": "configuration-management",
       "licence": "Apache-2.0",
@@ -86,12 +177,33 @@
       "status": "active",
       "url": "https://saltproject.io/"
     },
+    "sles": {
+      "category": "enterprise-linux-distributions",
+      "licence": "proprietary subscription",
+      "name": "SUSE Linux Enterprise Server",
+      "status": "active",
+      "url": "https://www.suse.com/products/server/"
+    },
+    "teleport": {
+      "category": "access-platforms",
+      "licence": "AGPL-3.0 community edition and commercial",
+      "name": "Teleport",
+      "status": "active",
+      "url": "https://goteleport.com/"
+    },
     "terraform": {
       "category": "infrastructure-code",
       "licence": "BUSL-1.1; cloud service is commercial",
       "name": "Terraform",
       "status": "active",
       "url": "https://developer.hashicorp.com/terraform"
+    },
+    "ubuntu": {
+      "category": "enterprise-linux-distributions",
+      "licence": "open source (support by subscription)",
+      "name": "Ubuntu",
+      "status": "active",
+      "url": "https://ubuntu.com/"
     }
   },
   "schema_version": "1.0",
@@ -119,9 +231,12 @@
       "year": 2026
     },
     "beyer-2016-site-reliability-engineering": {
+      "aliases": [
+        "Site Reliability Engineering"
+      ],
       "citation": "Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016.",
       "kind": "book",
-      "label": "Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.)",
+      "label": "Beyer et al.",
       "title": "Site Reliability Engineering: How Google Runs Production Systems",
       "url": "https://sre.google/sre-book/table-of-contents/",
       "year": 2016
@@ -173,6 +288,14 @@
       "label": "Regulation (EU) 2016/679",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
+    },
+    "fhs-3-0": {
+      "citation": "Linux Foundation. *Filesystem Hierarchy Standard*, version 3.0. 2015.",
+      "kind": "standard",
+      "label": "Filesystem Hierarchy Standard",
+      "title": "Filesystem Hierarchy Standard",
+      "url": "https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html",
+      "year": 2015
     },
     "finops-framework": {
       "citation": "FinOps Foundation. *FinOps Framework*. Consulted December 2026.",
@@ -303,6 +426,14 @@
       "title": "Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age",
       "url": "https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed",
       "year": 2025
+    },
+    "nist-sp-800-123": {
+      "citation": "NIST SP 800-123. *Guide to General Server Security*. National Institute of Standards and Technology, 2008.",
+      "kind": "guideline",
+      "label": "NIST SP 800-123",
+      "title": "Guide to General Server Security",
+      "url": "https://csrc.nist.gov/pubs/sp/800/123/final",
+      "year": 2008
     },
     "nist-sp-800-145": {
       "citation": "Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.",
@@ -460,6 +591,14 @@
       "kind": "book",
       "title": "Cloud FinOps",
       "year": 2023
+    },
+    "systemd-documentation": {
+      "citation": "systemd project. *systemd System and Service Manager*, documentation. Consulted December 2026.",
+      "kind": "web",
+      "label": "systemd",
+      "title": "systemd System and Service Manager",
+      "url": "https://systemd.io/",
+      "year": 2026
     }
   },
   "terms": {
@@ -513,6 +652,15 @@
       "definition": "A separate data centre or group of data centres within a cloud region, with independent power, cooling and network.",
       "source": "book:ECS:19.2.1",
       "term": "Zone"
+    },
+    "bastion-host": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "A hardened server that administrators pass through to reach servers in a private network.",
+      "source": "book:INE:2.5.1",
+      "term": "Bastion host"
     },
     "blast-radius": {
       "areas": [
@@ -755,6 +903,24 @@
       "definition": "A component that receives traffic on one address and distributes it across several backend instances.",
       "source": "book:CNA:12.1.1",
       "term": "Load balancer"
+    },
+    "logical-volume-management": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "A storage layer that groups block devices and divides them into volumes that can be resized without repartitioning.",
+      "source": "book:INE:2.3.2",
+      "term": "Logical volume management"
+    },
+    "managed-session": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "An administrative shell opened on a server through an outbound agent and a service, authorized by identity instead of keys.",
+      "source": "book:INE:2.5.2",
+      "term": "Managed session"
     },
     "microvm": {
       "areas": [
