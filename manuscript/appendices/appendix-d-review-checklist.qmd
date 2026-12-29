@@ -1,22 +1,22 @@
-# Appendix D — Solution Infrastructure Review Checklist
+# Appendix D — Infrastructure Engineering Review Checklist
 
-This appendix turns the review checks of the chapters into one checklist. It serves three kinds of review: of a new solution's infrastructure design, of a change to a running solution, and of a solution's resilience, cost and security over time. D.1 decides how deep a review should be. The sections after it collect the checks of each part of the book. The last section lists the sentences at which an experienced reviewer asks again.
+This appendix turns the review checks of the chapters into one checklist. It serves three kinds of review: of a new module, image or pipeline, of a change to running infrastructure, and of a codebase or cluster fleet over time. D.1 decides how deep a review should be. The sections after it collect the checks of each part of the book. The last section lists the sentences at which an experienced reviewer asks again.
 
-**How to use it.** Choose the parts that fit the occasion. Ask for evidence, not confirmation: a load test report, a failover record, a flow log, a cost estimate, a policy in code. Tick a check only when the evidence exists. Close with at most five findings, each with a reason, an owner and a date.
+**How to use it.** Choose the parts that fit the occasion. Ask for evidence, not confirmation: a plan output, a test run, a drift report, a restore record, a packet capture, a policy in code. Tick a check only when the evidence exists. Close with at most five findings, each with a reason, an owner and a date.
 
-**Who reviews.** Someone who did not design it. A network architect reviews connectivity and traffic, a platform engineer reviews clusters, a security architect reviews identity and exposure, and a resilience lead reviews recovery. Enterprise choices, such as providers, landing zones and tiers, are reviewed with the checklists of the *Enterprise Cloud Strategy Handbook*; infrastructure code with those of the *Infrastructure Engineering Handbook*.
+**Who reviews.** Someone who did not write it. A platform engineer reviews clusters, a network engineer reviews network changes, a security engineer reviews identity and secrets, and an owner of the module library reviews modules. Enterprise choices, such as providers, landing zones and tiers, are reviewed with the checklists of the *Enterprise Cloud Strategy Handbook*; solution designs with those of the *Cloud and Network Architecture Handbook*.
 
 ## D.1 Occasion and Depth
 
 | Occasion | Parts | Duration |
 | :--- | :--- | :--- |
-| New solution design before build | D.2, then all parts | One day with the solution team |
-| Choice of compute, cluster or storage platform | D.3 | Half a day |
-| New network path, entry point or mesh | D.4 | Half a day with the network lead |
-| Before a known peak or a first failover test | D.5 (Chapters 15–17) | Half a day |
-| Cost review or unexpected bill | D.5 (Chapter 18) | Two hours with the finance partner |
-| Migration wave or retirement | D.6 (Chapters 20 and 23) | Half a day per wave |
-| Yearly review of a tier 1 solution | D.5, then the weakest part | One day |
+| New module, image or pipeline before first use | D.2 and D.3 | Half a day with the owning team |
+| New cluster kind or add-on set | D.4 | Half a day with the platform team |
+| Cluster or provider upgrade | D.4 (Chapters 10 and 13) | Two hours per ring |
+| New network path, template or certificate authority | D.5 | Half a day with the network lead |
+| After a significant incident | D.6 (Chapter 19), then the affected part | Two hours |
+| Agent access to infrastructure | D.6 (Chapters 20 and 22) | Half a day with security |
+| Yearly review of the codebase and fleet | D.3, D.4, then the weakest part | One day |
 
 : Occasion and depth of a review
 
@@ -24,360 +24,360 @@ This appendix turns the review checks of the chapters into one checklist. It ser
 ## D.2 Part I: Foundations
 
 
-**Chapter 1: Cloud and Network Architecture Foundations.**
+**Chapter 1: Infrastructure Engineering Foundations.**
 
 | Check | Done |
 | :--- | :--- |
-| Each large or critical solution has a named owner of its infrastructure design. | ☐ |
-| The design applies enterprise choices and raises exceptions where they do not fit. | ☐ |
-| Placement, network, traffic, resilience, security and cost views share one component list. | ☐ |
-| The design starts from the landing zone documentation and its guardrails. | ☐ |
-| Hard-to-reverse and contested decisions have records with options and consequences. | ☐ |
-| Decisions that can be tested are checked automatically. | ☐ |
-| Risky assumptions are tested with short spikes before the design commits. | ☐ |
-| Views and records are updated with changes and reviewed yearly. | ☐ |
+| Every shared infrastructure component has an owner, users and a backlog. | ☐ |
+| Toil is measured and capped, and the largest sources are automated first. | ☐ |
+| Standard requests go through self-service; tickets are for exceptions. | ☐ |
+| Every resource has a lifecycle state and a link to its source code. | ☐ |
+| Engineers use pinned tools, ideally in development containers shared with pipelines. | ☐ |
+| No long-lived cloud keys are stored on workstations. | ☐ |
+| Production changes are applied by pipelines after review. | ☐ |
+| Each product has a responsibility table for build, run and repair. | ☐ |
 
 : Review checks from Chapter 1
 
-**Chapter 2: Infrastructure Requirements.**
+**Chapter 2: Linux and Cloud Administration.**
 
 | Check | Done |
 | :--- | :--- |
-| Every quality target has a number, a measurement and a source. | ☐ |
-| Availability is measured from the user's side. | ☐ |
-| Recovery objectives exist for each data store as well as the service. | ☐ |
-| Load models start from business volumes and include peaks and growth. | ☐ |
-| Latency budgets divide end-to-end targets among the steps of the path. | ☐ |
-| Targets cover degraded paths, such as backup links and recovery regions. | ☐ |
-| Residency covers backups, logs, replicas and support access. | ☐ |
-| Each requirement has a test, and targets are monitored after go-live. | ☐ |
+| Servers run supported distributions from a short approved list. | ☐ |
+| Data and logs live on separate volumes from the operating system. | ☐ |
+| Services are supervised by the init system with restart policies in code. | ☐ |
+| Logs from every server and container go to a central platform. | ☐ |
+| Clocks are synchronized and their offset is monitored. | ☐ |
+| Automation uses APIs, command lines or SDKs with retries, not consoles. | ☐ |
+| No long-lived cloud keys or SSH keys are stored on workstations or servers. | ☐ |
+| Administrative access uses identity, short-lived credentials and recorded sessions, with a tested break-glass path. | ☐ |
 
 : Review checks from Chapter 2
 
-**Chapter 3: Cloud Service Models and Building Blocks.**
+**Chapter 3: Base Images for Servers and Containers.**
 
 | Check | Done |
 | :--- | :--- |
-| Each component's service model is chosen and recorded. | ☐ |
-| The highest level that meets requirements and constraints is the default. | ☐ |
-| Every region in the design offers the services the design uses. | ☐ |
-| Production services use the number of zones their availability target needs. | ☐ |
-| A responsibility matrix names an owner for each customer-side task. | ☐ |
-| Fixed limits shape the design, and adjustable quotas are raised ahead of need. | ☐ |
-| Quotas in the recovery region match the primary's peak. | ☐ |
-| Provider retirement and version end-of-life dates are tracked per solution. | ☐ |
+| A short list of owned base images covers containers and servers. | ☐ |
+| Base images are minimal, and production images contain no build tools. | ☐ |
+| Kubernetes nodes and edge devices use image-based or container-optimized hosts where possible. | ☐ |
+| GPU driver and runtime versions are pinned and tested together. | ☐ |
+| Models load from a registry or storage, not from images. | ☐ |
+| Images are built by pipelines, signed and published with provenance and bills of materials. | ☐ |
+| Clusters verify signatures at admission, at least in production. | ☐ |
+| Base images are rebuilt on a schedule, and running image age is measured against a window. | ☐ |
 
 : Review checks from Chapter 3
 
-**Chapter 4: Reference Architectures and Well-Architected Reviews.**
+**Chapter 4: Virtualization in Practice.**
 
 | Check | Done |
 | :--- | :--- |
-| Enterprise reference designs exist for the most common solution types, with owners. | ☐ |
-| Solutions record their differences from the reference they started from. | ☐ |
-| Reviews cover every pillar, with enterprise questions for hybrid, network and exit concerns. | ☐ |
-| Reviews use evidence and an outside facilitator. | ☐ |
-| Findings are rated, owned, scheduled and verified with evidence. | ☐ |
-| Testable design rules run as fitness functions with owners and modes. | ☐ |
-| Unfixed risks are accepted openly with an expiry date. | ☐ |
-| Findings that recur across reviews are fixed upstream in references or platforms. | ☐ |
+| Hypervisors and virtualization platforms are patched as quickly as any internet-facing system. | ☐ |
+| Overcommit ratios are set from measured ready time and memory pressure. | ☐ |
+| On-premises virtual machines are created through code and templates. | ☐ |
+| Backup, monitoring and security tools are tested before any platform change. | ☐ |
+| Untrusted code runs in microVMs or sandboxed runtimes, not ordinary containers. | ☐ |
+| Agent sandboxes deny network by default, block metadata endpoints and use task-scoped tokens. | ☐ |
+| Sandboxes are destroyed after each task and never reused. | ☐ |
+| Engineers have budgeted test environments built from production code, with automatic clean-up. | ☐ |
 
 : Review checks from Chapter 4
 
-## D.3 Part II: Compute and Storage
+## D.3 Part II: Infrastructure as Code
 
 
-**Chapter 5: Choosing Compute.**
+**Chapter 5: Infrastructure as Code Foundations.**
 
 | Check | Done |
 | :--- | :--- |
-| Each workload's compute option follows the decision questions and is recorded. | ☐ |
-| Virtual machines run from images in scaling groups and are replaced, not repaired. | ☐ |
-| Bare metal and dedicated hosts have licence or hardware reasons. | ☐ |
-| Small and variable services use serverless containers rather than dedicated clusters. | ☐ |
-| Functions handle short, event-driven tasks and avoid long chains. | ☐ |
-| Untrusted code runs in sandboxed runtimes or microVMs. | ☐ |
-| The number of compute platforms is small and reviewed. | ☐ |
-| Spot capacity has a fallback for work with deadlines. | ☐ |
+| Long-lived resources are defined in declarative code. | ☐ |
+| Scripts are idempotent and used for real sequences only. | ☐ |
+| State lives in a remote, locked, encrypted backend readable by few. | ☐ |
+| Nightly plans detect drift and report it to owners. | ☐ |
+| One default tool is chosen, with its licence and stewardship reviewed. | ☐ |
+| Stacks are small enough to plan quickly and limit blast radius. | ☐ |
+| Tool, provider and module versions are pinned with lock files. | ☐ |
+| Imported resources keep all properties until plans show no changes. | ☐ |
 
 : Review checks from Chapter 5
 
-**Chapter 6: Kubernetes Platform Architecture.**
+**Chapter 6: Modules, Environments and Repositories.**
 
 | Check | Done |
 | :--- | :--- |
-| The Kubernetes platform has an owner, users and a roadmap. | ☐ |
-| Cluster boundaries follow failure, security and lifecycle needs. | ☐ |
-| Control planes are provider-managed in the cloud unless a reason is recorded. | ☐ |
-| Clusters are managed as a fleet from one source of configuration. | ☐ |
-| Upgrades run in staged rings on a regular schedule. | ☐ |
-| Namespaces have quotas, default-deny network policies and scoped roles. | ☐ |
-| Admission policies reject workloads without requests, limits or approved images. | ☐ |
-| Teams that do not need Kubernetes features use higher-level services. | ☐ |
+| Repository layout follows ownership, with code owners on shared paths. | ☐ |
+| Modules have small, typed, validated interfaces with secure defaults. | ☐ |
+| Modules are versioned, tested and owned, and users upgrade deliberately. | ☐ |
+| Environments differ only in declared values, and the same commit is promoted through them. | ☐ |
+| No secret values appear in code, variable defaults or logs. | ☐ |
+| Secret scanning runs on commits and pull requests, and leaks are rotated first. | ☐ |
+| The landing zone, guardrails and baselines are code applied by pipeline. | ☐ |
+| New accounts are vended from reviewed requests, and baselines reach existing accounts too. | ☐ |
 
 : Review checks from Chapter 6
 
-**Chapter 7: Storage and Stateful Workloads.**
+**Chapter 7: Configuration Management and Image Pipelines.**
 
 | Check | Done |
 | :--- | :--- |
-| Each component's state has a store chosen by access pattern and durability. | ☐ |
-| Storage classes on the platform state what they survive and how they are backed up. | ☐ |
-| Critical snapshots go to a separate account with immutable retention. | ☐ |
-| Managed databases are the default; operators and self-run databases have recorded reasons. | ☐ |
-| Object storage blocks public access by guardrail. | ☐ |
-| Compute runs near its data, with caches or replicas for distant readers. | ☐ |
-| Failover enforces one writer and accepts loss only within the RPO. | ☐ |
-| Reconciliation across stores follows every failover. | ☐ |
+| Long-lived servers are configured by a tool, and failed runs alert the owning team. | ☐ |
+| Inventories come from platform APIs, not hand-kept lists. | ☐ |
+| A few golden images, hardened at build time, cover the server estate. | ☐ |
+| Images are built from code, boot-tested on every target platform and scanned. | ☐ |
+| Images move through channels, and previous versions remain for rollback. | ☐ |
+| Package repositories are snapshotted so builds are reproducible. | ☐ |
+| Stateless server groups are replaced from new images instead of being patched. | ☐ |
+| Exceptions to immutability are listed, owned and reviewed each quarter. | ☐ |
 
 : Review checks from Chapter 7
 
-**Chapter 8: Infrastructure for AI: Accelerators and Agent Sandboxes.**
+**Chapter 8: Testing Infrastructure Code.**
 
 | Check | Done |
 | :--- | :--- |
-| Accelerator needs have quotas, reservations or fallbacks for peaks. | ☐ |
-| Inference hardware is sized to the model and traffic. | ☐ |
-| Managed model services are used unless control or volume justify self-serving. | ☐ |
-| The model gateway runs in two regions with fallback routes. | ☐ |
-| Agents run with scoped workload identities and per-session tokens. | ☐ |
-| Agent egress is limited to listed destinations. | ☐ |
-| Generated code runs in sandboxes matched to its risk, with limits and destruction after use. | ☐ |
-| AI costs are tracked per use case and reviewed with model size in mind. | ☐ |
+| Every infrastructure pull request runs formatting, validation, linting and security scanning. | ☐ |
+| New scanner findings block merges; old findings have a reduction plan. | ☐ |
+| Critical rules are enforced on plans and at the provider, with detective rules behind them. | ☐ |
+| Policies have their own tests and run in shadow mode before enforcement. | ☐ |
+| Shared modules have plan tests, including tests for destructive changes and upgrades. | ☐ |
+| Foundation modules run integration tests in ephemeral environments that clean up after themselves. | ☐ |
+| Nightly plans, compliance rules and synthetic checks run against the live estate. | ☐ |
+| Findings go to owning teams, and repeated findings become policies or module defaults. | ☐ |
 
 : Review checks from Chapter 8
 
-**Chapter 9: Hybrid and Edge Solutions.**
+**Chapter 9: GitOps for Infrastructure.**
 
 | Check | Done |
 | :--- | :--- |
-| Only functions that must survive network loss, or need low latency, run at the edge. | ☐ |
-| Each offline function has a stated time and business limit. | ☐ |
-| Identity works offline for the functions that must continue. | ☐ |
-| Local queues are durable, sized for the maximum offline time and drained gradually. | ☐ |
-| Conflict rules exist for every kind of data changed at both ends. | ☐ |
-| Sites are configured from desired state in code, with zero-touch provisioning. | ☐ |
-| Changes, including models, roll through rings with health checks. | ☐ |
-| Network-off tests run longer than the design limit. | ☐ |
+| Desired state lives in Git, and agents reconcile it continuously. | ☐ |
+| Agents run per cluster with least-privilege credentials; repositories are protected. | ☐ |
+| Rendered manifests are shown in pull requests before merge. | ☐ |
+| Promotion moves versions between environment folders through automated pull requests with checks. | ☐ |
+| Critical objects are protected from accidental pruning. | ☐ |
+| Test environments are rebuilt from code on a schedule, and manual steps are tracked to zero. | ☐ |
+| Rebuilds use only code, images and backups from the vault. | ☐ |
+| Emergency changes have a fast-track path and a break-glass path, and all end back in Git. | ☐ |
 
 : Review checks from Chapter 9
 
-## D.4 Part III: Network Design
+## D.4 Part III: Kubernetes Inside
 
 
-**Chapter 10: Virtual and Data Centre Network Design.**
+**Chapter 10: Kubernetes Internals.**
 
 | Check | Done |
 | :--- | :--- |
-| Solution ranges come from the enterprise address plan and are recorded. | ☐ |
-| Subnets follow tiers and zones and are sized for growth and platform consumption. | ☐ |
-| Pod addressing uses non-routed ranges or IPv6 unless direct reach is needed. | ☐ |
-| Spokes connect through the regional hub; external links go through the hub. | ☐ |
-| Shared network services run once in the hub and appear in resilience views. | ☐ |
-| Public entry points are few, recorded and behind web protection. | ☐ |
-| Security rules use groups or tags rather than addresses. | ☐ |
-| Data centre and colocation fabrics use spine-leaf with EVPN and VXLAN, managed from intent. | ☐ |
+| Control plane metrics, events and audit logs go to the central platform. | ☐ |
+| etcd runs with quorum across zones, or the control plane is managed. | ☐ |
+| Fairness rules give critical controllers priority over tools and reporting. | ☐ |
+| New controllers and tools are reviewed for how they read the API. | ☐ |
+| Large data stays out of config maps; events and old objects are cleaned. | ☐ |
+| Nodes reserve resources for the system, kubelet and runtime. | ☐ |
+| Broken nodes are cordoned, drained and replaced, not repaired by hand. | ☐ |
+| Clusters are upgraded on a schedule, after scanning for deprecated APIs and rehearsing. | ☐ |
 
 : Review checks from Chapter 10
 
-**Chapter 11: Connectivity Patterns.**
+**Chapter 11: Workloads, Scheduling and Autoscaling.**
 
 | Check | Done |
 | :--- | :--- |
-| Spokes connect through the hub; direct peerings are recorded exceptions. | ☐ |
-| Managed services are reached by private endpoints with public access disabled. | ☐ |
-| Private DNS zones are linked in every region and network that needs them. | ☐ |
-| Endpoint policies prevent access to resources outside the enterprise. | ☐ |
-| Partners reach functions through APIs unless network access is justified and time-boxed. | ☐ |
-| Users reach applications through zero trust access with per-application policies. | ☐ |
-| Administrators use privileged access management rather than a general VPN. | ☐ |
-| Dedicated links have diverse paths, encryption, and capacity for one path failing. | ☐ |
+| Workloads use the resource that fits: deployments, StatefulSets, DaemonSets or jobs. | ☐ |
+| Readiness and liveness probes are set, and liveness checks stay local. | ☐ |
+| Every namespace has default requests and limits, and quotas for shared clusters. | ☐ |
+| Requests are set from measured use and reviewed. | ☐ |
+| Replicas spread across zones by default; special nodes are tainted. | ☐ |
+| Autoscalers have realistic maximums and a fallback metric. | ☐ |
+| Metrics adapters run with several replicas and disruption budgets. | ☐ |
+| Node headroom and quotas are planned before known peaks. | ☐ |
 
 : Review checks from Chapter 11
 
-**Chapter 12: Load Balancing and Traffic Management.**
+**Chapter 12: Storage, Backup and Restore on Kubernetes.**
 
 | Check | Done |
 | :--- | :--- |
-| Each layer of the traffic path has one documented job and owner. | ☐ |
-| Readiness checks test what each instance needs to serve, not the whole system. | ☐ |
-| Multi-region solutions have a global entry that does not depend on manual DNS changes. | ☐ |
-| Traffic for writing paths moves only after the database is ready. | ☐ |
-| Cluster entry uses standard resources; controller-specific features are recorded. | ☐ |
-| External APIs go through an API gateway in every region that serves traffic. | ☐ |
-| Timeouts decrease from the outside in, and only one layer retries. | ☐ |
-| Rate limits and load shedding protect shared services; capacity is raised before known peaks. | ☐ |
+| Every stateful workload is listed, with what can be rebuilt and what must be restored. | ☐ |
+| Storage classes keep important volumes after claims are deleted. | ☐ |
+| Databases use their own backup methods with logs, not snapshots alone. | ☐ |
+| Backups go to a vault in another account and region, immutable for a set period. | ☐ |
+| Keys and secrets needed in a restore are available in the recovery region. | ☐ |
+| The restore order is written and automated: cluster, add-ons, secrets, data, workloads. | ☐ |
+| Partial restores are drilled monthly; full cluster restores quarterly. | ☐ |
+| Drill timings are compared with recovery objectives, and findings have owners. | ☐ |
 
 : Review checks from Chapter 12
 
-**Chapter 13: DNS, CDN and Edge Delivery.**
+**Chapter 13: Extending and Operating Clusters.**
 
 | Check | Done |
 | :--- | :--- |
-| Public DNS is hosted on a resilient service and monitored from outside. | ☐ |
-| Private resolvers and forwarding exist in more than one region. | ☐ |
-| Every name a solution depends on is listed in its design. | ☐ |
-| Cache keys include only what changes content, and include everything that does. | ☐ |
-| Assets use versioned names; purges are narrow and avoided before peaks. | ☐ |
-| Web firewall and DDoS protection cover every internet-facing entry point. | ☐ |
-| Origins accept traffic only from the edge. | ☐ |
-| Edge functions hold no business rules and deploy through reviewed pipelines. | ☐ |
+| Every operator and add-on has an owner, a pinned version and a review date. | ☐ |
+| Cloud resources have one owner each: a pipeline or a controller. | ☐ |
+| Controllers that create cloud resources have narrow rights and deletion protection. | ☐ |
+| Each cluster kind runs a standard add-on set from Git. | ☐ |
+| Upgrades run through a pipeline in rings with health criteria. | ☐ |
+| Services that block drains are reported and fixed before upgrades. | ☐ |
+| The fleet inventory is generated from clusters, with versions and owners. | ☐ |
+| Edge clusters update in waves with a fallback and a catch-up path. | ☐ |
 
 : Review checks from Chapter 13
 
-**Chapter 14: Service-to-Service Networking.**
+## D.5 Part IV: Networks in Practice
+
+
+**Chapter 14: TCP/IP for Infrastructure Engineers.**
 
 | Check | Done |
 | :--- | :--- |
-| East-west traffic is denied by default and allowed per call path. | ☐ |
-| Service-to-service traffic handling customer data uses mutual TLS with workload identities. | ☐ |
-| Mesh features are adopted one at a time, and each function's layer is documented. | ☐ |
-| Network policies come from observed flows and are checked against the design. | ☐ |
-| Discovery uses names, and clients respect time-to-live values. | ☐ |
-| Egress is limited to destinations the design needs. | ☐ |
-| Policies are deployed with the services they protect. | ☐ |
-| Flow checks before strict modes cover monthly and quarterly jobs. | ☐ |
+| The address plan avoids overlaps, and routes are summarized at boundaries. | ☐ |
+| Every route table is managed as code and reviewed for unexpected specific routes. | ☐ |
+| Idle timeouts of pools, load balancers, firewalls and NAT are known and aligned. | ☐ |
+| ICMP messages needed for path MTU discovery are allowed. | ☐ |
+| TCP segment sizes are clamped on tunnels for the smallest path, including backups. | ☐ |
+| NAT port use is monitored on busy gateways. | ☐ |
+| Certificate chains are complete and tested with strict clients. | ☐ |
+| BGP peers have filters, prefix limits and fast failure detection on critical links. | ☐ |
 
 : Review checks from Chapter 14
 
-## D.5 Part IV: Quality Attributes
-
-
-**Chapter 15: Availability and Multi-Zone Design.**
+**Chapter 15: Linux and Container Networking.**
 
 | Check | Done |
 | :--- | :--- |
-| Each solution's tier states which failure domains it must survive. | ☐ |
-| Every component in the request path is checked for zonal or regional placement. | ☐ |
-| Surviving zones can carry peak load without launching new capacity. | ☐ |
-| Dependencies are traced from flows and configuration, not only from diagrams. | ☐ |
-| Shared platform outages leave solutions running, if not changing. | ☐ |
-| Liveness checks test the process; readiness checks test what the instance needs. | ☐ |
-| Availability targets are backed by a calculation that includes every dependency. | ☐ |
-| Zone failure tests run regularly, and their findings are fixed. | ☐ |
+| Engineers can inspect pod and node namespaces with a ready debug image. | ☐ |
+| Interface MTUs match the overlay and tunnel overhead. | ☐ |
+| Host firewall rules are built into images or configuration, in one syntax. | ☐ |
+| Connection tracking use is monitored on busy nodes. | ☐ |
+| Node kernels are uniform and meet the plugin's eBPF requirements. | ☐ |
+| The network plugin was chosen deliberately and is upgraded through rings. | ☐ |
+| Pod address ranges are sized for the largest expected cluster. | ☐ |
+| Network policies are enforced, observed with flow records and tested. | ☐ |
 
 : Review checks from Chapter 15
 
-**Chapter 16: Disaster Recovery and Multi-Region Architecture.**
+**Chapter 16: Networks as Code.**
 
 | Check | Done |
 | :--- | :--- |
-| Each solution has recovery objectives per scenario, derived from business tolerance. | ☐ |
-| Topologies are chosen per component and checked against objectives. | ☐ |
-| Identity, DNS, certificates and partner paths are part of the recovery design. | ☐ |
-| Immutable copies live in a separate organization that production credentials cannot reach. | ☐ |
-| Code, images, secrets and pipelines needed for a rebuild are in the vault. | ☐ |
-| Every data store, including queues and indexes, has a replication or rebuild decision. | ☐ |
-| Replication lag is measured at peak and alerted against the recovery point. | ☐ |
-| Restores run monthly, failovers twice a year and rebuilds yearly, with results fed back. | ☐ |
+| Cloud networks, routes and firewall rules are in code with owners. | ☐ |
+| Address ranges are allocated from one system by pipelines. | ☐ |
+| Device configurations are generated from a source of truth and templates. | ☐ |
+| Controllers are driven from code, and changes made in their interfaces raise alerts. | ☐ |
+| The source of truth is measured for accuracy and changed through reviewed requests. | ☐ |
+| Model-driven interfaces and streaming telemetry are used where devices support them. | ☐ |
+| Network changes pass data checks, model analysis and labs before production. | ☐ |
+| Changes to many sites roll out in waves with health checks. | ☐ |
 
 : Review checks from Chapter 16
 
-**Chapter 17: Performance, Capacity and Observability.**
+**Chapter 17: DNS, Proxies, VPNs and Certificates in Practice.**
 
 | Check | Done |
 | :--- | :--- |
-| Capacity comes from a load model of the peak, built from business volumes and telemetry. | ☐ |
-| Headroom covers the loss of a zone, forecast error and spikes. | ☐ |
-| Known peaks are met by scaling in advance; autoscaling covers the rest. | ☐ |
-| Scaling signals match what limits each service. | ☐ |
-| Quotas, connections, ports and addresses are monitored with alerts before limits. | ☐ |
-| Load tests include external paths and egress, not only the solution's own services. | ☐ |
-| Monitoring starts from the user's view and explains it with service and resource signals. | ☐ |
-| Telemetry flows through one pipeline, with retention, sampling and availability in every region. | ☐ |
+| DNS zones and records are in code, with redundancy and monitoring. | ☐ |
+| Time to live values allow planned failovers. | ☐ |
+| Proxy and load balancer configuration is in code and validated before reload. | ☐ |
+| Health checks test application health, and retries happen at one layer. | ☐ |
+| Tunnels use agreed profiles, redundant endpoints and alerts on flaps. | ☐ |
+| Every certificate is in an inventory with an owner and expiry probes. | ☐ |
+| Public and internal certificates renew automatically, and services reload them. | ☐ |
+| The internal root is offline in hardware, with trust distribution and rotation planned. | ☐ |
 
 : Review checks from Chapter 17
 
-**Chapter 18: Cost-Aware Infrastructure Design.**
+**Chapter 18: Network Monitoring and Troubleshooting.**
 
 | Check | Done |
 | :--- | :--- |
-| Each design names its top cost drivers and a unit cost target. | ☐ |
-| Costs are allocated to solutions, and teams see their own costs regularly. | ☐ |
-| Main data flows show volumes and the charges they cause. | ☐ |
-| Storage traffic uses private or gateway endpoints, not NAT. | ☐ |
-| Internal calls prefer the same zone, with balance and fallback. | ☐ |
-| Resources are rightsized from measured use before commitments are bought. | ☐ |
-| Cost estimates appear in pull requests, with thresholds for approval. | ☐ |
-| Cost anomalies are detected daily. | ☐ |
+| Device metrics are collected at intervals short enough to see saturation. | ☐ |
+| Synthetic tests run from sites along business paths, with baselines. | ☐ |
+| Flow records are exported from routers, firewalls, clouds and clusters. | ☐ |
+| Engineers can capture packets remotely, with limits on access and retention. | ☐ |
+| Troubleshooting follows a method and records evidence. | ☐ |
+| Engineers know the standard tools and their pitfalls. | ☐ |
+| Cloud quotas and limits are monitored like capacity. | ☐ |
+| Effective routes and rules are checked, not only code. | ☐ |
 
 : Review checks from Chapter 18
 
-**Chapter 19: Identity, Access and Security by Design.**
+## D.6 Part V: Diagnosis, AI and Evolution
+
+
+**Chapter 19: Diagnosing Infrastructure.**
 
 | Check | Done |
 | :--- | :--- |
-| People, workloads and agents each have their own identities from trusted sources. | ☐ |
-| Workloads use workload identities; stored keys are exceptions with rotation. | ☐ |
-| Roles are defined per task in the design, with just-in-time elevation for admin work. | ☐ |
-| Guardrails deny dangerous actions regardless of role permissions. | ☐ |
-| Services are private by default, with a short list of designed entry points. | ☐ |
-| Keys for tier 1 data are customer-managed, replicated and tested in recovery. | ☐ |
-| Agents act through designed actions, with approval for changes above a threshold. | ☐ |
-| Agent identities are never members of human groups, and every action is logged. | ☐ |
+| Incidents start with a generated change timeline. | ☐ |
+| Resources are checked for utilization, saturation and errors; services for the golden signals. | ☐ |
+| Agents on nodes are included in component checks. | ☐ |
+| Metrics, logs, events and traces share common attributes. | ☐ |
+| Collectors are standard, managed as code and alert on missing data. | ☐ |
+| Monitoring tools accept open protocols, so they can be replaced. | ☐ |
+| AI assistants have read-only access and must show evidence. | ☐ |
+| New node images soak on canary pools before wide rollout. | ☐ |
 
 : Review checks from Chapter 19
 
-## D.6 Part V: Delivery and Transition
-
-
-**Chapter 20: Migrating Workloads.**
+**Chapter 20: AI-Assisted Infrastructure Engineering.**
 
 | Check | Done |
 | :--- | :--- |
-| Each component has a migration pattern and a follow-up plan where it was rehosted. | ☐ |
-| The cutover runbook has timed steps, owners, a point of no return and rollback criteria. | ☐ |
-| Rehearsals include a rollback. | ☐ |
-| Data moves by continuous replication with schema changes frozen. | ☐ |
-| Data is verified by counts, checksums and business checks. | ☐ |
-| DNS lifetimes are lowered in advance and callers use names, not addresses. | ☐ |
-| Callers are found from flow logs over at least a month, split by host and account. | ☐ |
-| The old system becomes read-only at cutover. | ☐ |
+| Agents take well-defined tasks whose results pipelines can check. | ☐ |
+| Agents run in sandboxes without production credentials. | ☐ |
+| Repositories have agent instructions with commands, conventions and forbidden changes. | ☐ |
+| Agent pull requests are small and show plan summaries first. | ☐ |
+| Policies block agent changes to protection, identity and exposure. | ☐ |
+| Tool servers run read-only with their own identities and audit logs. | ☐ |
+| A tested switch stops all agents and revokes their tokens. | ☐ |
+| Merged work, review effort, policy blocks and incidents are reported monthly. | ☐ |
 
 : Review checks from Chapter 20
 
-**Chapter 21: Multi-Cloud and Portable Solutions.**
+**Chapter 21: Infrastructure for Self-Hosted Models and Agents.**
 
 | Check | Done |
 | :--- | :--- |
-| Each solution records why it uses one provider or several. | ☐ |
-| Portability is decided per layer, with the cost priced against the risk. | ☐ |
-| Important data is kept in open formats and engines where exit plans require it. | ☐ |
-| Kubernetes workloads are provider-neutral; integrations sit in replaceable modules. | ☐ |
-| Work runs near data, and only results or features cross providers. | ☐ |
-| A second provider has a landing zone, guardrails and operations before workloads arrive. | ☐ |
-| Data copied between providers stays within permitted locations. | ☐ |
-| A real workload is moved periodically as portability evidence. | ☐ |
+| Accelerator nodes are tainted, labelled and built from tested driver combinations. | ☐ |
+| Accelerators are shared only with the isolation each workload needs. | ☐ |
+| Serving engines are benchmarked with real prompts and run behind the model gateway. | ☐ |
+| Model services scale on queue and token metrics, with request limits. | ☐ |
+| Agents run code in sandboxes with no metadata access and task-scoped tokens. | ☐ |
+| Approved weights are registered with licences and checksums and stored regionally. | ☐ |
+| Weights reach nodes through caches, not internet downloads. | ☐ |
+| Accelerator capacity is forecast, mixed by type and reviewed quarterly. | ☐ |
 
 : Review checks from Chapter 21
 
-**Chapter 22: Documenting Infrastructure Architecture.**
+**Chapter 22: Identity, Secrets and Hardening in Practice.**
 
 | Check | Done |
 | :--- | :--- |
-| Each solution has a small set of views for named readers. | ☐ |
-| Diagrams follow shared conventions with legends, dates and owners. | ☐ |
-| Views of what exists are generated from code, accounts and inventories. | ☐ |
-| Intent and reality are compared regularly, and drift goes to owners. | ☐ |
-| Significant infrastructure decisions and exceptions have decision records. | ☐ |
-| Runbooks use commands, link to the design and are tested in drills. | ☐ |
-| Documents live with the code and change in the same reviews. | ☐ |
-| Pipeline checks warn on broken links and stale review dates. | ☐ |
+| Workloads use workload identity with one identity per workload. | ☐ |
+| Pipelines use federated tokens with trust conditions on branch and environment. | ☐ |
+| Plan roles are read-only; apply roles are limited to protected branches. | ☐ |
+| Secrets live in a manager, are delivered at runtime and rotate without downtime. | ☐ |
+| A machine identity inventory shows owners, rights and last use. | ☐ |
+| Hosts and clusters follow baselines built into images and checked in pipelines. | ☐ |
+| Admission rules enforce pod security and signed images. | ☐ |
+| Patching is by scheduled rebuild, with an emergency path that has been rehearsed. | ☐ |
 
 : Review checks from Chapter 22
 
-**Chapter 23: Evolving Cloud Solutions.**
+**Chapter 23: Evolving Infrastructure Code.**
 
 | Check | Done |
 | :--- | :--- |
-| Solutions modernize in small steps measured against their quality targets. | ☐ |
-| Versions are upgraded on a calendar, within support windows. | ☐ |
-| Infrastructure debt has a register and a share of team capacity. | ☐ |
-| Retirement follows stages: find dependents, notify, read-only, stop, remove, clean up. | ☐ |
-| Partners receive new addresses, certificates and protocols with every notice. | ☐ |
-| Solutions have carbon per unit targets alongside unit costs. | ☐ |
-| New services enter through trials with exit criteria, then modules and guardrails. | ☐ |
-| Tier 1 solutions have yearly and triggered reviews, with findings tracked to closure. | ☐ |
+| Refactorings use moved blocks or scripted state moves, with plans showing no changes. | ☐ |
+| Refactoring and behaviour changes go in separate pull requests. | ☐ |
+| Tool choice is recorded and reviewed yearly, including licence terms. | ☐ |
+| Tool and provider versions are pinned in code and runner images. | ☐ |
+| Automated update requests are merged by owners on a schedule. | ☐ |
+| Deprecation warnings are collected and owned. | ☐ |
+| Unused infrastructure is isolated, confirmed and removed through code, with records. | ☐ |
+| Codebase health indicators are reviewed quarterly with agreed capacity. | ☐ |
 
 : Review checks from Chapter 23
 
@@ -385,15 +385,15 @@ This appendix turns the review checks of the chapters into one checklist. It ser
 
 | Sentence heard | Second question |
 | :--- | :--- |
-| "It runs in three zones." | Which resources, routes and dependencies live in only one of them? |
-| "We can fail over to the other region." | When was it last done, how long did it take, and what failed? |
-| "Autoscaling will handle the peak." | How long does it take, and which quota, address or port limit stops it? |
-| "The database is private." | Is public access disabled, and do names resolve privately in every region? |
-| "The backups are immutable." | Could an administrator of production delete them, and where are the keys? |
-| "The health check is green." | What does it test, and what does it ignore? |
-| "It is portable, it runs on Kubernetes." | Which storage, identity and balancer integrations would have to change? |
-| "The diagram shows it." | Was the diagram generated from the accounts, or drawn from memory? |
-| "The agent is read-only." | Which roles and groups does its identity have, and who checked? |
-| "Cost went up." | Per order or per request, what happened, and which flow caused it? |
+| "It is all in code." | Which resources were created by hand, and when did the drift report last run? |
+| "The plan looks fine." | Which resources does it destroy or replace, and who read that part? |
+| "We can rebuild it from code." | When was it last rebuilt, how long did it take, and what was done by hand? |
+| "The images are patched." | When was each running image last rebuilt and redeployed? |
+| "The backups run every night." | When was the last restore into another region, and how long did it take? |
+| "The upgrade went fine in test." | Do test clusters run the same add-ons, images and node kinds as production? |
+| "The network is up." | Up for which traffic, at which packet size, measured from where? |
+| "Certificates renew automatically." | Which ones do not, and who has pinned an intermediate certificate? |
+| "The agent only opens pull requests." | Which tokens does it hold, and which changes are blocked whatever the review says? |
+| "There are no long-lived keys." | What does the audit log say about keys used in the last 90 days? |
 
 : Sentences that call for a second question

@@ -1,27 +1,27 @@
 # Conclusions {.unnumbered}
 
-This handbook has followed the infrastructure of solutions from requirements to retirement. Its chapters describe many choices, but a few principles recur in all of them.
+This handbook has followed infrastructure from the first administrator session to the retirement of old code. Its chapters describe many tools and techniques, but a few principles recur in all of them.
 
 ## Principles
 
-1. **Requirements with numbers.** Availability, recovery, latency, capacity and cost targets are stated with numbers and conditions, and each has a test (Chapters 2 and 17).
-2. **References before invention.** Reference designs and well-architected reviews carry the enterprise's experience; deviations are recorded decisions (Chapter 4).
-3. **The workload chooses the platform.** Compute and storage follow load patterns, state and constraints, from a short list of approved platforms (Chapters 5–7).
-4. **Isolation by default for agents.** Code written by agents runs in sandboxes, and agents act through designed actions with their own identities (Chapters 8 and 19).
-5. **Names, paths and limits are design.** Address ranges, DNS, egress, ports and quotas are decided early, because they fail late and loudly (Chapters 10, 11 and 17).
-6. **Private by default.** Services have no public exposure except through a few designed entry points, and origins accept traffic only from them (Chapters 11, 13 and 19).
-7. **Failure domains are traced, not assumed.** Every component and dependency is placed across zones with capacity to spare, and tests remove zones regularly (Chapter 15).
-8. **Recovery is tested end to end.** Failover moves identity, DNS, traffic and data together; rebuilds come from a vault that production cannot touch (Chapter 16).
-9. **Cost per unit.** Unit costs and the data paths behind transfer charges are part of the design review (Chapter 18).
-10. **Documents generated from reality.** Views of what exists come from code, accounts and flows, and drift is reported (Chapter 22).
-11. **Small steps over big rewrites.** Solutions modernize, retire and adopt new services through staged changes and trials with exit criteria (Chapters 20 and 23).
+1. **Code is the source of truth.** Infrastructure, configuration, networks and clusters are described in code. Hand changes are written back or removed (Chapters 5, 9 and 16).
+2. **The pipeline is the only writer.** People and agents propose changes; reviewed pipelines with short-lived credentials apply them (Chapters 6, 20 and 22).
+3. **Rebuild rather than repair.** Servers, nodes and images are replaced from code, and patching means rebuilding (Chapters 3, 7 and 10).
+4. **Test before production.** Plans, policies, labs and rings catch changes before they reach production (Chapters 8, 13 and 16).
+5. **Know the machine underneath.** Kernels, namespaces, control planes and packets explain most faults that tools hide (Chapters 2, 10, 14 and 15).
+6. **Restores are proved, not assumed.** Backups count only after a restore into a fresh cluster in another region (Chapter 12).
+7. **Measure the signals that matter.** Utilization, saturation, errors and user-facing tests, with common context and alerts on missing data (Chapters 18 and 19).
+8. **Find the cause before the fix.** A method, a change timeline and comparisons find causes; restarts only hide them (Chapters 18 and 19).
+9. **Agents work inside guardrails.** Agents run in sandboxes, read through audited tools and never hold apply rights (Chapters 4, 20 and 21).
+10. **No standing keys.** Workloads, pipelines and people use federated, short-lived credentials; secrets that remain live in a manager (Chapter 22).
+11. **Small, steady upgrades.** Tools, providers, clusters and certificates are kept current in small steps, before a deadline forces a cliff (Chapters 13, 17 and 23).
 
 ## What the Reference Retailer Learned
 
-The order platform appeared in most chapters. In year 1 it was designed in six weeks, with six views and 31 decision records. Its first regional failover took 5 hours 40 minutes against a 4-hour target. In year 2 a load test stopped at three quarters of the Black Friday plan because pods ran out of addresses. A zone power problem stopped card payments for 38 minutes because payment egress used one zone. A cache key with tracking tags cut the image hit ratio to 61 %. Each failure led to a rule.
+The retailer's infrastructure group appeared in every chapter. In year 1 about 40 % of its cloud resources had been made by hand. Changes went through tickets, and toil took about 55 % of engineers' time. Its first test environment rebuild took two days and fourteen manual steps. A monthly failover test showed that large files could not cross the stores' backup links. A reporting tool slowed a production API server for an hour. An autoscaler froze for 35 minutes on the busiest morning of the month. Each failure led to a rule.
 
-In year 3 the same platform carried the busiest week of the year with checkout at 620 ms, moved to the second region during a real outage, and was rebuilt from the vault in 22 hours in an exercise. Its last virtual machines were retired in month 34. None of this came from one design. It came from designs that were tested, measured and corrected.
+By year 3 about 97 % of resources came from about 600 modules in code. The test environment was rebuilt every month in two hours. All 228 clusters were upgraded in ten weeks. Store network changes took a working day instead of six. Expired certificates caused no outages, no human access keys remained, and an agent drafted most of the module changes for a new tool version. None of this came from one project. It came from small changes that were tested, measured and kept.
 
 ## Where to Go Next
 
-Readers who set the enterprise direction for providers, landing zones and networks continue with the *Enterprise Cloud Strategy Handbook*. Readers who build the designs in code, clusters and networks continue with the *Infrastructure Engineering Handbook*. The security, data and AI books go deeper on the controls, stores and models that run on this infrastructure.
+Readers who set the enterprise direction for providers, landing zones and standards continue with the *Enterprise Cloud Strategy Handbook*. Readers who design the infrastructure of solutions continue with the *Cloud and Network Architecture Handbook*. The *Secure Software Delivery Handbook* goes deeper on the security of pipelines and infrastructure code. The security, data and AI books cover the controls, stores and models that run on this infrastructure.

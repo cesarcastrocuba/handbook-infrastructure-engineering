@@ -1,149 +1,157 @@
-# Appendix B — Solution Infrastructure Artifact Templates
+# Appendix B — Infrastructure Engineering Artifact Templates
 
-These templates turn the decisions of the chapters into records that can be reviewed, versioned and found again. Each is short on purpose: one to three pages. Keep them in the solution's repository, with an owner and a review date. Fields marked as required are the minimum for a review (Appendix D).
+These templates turn the practices of the chapters into records that can be reviewed, versioned and found again. Each is short on purpose: one to three pages. Keep them in the repository they describe, with an owner and a review date. Fields marked as required are the minimum for a review (Appendix D).
 
 | Artifact | Purpose | Main chapters |
 | :--- | :--- | :--- |
-| Infrastructure requirements | The measurable targets of one solution | 2 |
-| Responsibility matrix | Who does what for each managed service | 3 |
-| Compute and storage choice | The platform for each component and why | 5–7 |
-| Network design | Networks, ranges, paths and entry points | 10–13 |
-| Recovery design | Objectives, topology, replication and tests | 16 |
-| Load model and capacity plan | Load per business event and capacity at peak | 17 |
-| Cost model | Cost drivers, unit cost and data paths | 18 |
-| Role and permission matrix | Identities, roles and actions, agents included | 19 |
-| Cutover runbook | Steps, owners, point of no return and rollback | 20 |
-| Retirement plan | Stages, dependents and clean-up | 23 |
+| Module README | How to use, change and upgrade a module | 5, 6, 23 |
+| Image specification | What a base image contains and how it is rebuilt | 3, 7 |
+| Account request | The data a vending pipeline needs | 6 |
+| Cluster add-on record | The standard add-on set of a cluster kind | 13 |
+| Upgrade plan | Rings, criteria and rollback for a fleet upgrade | 10, 13 |
+| Restore runbook | Order, timings and checks of a restore | 12 |
+| Network change request | Intent, tests and waves of a network change | 16 |
+| Troubleshooting record | Symptom, scope, tests and cause of a fault | 18, 19 |
+| Agent task profile | What an agent may do in a repository | 20 |
+| Machine identity record | Owner, rights and rotation of a non-human identity | 22 |
 
-: Artifacts of solution infrastructure design
+: Artifacts of infrastructure engineering
 
-## B.1 Infrastructure Requirements
-
-| Field | Content |
-| :--- | :--- |
-| Solution and tier (required) | Name, owner, enterprise tier |
-| Availability target (required) | Percentage per month, definition of usable, exclusions |
-| Recovery objectives (required) | RPO and RTO per scenario: zone, region, destructive attack |
-| Performance targets | Latency percentiles per function, latency budget per hop |
-| Load | Business volumes, peak factors, growth |
-| Data and residency | Data classes, permitted locations |
-| Edge and offline | Functions that must work without the network, and for how long |
-| Cost target | Unit cost per business event |
-| Tests | The test that proves each target, and its cadence |
-
-: Template for infrastructure requirements
-
-## B.2 Responsibility Matrix
+## B.1 Module README
 
 | Field | Content |
 | :--- | :--- |
-| Service | Each managed service and platform the solution uses |
-| Tasks | Patching, scaling, backup, restore testing, monitoring, access, keys |
-| Owner per cell (required) | Provider, platform team or solution team; no empty cells |
-| Evidence | Where each task is shown to happen |
+| Name and owner (required) | Module name, owning team, contact |
+| Purpose (required) | What the module creates and the reference design it follows |
+| Inputs and outputs (required) | Variables with defaults; outputs other modules use |
+| Defaults that matter | Exposure, encryption, deletion protection, sizes |
+| Versions | Supported major versions; tool and provider constraints |
+| Examples | A tested example per common use |
+| Upgrade notes | Breaking changes and moved resources per version |
+| Tests | What the pipeline tests and where |
 
-: Template for a responsibility matrix
+: Template for a module README
 
-## B.3 Compute and Storage Choice
-
-| Field | Content |
-| :--- | :--- |
-| Component | Name and function |
-| Load pattern and state | Steady, spiky or batch; stateless or stateful |
-| Platform chosen (required) | From the approved list, with the reason |
-| Storage and data store | Class, engine, replication and backup |
-| Limits | Quotas, sizes and capacity that may constrain it |
-| Alternatives considered | With the reason each was rejected |
-| Decision record | Link |
-
-: Template for a compute and storage choice
-
-## B.4 Network Design
+## B.2 Image Specification
 
 | Field | Content |
 | :--- | :--- |
-| Networks and ranges (required) | Per account, region and zone; pod and service ranges |
-| Connectivity | Hub attachments, peering, private endpoints, links |
-| Entry points (required) | Public and partner entries, with protection and owners |
-| DNS | Public and private zones, split names, resolver paths per region |
-| Service networking | Network policies, mesh, egress allow lists |
-| Main flows | With daily volumes and charges |
+| Image and owner (required) | Name, kind (server or container base), owning team |
+| Contents (required) | Base, packages, agents, users, trust stores |
+| Hardening (required) | Baseline followed, recorded exceptions |
+| Build and signing | Pipeline, provenance, signature, software bill of materials |
+| Rebuild cadence (required) | Scheduled rebuild, emergency path, redeploy window |
+| Tests | Start-up, boot on the real provisioning path, function tests |
+| Consumers | Teams and systems that use the image |
+| Retirement | When and how old versions are withdrawn |
 
-: Template for a network design
+: Template for an image specification
 
-## B.5 Recovery Design
-
-| Field | Content |
-| :--- | :--- |
-| Objectives per scenario (required) | Zone, region, destructive attack, provider exit |
-| Topology per component | Active-active, warm standby, pilot light, backup and restore |
-| Data stores | Replication or rebuild decision for each, with lag at peak |
-| Dependencies in the recovery region | Identity, DNS, certificates, keys, partner allow lists |
-| Vault contents | Code, images, data, keys and pipelines for a rebuild |
-| Tests (required) | Restore, failover and rebuild cadence; last results |
-
-: Template for a recovery design
-
-## B.6 Load Model and Capacity Plan
+## B.3 Account Request
 
 | Field | Content |
 | :--- | :--- |
-| Business events | Orders, visits, messages, with volumes |
-| Load per event | Calls, writes and bytes per component |
-| Peak and headroom (required) | Peak factor, zone loss, forecast margin |
-| Capacity per component | Instances, database size, connections, ports |
-| Scaling | Signals, speed, scheduled scaling for known events |
-| Load test | Scope, external paths included, last result |
+| Owner and cost centre (required) | Accountable person and budget code |
+| Purpose and environment (required) | Solution, environment, organizational unit |
+| Data classification (required) | Highest data class the account will hold |
+| Network size | Address range size from the address plan |
+| Budget and alerts | Monthly budget and alert thresholds |
+| Approvals | Manager and cloud foundation approval |
+| Expiry | Review or deletion date for temporary accounts |
 
-: Template for a load model and capacity plan
+: Template for an account request
 
-## B.7 Cost Model
-
-| Field | Content |
-| :--- | :--- |
-| Unit and target (required) | Business unit and target cost per unit |
-| Top cost drivers | Three to five, with monthly estimates |
-| Data paths | Flows that cause transfer or processing charges |
-| Commitments | Baseline covered and coverage target |
-| Guardrails and thresholds | Approval thresholds for cost changes |
-
-: Template for a cost model
-
-## B.8 Role and Permission Matrix
+## B.4 Cluster Add-on Record
 
 | Field | Content |
 | :--- | :--- |
-| Identity | Person group, workload or agent |
-| Role and permissions (required) | Actions and resources, scoped |
-| Elevation | Just-in-time rules and approvers |
-| Agent actions | Designed actions, limits and approval thresholds |
-| Guardrails | Deny rules that apply regardless of role |
-| Review | Last review date and unused permissions removed |
+| Cluster kind and version (required) | Regional, dedicated or edge; Kubernetes version |
+| Add-ons (required) | Name, version and owner of each add-on |
+| Install order | Layers: network, storage, security, observability, delivery |
+| Compatibility | Supported Kubernetes versions per add-on |
+| Configuration source | Git path for the set and its overlays |
+| Review date | Next review of versions and owners |
 
-: Template for a role and permission matrix
+: Template for a cluster add-on record
 
-## B.9 Cutover Runbook
-
-| Field | Content |
-| :--- | :--- |
-| Window and readiness (required) | Window, readiness criteria and go or no-go decision |
-| Steps | Timed steps with owners and commands |
-| Point of no return (required) | The step and the decision before it |
-| Rollback | Criteria, steps and reverse replication |
-| Callers | Checked against flow logs, by host and account |
-| Communication | Notices, status channel and contacts |
-
-: Template for a cutover runbook
-
-## B.10 Retirement Plan
+## B.5 Upgrade Plan
 
 | Field | Content |
 | :--- | :--- |
-| System and reason | What retires and why |
-| Dependents (required) | Internal and external, from flows and contracts |
-| Notices | Dates, and new addresses, certificates and protocols for partners |
-| Stages | Read-only, stopped and removed dates |
-| Clean-up | DNS, rules, routes, roles, monitoring, inventory, contracts |
-| Data | Archive or deletion per retention rules |
+| Scope (required) | Clusters, node pools or stacks, and target versions |
+| Preparation | Deprecated API scan, add-on updates, blocking workloads |
+| Rings (required) | Order of rings and soak period for each |
+| Promotion criteria (required) | Signals that allow the next ring |
+| Windows | Allowed times, freezes, store hours |
+| Rollback | What can be rolled back and the rebuild path where it cannot |
+| Evidence | Where results and timings are recorded |
 
-: Template for a retirement plan
+: Template for an upgrade plan
+
+## B.6 Restore Runbook
+
+| Field | Content |
+| :--- | :--- |
+| Scope and objectives (required) | What is restored; recovery point and time objectives |
+| Prerequisites | Backups, keys, registries and quotas in the target region |
+| Order (required) | Cluster, add-ons, secrets, data, workloads, traffic |
+| Steps and owners | Each step with its owner and expected time |
+| Verification (required) | Data checks and business tests |
+| Last drill | Date, timings and open findings |
+
+: Template for a restore runbook
+
+## B.7 Network Change Request
+
+| Field | Content |
+| :--- | :--- |
+| Intent (required) | What changes and why, in data or template terms |
+| Scope | Sites, devices and paths affected |
+| Tests (required) | Data checks, model analysis, lab results |
+| Waves (required) | Pilot sites, waves and health checks |
+| Rollback | How the previous configuration is reapplied |
+| Verification | Checks after each wave |
+
+: Template for a network change request
+
+## B.8 Troubleshooting Record
+
+| Field | Content |
+| :--- | :--- |
+| Symptom (required) | What fails, for whom, since when |
+| Scope | What fails and what works; time pattern |
+| Change timeline | Changes in the window |
+| Layers and components checked | With evidence for each |
+| Hypotheses and tests (required) | Each hypothesis and the test that confirmed or rejected it |
+| Cause and fix (required) | Verified cause and the fix applied |
+| Prevention | New checks, alerts or rules |
+
+: Template for a troubleshooting record
+
+## B.9 Agent Task Profile
+
+| Field | Content |
+| :--- | :--- |
+| Repository and owner (required) | Where the agent works and who owns the profile |
+| Allowed tasks (required) | Task types, such as version upgrades or drift fixes |
+| Forbidden changes (required) | Protection flags, identity, exposure, state settings |
+| Tools | Tool servers and their modes |
+| Limits | Pull request size, rate, environments |
+| Review rules | Required reviewers; second review for destroyed resources |
+| Stop procedure | How to stop the agent and revoke its tokens |
+
+: Template for an agent task profile
+
+## B.10 Machine Identity Record
+
+| Field | Content |
+| :--- | :--- |
+| Identity (required) | Role, service account or key, and where it is used |
+| Owner (required) | Team and contact |
+| Rights | Roles and resources, with templates used |
+| Credential type (required) | Federated, workload identity, or stored secret |
+| Rotation | Schedule and last rotation, for stored secrets |
+| Last use | Date and source from audit logs |
+| Review | Next review date |
+
+: Template for a machine identity record

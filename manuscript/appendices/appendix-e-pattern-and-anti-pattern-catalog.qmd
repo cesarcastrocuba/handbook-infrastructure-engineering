@@ -6,62 +6,63 @@ This catalog names the recurring solutions and mistakes of the book. Patterns ar
 
 | Pattern | Problem | Solution | Chapter |
 | :--- | :--- | :--- | :--- |
-| Six views, recorded decisions | Designs that reviewers cannot check | A small set of views for named readers and a decision record for each significant choice | 1, 22 |
-| Measurable infrastructure requirements | Targets such as "highly available" that no test can fail | Targets with numbers, conditions and tests, derived from business impact | 2 |
-| Latency budget per hop | Response times that nobody owns | The page or call budget divided between edge, network, services and data | 2 |
-| Responsibility matrix per service | Tasks that fall between provider and team | Service by task table with an owner for every cell, restore tests included | 3 |
-| Reference design plus fitness functions | Each team reinvents the same infrastructure | Enterprise reference designs with automated checks that block, warn or report | 4 |
+| Toil budget | Engineers busy with repeated manual work | Measure toil and cap it, then automate the largest items first | 1 |
+| Managed sessions instead of keys | Thousands of SSH keys and shared bastions | Sessions through the provider or short-lived certificates, logged and tied to identity | 2 |
+| Few bases, rebuilt on schedule | Dozens of images patched by hand | A small set of base images, rebuilt and redeployed on a fixed cadence with an emergency path | 3 |
+| MicroVM per untrusted task | Agent or customer code with access to the host | A microVM per task, no metadata endpoint, egress through a gateway | 4 |
 
 : Foundation patterns
 
-## E.2 Compute and Storage Patterns
+## E.2 Infrastructure as Code Patterns
 
 | Pattern | Problem | Solution | Chapter |
 | :--- | :--- | :--- | :--- |
-| Short list of compute platforms | Every team chooses its own runtime | A few approved platforms with a calibration of typical workloads | 5 |
-| Few shared clusters in rings | Dozens of clusters to upgrade | Shared clusters per environment and region, upgraded in rings, with requests and quotas enforced | 6 |
-| Storage classes by failure domain | Volumes that fail with their zone | Zonal and regional classes, snapshots to a separate account, immutable for a set period | 7 |
-| Sandbox per agent session | Agent-generated code with broad reach | A microVM or sandbox per session, egress through a gateway, per-session tokens | 8 |
-| Store that works offline | Stores stopped by a wide-area outage | Local services, local token validation and queues that catch up, tested longer than the design limit | 9 |
+| Small stacks with remote state | Large stacks that are slow and risky to change | Stacks split by lifecycle and owner, state in a locked remote backend | 5 |
+| Versioned modules with examples | Copied code that drifts apart | A module library with versions, tested examples and owners | 6 |
+| Account vending from a pull request | New accounts that take weeks | A pipeline that creates, configures and registers accounts from a reviewed request | 6 |
+| One image pipeline for all targets | Server and container images built differently | One pipeline that builds, tests on the real boot path, signs and publishes | 7 |
+| Policy on the plan | Unsafe defaults reaching production | Policies checked on every plan, with recorded exceptions | 8 |
+| Rebuild as a routine | Environments nobody can recreate | Environments rebuilt from code on a schedule, timed and recorded | 9 |
 
-: Compute and storage patterns
+: Infrastructure as code patterns
 
-## E.3 Network Design Patterns
-
-| Pattern | Problem | Solution | Chapter |
-| :--- | :--- | :--- | :--- |
-| Non-routed pod ranges | Clusters that exhaust routable addresses | Pod ranges outside the routed plan, nodes and entries on routable subnets | 10 |
-| Private by endpoint, public off | Managed services reachable from the internet | Private endpoints with private DNS in every region and public access disabled by guardrail | 11, 19 |
-| Step-wise traffic shift | Region moves that overload the receiving side | Global entry, pre-scaling and weights in steps after the data is ready | 12 |
-| Lean cache key | Low hit ratios and overloaded origins | Keys with only what changes content, versioned assets, origin locked to the edge | 13 |
-| Flows before policies | Network policies that break real calls | Flow logs over at least a month, then default deny and strict mutual TLS per namespace | 14 |
-
-: Network design patterns
-
-## E.4 Quality Attribute Patterns
+## E.3 Kubernetes Patterns
 
 | Pattern | Problem | Solution | Chapter |
 | :--- | :--- | :--- | :--- |
-| Dependency trace | Single-zone resources hidden in multi-zone designs | Walk the request path with flows and configuration; zone isolation game days | 15 |
-| Warm standby with tested runbook | Regional recovery measured in many hours | A smaller running copy, scaled up by commands, tested twice a year | 16 |
-| Rebuild from the vault | Recovery from attacks that reach production | Code, signed images, data and keys in a separate organization; yearly rebuild exercise | 16 |
-| Load model from business volumes | Capacity planned from averages | Calls and writes per business event, peak factors and headroom, egress included in tests | 17 |
-| Flows with volumes and charges | Transfer charges nobody can explain | Data paths with volumes and costs in the network view; storage endpoints; zone-local reads | 18 |
-| Designed actions for agents | Agents with broad cloud permissions | An actions service with limits and approvals; agent identities outside human groups | 19 |
+| Protected API server | Clients that overload the control plane | Priority and fairness rules, watches instead of repeated lists, limits per client | 10 |
+| Requests from measurement | Pods that are evicted or waste nodes | Requests set from observed use, limits where they protect neighbours | 11 |
+| Redundant scaling path | Autoscaling that stops with one component | Supporting components with several replicas and alerts on stale metrics | 11 |
+| Restore into another region | Backups that have never been restored | Regular restores of a cluster and its data into a second region, against a target time | 12 |
+| Add-on set per cluster kind | Clusters that differ in small ways | One versioned add-on set per kind, delivered by GitOps | 13 |
+| Upgrades in rings | Fleets that fall versions behind | Sandbox, non-production, production and edge waves with promotion criteria | 13 |
 
-: Quality attribute patterns
+: Kubernetes patterns
 
-## E.5 Delivery and Transition Patterns
+## E.4 Network Patterns
 
 | Pattern | Problem | Solution | Chapter |
 | :--- | :--- | :--- | :--- |
-| Read-only at cutover | Forgotten callers writing to the old system | The old system becomes read-only when names switch, so missed callers fail loudly | 20 |
-| Results across providers | Raw data moved between clouds | Work runs near data; features or results cross providers | 21 |
-| One model, many views | Hand-drawn diagrams that disagree with the accounts | Views generated from code, inventories and flows, with a weekly drift report | 22 |
-| Retirement in stages | Old infrastructure that nobody dares to switch off | Find dependents, notify partners with new addresses, read-only, stop, remove, clean up | 23 |
-| Trial with exit criteria | New services adopted by accident | Time-boxed trials, then a module and guardrails, or a recorded stop | 23 |
+| MTU known on every path | Large packets lost silently | Path MTU measured on every link and tunnel, ICMP needed for discovery allowed | 14 |
+| eBPF data path with rollout per node pool | Slow rule chains and blind spots | An eBPF network plugin moved node pool by node pool, with flow visibility | 15 |
+| Network intent in data | Device changes by ticket and by hand | A source of truth, templates and pipelines with tests and waves | 16 |
+| Automated certificate lifecycle | Certificates that expire in production | ACME or internal authorities with short lifetimes, inventory and alerts | 17 |
+| Traffic classes for critical flows | Payments lost behind bulk traffic | Quality of service classes and shaping at the site edge, tested under load | 18 |
 
-: Delivery and transition patterns
+: Network patterns
+
+## E.5 Diagnosis, AI and Evolution Patterns
+
+| Pattern | Problem | Solution | Chapter |
+| :--- | :--- | :--- | :--- |
+| Method before tools | Diagnosis by guess and restart | Scope, timeline, layers and hypotheses tested one at a time | 18, 19 |
+| Collectors as code | Telemetry agents configured by hand | Collector configuration versioned, tested and rolled out like other code | 19 |
+| Agents inside guardrails | Agents that change infrastructure unsafely | Task profiles, forbidden changes enforced by policy, review of destroyed resources | 20 |
+| Weights from the internal registry | Model servers that depend on a public hub | Model files mirrored, scanned and served from internal storage | 21 |
+| Federated identity everywhere | Long-lived keys in pipelines and scripts | Workload identity and federation, with an inventory of the few remaining keys | 22 |
+| Upgrades as campaigns | Tool or provider changes stuck halfway | Inventory, automated changes, waves and a closing date | 23 |
+
+: Diagnosis, AI and evolution patterns
 
 
 ## E.6 Anti-Patterns
@@ -73,148 +74,148 @@ Each anti-pattern comes from the Common Pitfall of a section. The first column g
 
 | Anti-pattern | What goes wrong, and the remedy | Section |
 | :--- | :--- | :--- |
-| Designing the enterprise again | A solution architect chooses a new provider for one service because its managed queue looks better. The choice bypasses sourcing and exit planning. Apply enterprise choices and raise an exception when they do not fit. | 1.1 |
-| One diagram for every audience | A crowded diagram shows networks, traffic, security zones and costs together. Nobody can read it, and incidents rely on memory. Keep separate views over one component list. | 1.2 |
-| Building beside the landing zone | A team creates its own accounts with a card payment to move faster. Logging, guardrails and network links are missing, and an audit finds three such accounts. Use the vending process and ask for exceptions. | 1.3 |
-| Records written after the fact | A team writes decision records a month after go-live to pass an audit. The records describe the result but not the options or reasons. Write records when the decision is made. | 1.4 |
-| Skipping the prototype | A design assumes that a managed queue keeps order under load. Production testing shows it does not, and the order service needs a redesign. Test risky assumptions early. | 1.5 |
-| Requirements as adjectives | A design document asks for a "highly available, scalable and secure" platform. The team builds three regions; the business needed one region with fast recovery. State targets as numbers with sources. | 2.1 |
-| Forgetting the recovery load | A design sizes the link to the second region for normal replication. During a recovery test, resynchronizing the database takes 14 hours instead of one. Size links for recovery as well as normal running. | 2.2 |
-| Budgets only for the happy path | Store stock lookups meet their target on fibre. On the cellular backup link they take three seconds, and staff stop using handhelds. Set targets for degraded paths too. | 2.3 |
-| Residency for the database only | A design keeps order data in EU regions. Logs with customer emails go to a monitoring service in another continent. Cover logs, backups, replicas and support access. | 2.4 |
-| Tests that cannot fail | A recovery test restores a database into an empty environment and calls it a success. Nobody checks that the application can use the restored data. Define success from the user's side. | 2.5 |
-| Lifting and shifting forever | A team moves virtual machines to IaaS as a first step and never takes a second. Patching and backup work stays the same, and cloud costs rise. Plan the next step when choosing IaaS. | 3.1 |
-| Assuming a service exists everywhere | A design uses a managed service in the primary region. During a recovery test the team finds it missing in the second region. Check every region in the design. | 3.2 |
-| Managed means done | A team uses a managed cache and assumes the provider backs it up. A failure loses the cache's session data and every customer is logged out. Read the responsibility split for each service. | 3.3 |
-| Scaling into a wall | A promotion drives traffic up and the autoscaler requests more instances. The account's core quota stops it at 60 % of what is needed. Monitor quotas and raise them before peaks. | 3.4 |
-| Self-running for portability | A team runs its own database cluster on virtual machines to avoid lock-in. It spends a third of its time on operations and has two outages in a year. Weigh portability against operational cost. | 3.5 |
-| The copied provider diagram | A team copies a provider's reference architecture for a web application. It uses services outside the enterprise's allowed list and a network layout that conflicts with the landing zone. Adapt references to the enterprise before teams use them. | 4.1 |
-| Reviewing one pillar only | A team reviews its platform for security and reliability. Nobody asks about cost, and the platform pays for idle recovery capacity at full size. Cover every pillar, even briefly. | 4.2 |
-| Self-review with friendly questions | A team facilitates its own review and rates every finding low. The first regional failure proves one of them high. Use an outside facilitator. | 4.3 |
-| Checks nobody owns | A team adds 60 checks in one month. Violations pile up in a report without owners, and teams learn to ignore it. Give every check an owner and a threshold. | 4.4 |
-| The perpetual backlog | A review finds a single-zone dependency rated high. It stays in the backlog for 14 months behind features. A zone failure causes the outage the review predicted. Reserve capacity for high risks. | 4.5 |
+| Engineering as order taking | Engineers build whatever a ticket asks, one resource at a time. The estate grows inconsistent and every request takes days. Build reusable modules and self-service paths, and reserve tickets for exceptions. | 1.1 |
+| Build and forget | A project builds infrastructure carefully and leaves no patching plan, owner or retirement path. Two years later nobody knows whether it can be switched off. Give every resource an owner and a lifecycle state at build time. | 1.2 |
+| Keys on laptops | Engineers keep long-lived cloud keys in configuration files to save time. One stolen laptop exposes production. Use single sign-on with short-lived credentials and remove stored keys. | 1.3 |
+| Code beside clicks | Teams adopt infrastructure code but still fix urgent problems in consoles. The next pipeline run undoes the fix or fails on drift. Make the console read-only for production and bring every fix back into code. | 1.4 |
+| On-call without ownership | A central operations team carries the pager for clusters it did not build and cannot change. Every incident waits for the builders. Put builders on call for what they own, or give operators the right to change it. | 1.5 |
+| Tuning by folklore | Engineers copy kernel settings from old forums without measuring. One setting doubles memory use and nobody knows why it is there. Change a parameter only with a measurement, a reason and a record in code. | 2.1 |
+| Logs that stay on the box | A server fails and is replaced automatically. Its logs, which held the cause, are gone. Forward logs centrally from every server and container before anything else. | 2.2 |
+| Data on the root volume | An application writes uploads to its own directory on the root volume. One busy day fills it, and the server cannot write logs or boot cleanly. Put data and logs on separate volumes. | 2.3 |
+| Console automation | A team automates a task by recording clicks in a browser tool. The console changes and the automation breaks silently. Use the provider's API, command line or infrastructure code instead. | 2.4 |
+| The forever key | An engineer's public key stays on hundreds of servers years after they leave. Nobody can say which keys are still used. Replace keys with managed sessions or short-lived certificates. | 2.5 |
+| Latest from anywhere | Teams build from public images tagged "latest". A tag changes under them and a build breaks or pulls in a compromised layer. Use owned base images from the internal registry, pinned by digest. | 3.1 |
+| Mutable by habit | A team moves to an image-based host and then installs tools on it by remounting the root file system. The host drifts and updates fail. Put tools in containers and change hosts only through new images. | 3.2 |
+| Models in every image | A team builds each model version into its serving image. Images reach 30 gigabytes and node start-up takes 20 minutes. Load models from a registry and cache them on nodes. | 3.3 |
+| Signatures nobody checks | A team signs every image but no cluster verifies signatures. An unsigned image runs in production without anyone noticing. Enforce verification at admission, starting in audit mode. | 3.4 |
+| Rebuilt but not redeployed | The pipeline rebuilds images weekly, but services deploy only when their code changes. Some run images a year old. Measure running image age and open automatic update requests. | 3.5 |
+| Overcommit by default | A platform runs at four virtual CPUs per core because it always has. The busiest night of the year slows every guest at once. Set overcommit from measured ready time and keep critical guests on reserved capacity. | 4.1 |
+| Migration without the ecosystem | A team converts virtual machines to a new hypervisor and then finds that backup, monitoring and security agents do not support it. The move stalls half-done. Test every tool around the platform before converting guests. | 4.2 |
+| Isolation assumed | A team runs untrusted code in ordinary containers and calls it a sandbox. A kernel exploit or a mounted socket gives the code the host. Use microVMs or sandboxed runtimes for untrusted code. | 4.3 |
+| The metadata escape | A sandbox blocks the internet but allows link-local addresses. Code in it reads the cloud metadata service and obtains the host's role credentials. Block metadata endpoints from guests and give hosts minimal roles. | 4.4 |
+| The permanent test | A test environment built for one week is still running a year later, with a public address and an old image. Tag every test resource with an expiry and delete it automatically. | 4.5 |
 
 : Anti-patterns of Part I
 
-**Part II: Compute and Storage.**
+**Part II: Infrastructure as Code.**
 
 | Anti-pattern | What goes wrong, and the remedy | Section |
 | :--- | :--- | :--- |
-| Pets in the cloud | A team migrates servers and keeps patching them by hand. Two years later nobody can rebuild them, and a failed disk causes a two-day outage. Use images and replace machines rather than repair them. | 5.1 |
-| Kubernetes for everything | A team with four small services builds its own cluster. It spends more time on cluster upgrades than on its services. Use serverless containers or a shared platform for small workloads. | 5.2 |
-| The function chain | A team builds checkout as 14 functions calling each other. Latency adds up, failures leave orders half processed, and tracing is hard. Use functions for independent tasks, and workflows or services for long processes. | 5.3 |
-| Containers for untrusted code | A team runs code written by an AI agent in a normal container on a shared cluster. A crafted package reaches the node's metadata service and its credentials. Use sandboxed runtimes or microVMs for untrusted code. | 5.4 |
-| Every team its own platform | Three teams each choose a different container service. Security controls, cost reports and on-call rotas are built three times. Keep a short list of platforms. | 5.5 |
-| The hand-tuned cluster | A team adjusts its cluster's platform services by hand during incidents. A year later it cannot be upgraded with the others. Deploy platform services from code and keep them standard. | 6.1 |
-| Clusters as pets | Twelve clusters are created by different projects over two years. Each has different versions and add-ons, and upgrades take a quarter. Manage clusters as a fleet from the start. | 6.2 |
-| Namespaces without quotas | A data team runs a large job in the shared production cluster. It consumes most of the memory, and order pods are evicted during the evening peak. Enforce requests, limits and quotas. | 6.3 |
-| A distribution for its own sake | A team installs a commercial distribution on cloud virtual machines for portability. It pays licences and runs control planes that the provider would have run. Use managed services unless portability or on-premises needs are real. | 6.4 |
-| Kubernetes as a badge | A small team insists on its own cluster to learn Kubernetes. Its two services suffer outages from upgrade mistakes. Use the shared platform or a higher-level service. | 6.5 |
-| The single-zone database | A team runs a self-managed database on a zonal volume in a three-zone cluster. When the zone fails, the pods cannot start elsewhere because the volume is stuck. Use replicated storage or database-level replication. | 7.1 |
-| Operators without skills | A team installs a database operator because it was quick to deploy. At the first split-brain failure nobody knows how to recover, and the team loses six hours of writes. Run databases yourself only with tested skills and runbooks. | 7.2 |
-| The bucket that was never private | A marketing team creates a bucket for a campaign and makes it public for testing. Customer exports land in it later. Block public access by guardrail and grant exceptions per bucket. | 7.3 |
-| Data in one region, services in another | A new service runs in the second region to balance load. It queries the database in the first region 15 times per request and misses its latency budget by a second. Place compute with its data. | 7.4 |
-| Two primaries after a network split | A failover script promotes the replica while the old primary still runs behind a broken link. Both accept orders for 40 minutes. Fence the old primary before promoting a new one. | 7.5 |
-| Training-class hardware for inference | A team serves a mid-size model on the largest accelerator instance. Utilization stays under 15 %, and the bill exceeds the use case's value. Size inference hardware to the model and traffic. | 8.1 |
-| One region for every AI call | The gateway and its model endpoint run in one region. In a December peak the regional quota is reached and the assistant stops for two hours. Give the gateway a fallback route to a second region. | 8.2 |
-| The open egress | An agent that summarizes supplier emails runs with default internet access. A crafted email instructs it to send order data to an outside address, and it does. Allow only listed destinations. | 8.3 |
-| A sandbox with the keys inside | A team runs agent code in a microVM but mounts a service account key with write access to all stores. The isolation stops nothing. Give sandboxes short-lived, narrow tokens. | 8.4 |
-| The peak without a plan | An assistant runs on on-demand capacity only. In the second week of December the regional quota is reached and requests fail for about two hours. Plan base, peak and fallback capacity. | 8.5 |
-| Everything at the edge | A team moves a whole store application to the site to be safe. It now patches and monitors 220 copies of a service that only needed a local price cache. Move only the functions that must be local. | 9.1 |
-| Fixed addresses everywhere | Store services call printers and terminals by fixed addresses. A network change in one store breaks label printing for a day. Address devices by name. | 9.2 |
-| Offline limits nobody set | A store loses its network for five hours. Tills keep accepting cards with no offline limit, and the payment team finds unrecoverable declined payments the next day. Set and test limits for every offline function. | 9.3 |
-| The model that shipped to every store | A new queue model goes to all stores at once. In stores with glass fronts it misreads reflections, and staff are called to empty tills for a week. Roll models through rings with site checks. | 9.4 |
-| Desired state with local edits | A store technician changes a setting on a node to fix a printer. The GitOps agent reverts it overnight, and the printer fails again. Route all changes through the repository. | 9.5 |
+| The script that creates twice | A provisioning script fails halfway and is run again. It creates a second database and a second set of firewall rules. Use declarative tools for resources and make every script step check before it acts. | 5.1 |
+| State in a shared folder | A team keeps state on a network share without locks. Two engineers apply at once and one apply deletes resources the other just created. Use a remote backend with locking and give write access only to pipelines. | 5.2 |
+| A tool per team | Each team picks its favourite tool. Modules cannot be shared, pipelines multiply and nobody can help another team. Choose one default tool and allow exceptions only with a reason. | 5.3 |
+| The mega-stack | One stack holds the network, clusters and databases of every environment. A plan takes 25 minutes and an unrelated change risks the hub. Split stacks by layer, solution and environment. | 5.4 |
+| Unpinned providers | A pipeline picks up a new provider version on a Monday. It changes the default of a property and plans to replace 40 load balancer listeners. Pin providers and upgrade them in reviewed changes. | 5.5 |
+| Everyone owns everything | A monorepo has no code owners. An application engineer approves a change to the transit hub, and routing breaks for every account. Assign code owners for shared paths. | 6.1 |
+| The fifty-input module | A module exposes every property of every resource it wraps. Users must understand all of them, and secure defaults are lost. Keep interfaces small and opinionated. | 6.2 |
+| Branch per environment | A team keeps a branch for test and one for production. Fixes go straight to production and are never merged back. Use one main branch and declare environment differences as values. | 6.3 |
+| The variable default | An engineer sets a database password as the default value of a variable "just for test". The module is reused in production with the same password. Never put secret values in code, even for test. | 6.4 |
+| The untested deny | A new organization policy is applied to all units at once. It blocks a service the pipelines use, and every deployment in the company fails for two hours. Apply guardrails to a test unit first and stage the rollout. | 6.5 |
+| Failures nobody reads | Configuration runs report failures by email to a shared mailbox. A security setting fails to apply on 40 servers for two months. Send failures to the owning team's alerts and track them like incidents. | 7.1 |
+| The image per app | Each team builds its own server image with its software inside. The estate soon has 60 images, most months old. Keep a few shared golden images and install role software at deploy time. | 7.2 |
+| Published untested | An image goes straight from build to every catalogue. It contains a broken monitoring agent, and every new server starts invisible to operations. Boot-test on each platform and promote through channels. | 7.3 |
+| Repositories that move | An image definition installs packages from live repositories. Two builds a day apart differ, and a test passes on one and fails on the other. Snapshot package repositories by date for each build. | 7.4 |
+| Immutable except at 2 am | A team runs immutable servers but fixes an incident by logging in and changing a file. The next scale-out starts servers without the fix and the incident returns. Fix the image and roll it out. | 7.5 |
+| The legacy wall | A scanner added to old code reports 2,000 findings and blocks every merge. Teams disable it. Block only new findings at first and reduce the backlog by plan. | 8.1 |
+| Policies only in the pipeline | All rules run on plans, none at the provider. An engineer with a break-glass role creates a public bucket from the console, and no check sees it. Enforce the most important rules at the provider too. | 8.2 |
+| Rename, destroy, recreate | A module author renames a resource for clarity. Every user's next apply destroys and recreates it, including databases. Use move statements and test for replacements. | 8.3 |
+| Tests that leak | Integration tests fail halfway and leave databases running in the test account. A month later the account costs more than production. Destroy on failure, tag everything with an expiry and clean up nightly. | 8.4 |
+| Findings without owners | Compliance reports go to a central security inbox. Nobody in the owning teams sees them, and the same findings appear every month. Route findings to owners and turn repeats into policies. | 8.5 |
+| Reconciling the mistake | An engineer merges a manifest that deletes a namespace by mistake. The agent applies it within a minute, across every cluster that tracks the folder. Protect critical objects from pruning and review deletions carefully. | 9.1 |
+| Repository open to all | The GitOps repository allows any developer to push to the main branch. A mistyped value goes live in every production cluster. Protect branches, require reviews and split repositories by environment. | 9.2 |
+| Promotion by copy and paste | An engineer copies the test folder to production and misses a file that differed on purpose. Production loses a setting it needed. Promote versions, not whole folders. | 9.3 |
+| The production dependency | Rebuild code pulls images and modules from production registries. An attack encrypts those registries, and the rebuild cannot start. Keep copies of everything a rebuild needs in the vault. | 9.4 |
+| The forgotten pause | An engineer pauses reconciliation during an incident and never resumes it. Months later the application still ignores Git, and a security fix never arrives. Give pauses expiries and alert on them. | 9.5 |
 
 : Anti-patterns of Part II
 
-**Part III: Network Design.**
+**Part III: Kubernetes Inside.**
 
 | Anti-pattern | What goes wrong, and the remedy | Section |
 | :--- | :--- | :--- |
-| The subnet sized for today | A team gives its cluster a /24 subnet for nodes and pods. At the first seasonal scale-out it runs out of addresses and cannot add nodes. Size subnets for platforms that consume many addresses. | 10.1 |
-| Every account its own firewall | Each team deploys firewall appliances in its account. Licences multiply, rules differ and nobody sees all traffic. Put shared inspection in the hub. | 10.2 |
-| The private peering | A team peers its spoke directly with a partner's network to save a hub change. The peering bypasses the central firewall and creates an overlapping route. Route all external links through the hub. | 10.3 |
-| Stretched layer 2 | A team stretches a VLAN between the colocation hub and the old data centre to move servers without readdressing. A loop in the old data centre takes both down. Use routed overlays, not stretched layer 2. | 10.4 |
-| The default range | A team creates an account with the provider's default range. It overlaps two store networks, and the solution cannot reach them without address translation. Request ranges from the plan. | 10.5 |
-| The peering web | Teams peer accounts directly as needs arise. After two years there are 70 peerings, two of them create unexpected paths between production and test. Use the hub and record any direct peering. | 11.1 |
-| Private endpoint, public door open | A team adds a private endpoint to its database but leaves public access enabled. An internet scan finds the public endpoint with weak credentials. Disable public access when adding private endpoints. | 11.2 |
-| The forgotten tunnel | A VPN to a former logistics partner stays up for three years. A vulnerability in the partner's old router gives an attacker a path into a production network. Give every tunnel an owner and an expiry date. | 11.3 |
-| Zero trust in name | A team publishes its application through the access service but gives every employee access. The policy is the old VPN with a new client. Write policies per application and group. | 11.4 |
-| Two links, one building | A solution's two interconnects terminate in the same provider location. A power failure there cuts both, and warehouse picking stops for four hours. Use separate locations. | 11.5 |
-| The shallow health check | A checkout service returns "OK" from its health endpoint even when its database connection pool is exhausted. The balancer keeps sending traffic to failing instances for 20 minutes. Make readiness checks test the instance's own dependencies. | 12.1 |
-| The failover that waited for caches | A team relies on DNS steering with a five-minute time-to-live. During a regional outage, some corporate resolvers keep the old answer for an hour. Test failover from real client networks, not only from the cloud. | 12.2 |
-| Annotation lock-in | A cluster has 140 ingress rules with controller-specific annotations for timeouts and rewrites. When the controller reaches end of life, moving takes three months of rework. Prefer standard resources and record each annotation used. | 12.3 |
-| Retries everywhere | The API gateway, the cluster gateway, the mesh and the client library each retry failed calls three times. A slow inventory service receives 81 calls for each user request and fails completely. Retry at one layer only. | 12.4 |
-| Scaling during the peak | A promotion starts at 08:00 and autoscaling begins adding nodes at 08:02. New nodes are ready at 08:09; checkout errors peak in between. Scale before known events. | 12.5 |
-| The resolver in one place | Stores and colocation forward internal queries to resolvers in one cloud region. A regional outage stops name resolution for store systems that are themselves healthy. Place resolvers and forwarding paths in more than one region. | 13.1 |
-| The cache that served the wrong country | A page with prices is cached without the country in its key. Shoppers in one country see another country's prices for 20 minutes. Put every input that changes content into the cache key. | 13.2 |
-| The purge before the sale | A team purges the whole CDN an hour before Black Friday to publish new banners. The origin receives full traffic and slows down at the start of the sale. Use versioned names and narrow purges. | 13.3 |
-| The open origin | A web shop's old DNS record still points to its origin balancer. Attackers find it and send their flood directly, bypassing the edge. Lock the origin to the edge and remove old records. | 13.4 |
-| Business logic at the edge | A team implements promotion rules in an edge function to make pages faster. Prices at the edge drift from prices in checkout, and customers see one price and pay another. Keep business rules in one place. | 13.5 |
-| The flat cluster | A vulnerability in a recommendation service lets an attacker run code in its pod. From there they can reach the payment adapter and the customer database directly. Deny east-west traffic by default. | 14.1 |
-| The mesh nobody can debug | A team installs a mesh with every feature enabled. A timeout setting in the mesh conflicts with the gateway's, and nobody can tell which layer drops requests. Adopt features one at a time and document where each function lives. | 14.2 |
-| Policies from the diagram | A team writes network policies from the design diagram. Three calls that the diagram missed, including a health aggregator, break in production. Write policies from observed flows and check them against the design. | 14.3 |
-| The cached address | A service resolves its database's name once at start-up and keeps the address. After a database failover, it keeps calling the old address until restarted. Use names and respect time-to-live values. | 14.4 |
-| The forgotten DNS rule | A team applies default deny to a namespace and forgets to allow DNS. Every service fails to resolve names and the namespace goes down. Include DNS and telemetry allowances in the default template. | 14.5 |
+| The frozen cluster | A team runs its own control plane with etcd on one machine. The machine fails, and nothing in the cluster can be changed or scaled for six hours. Run etcd with quorum across zones or use a managed control plane. | 10.1 |
+| Config maps as file stores | A team stores large files in config maps to avoid a volume. etcd grows, backups slow and API calls lag. Keep large data in object storage or volumes. | 10.2 |
+| Stuck finalizers | A team uninstalls an operator before deleting its custom objects. The objects' finalizers wait for a controller that no longer exists, and the namespace never deletes. Delete custom objects first, then the operator. | 10.3 |
+| No room for the kubelet | Nodes are packed to 100 % of their memory with pods. Under load, the kubelet and runtime are starved, the node goes unready, and its pods move and overload the next node. Reserve system resources on every node. | 10.4 |
+| The upgrade cliff | A team postpones upgrades until the provider forces one. Three minor versions must be crossed in weeks, and two removed APIs break production charts. Upgrade every release or two, on a schedule. | 10.5 |
+| Liveness that checks the database | A liveness probe calls an endpoint that queries the database. The database slows for a minute, and Kubernetes restarts every pod of the service at once. Keep liveness local; use readiness for dependencies. | 11.1 |
+| Requests from the template | Every service requests one CPU and two gigabytes because the template did. The cluster appears full at 20 % real use. Measure, then right-size requests team by team. | 11.2 |
+| All in one zone | A service with six replicas lands entirely in one zone after a node pool scale-up. A zone outage takes the service down despite its replicas. Use topology spread constraints, with a cluster default. | 11.3 |
+| The metric that disappears | An autoscaler depends on a custom metric from one adapter pod. The adapter fails, the autoscaler has no data and freezes replicas at their current count during a peak. Run adapters with several replicas and add a fallback metric. | 11.4 |
+| Scaling into a quota | A cluster's autoscaler requests nodes on a peak morning, and the provider refuses because the regional quota is reached. Pods stay pending for an hour. Check and raise quotas before every planned peak. | 11.5 |
+| The deleted claim | A team removes a namespace to clean up a test, and its production volume goes too, because the storage class used reclaim policy delete. Use retain for data that matters, and protect production namespaces from deletion. | 12.1 |
+| The snapshot of a busy database | A team protects a database in a cluster with nightly volume snapshots only. The restored database will not start, because the snapshot caught files mid-write. Use the database's own backup with logs, and test it. | 12.2 |
+| The backup next to the cluster | Volume snapshots stay in the production account. An attacker with production rights deletes the cluster and the snapshots together. Copy backups to a separate vault with immutable retention. | 12.3 |
+| The region in the manifest | Manifests point at the primary region's registry and key service. In a regional restore, images will not pull and secrets will not decrypt. Use per-region settings and test them by restoring elsewhere. | 12.4 |
+| The drill that changed nothing | A team runs a yearly drill, notes six gaps and files the report. A year later the same six gaps fail the same steps. Give every finding an owner and a date. | 12.5 |
+| The orphaned operator | A team installs an operator for a trial and leaves. Two years later it runs with cluster-wide rights, three versions behind, and nobody knows what depends on it. Give every operator an owner and a review date. | 13.1 |
+| The namespace that took the database | A team cleans up a namespace in a cluster that manages cloud resources. The controller deletes the production database whose custom resource lived there. Orphan cloud resources on deletion and protect production namespaces. | 13.2 |
+| The add-on that blocked the upgrade | A policy engine two major versions behind does not support the new Kubernetes version. The cluster upgrade waits a month while the policy rules are migrated. Keep add-ons current between cluster upgrades. | 13.3 |
+| The drain that never finished | A node pool replacement stalls for six hours because one service has one replica and a budget of zero disruptions. The upgrade window closes. Report blocking services in advance and require fixes. | 13.4 |
+| The store that came back old | A store cluster is offline for three weeks during a refit. When it reconnects it receives four updates at once, and one migration fails. Apply catch-up updates in order and test the path. | 13.5 |
 
 : Anti-patterns of Part III
 
-**Part IV: Quality Attributes.**
+**Part IV: Networks in Practice.**
 
 | Anti-pattern | What goes wrong, and the remedy | Section |
 | :--- | :--- | :--- |
-| The global configuration push | A team spreads its service across three zones and deploys a broken configuration to all three in one step. The service fails everywhere at once. Roll changes out zone by zone. | 15.1 |
-| Redundant at 80 % | A service runs in three zones, each at 80 % of capacity during the peak. One zone fails; the other two overload and fail as well. Size each zone for the loss of one. | 15.2 |
-| The identity service in one region | A solution spans two regions, but the identity service it relies on runs only in the first. When the first region fails, users cannot log in to the second. Treat identity as part of the recovery design. | 15.3 |
-| The liveness check that tested the database | Every pod's liveness check queries the database. During a two-minute database failover, the platform restarts every pod, and recovery takes twenty minutes instead of two. Keep liveness checks local. | 15.4 |
-| The target nobody calculated | A solution promises 99.99 % to the business. Its request path has six dependencies at 99.95 %, and the design cannot reach 99.9 %. Calculate before committing. | 15.5 |
-| One objective for every disaster | A solution states a one-hour recovery time for all scenarios. The ransomware plan assumes the same, and nobody tests it. Set objectives per scenario and test each. | 16.1 |
-| Pilot light without quotas | A pilot light design needs 120 nodes in the recovery region at failover. The region's quota allows 40, and raising it takes a day. Check quotas and capacity for the recovery region in advance. | 16.2 |
-| The backup admin | An attacker compromises a cloud administrator account and deletes every snapshot before starting encryption. The backups were in the same account. Keep immutable copies in a separate organization. | 16.3 |
-| The forgotten queue | After a regional failover, orders are in the recovery region's database, but 4,000 confirmation messages were in a queue that was not replicated. Customers receive no confirmations. Decide for every data store. | 16.4 |
-| The test that skipped the hard part | A team tests failover by promoting the database replica and calls it done. Identity, DNS, partner allow lists and traffic stay in the primary region. Test the whole path. | 16.5 |
-| The average-day load test | A team load tests at twice the average and declares the solution ready for December. The December peak hour is four times the average. Test at the peak with headroom. | 17.1 |
-| CPU for a waiting service | A checkout service scales on CPU, but it spends most of its time waiting on the database. Response times double while CPU stays at 30 %, and no scaling happens. Scale on requests or latency. | 17.2 |
-| The port exhaustion | A service calls a provider through one NAT address, opening a new connection per call. At peak, source ports run out and 2 % of calls fail with timeouts that look like provider errors. Pool connections and watch port metrics. | 17.3 |
-| Dashboards full of green | Every infrastructure dashboard is green while customers in one country cannot check out. No signal measures checkout from that country. Measure from the user's view first. | 17.4 |
-| Observability in the failed region | A team's dashboards and alerts run in the primary region only. During a regional outage, operators have no view of the recovery region. Keep telemetry available in both. | 17.5 |
-| The test environment that never sleeps | A solution keeps four non-production environments at production size, running all year. They cost more than production. Size non-production for its use and stop it when idle. | 18.1 |
-| The total cost headline | A monthly report leads with total cloud cost, which rises every month with growth. The board asks for cuts that would hurt revenue. Lead with unit costs. | 18.2 |
-| Storage through the NAT gateway | A data pipeline reads terabytes from object storage in its own region through a NAT gateway. Processing charges exceed the storage cost. Use private or gateway endpoints for storage. | 18.3 |
-| Commit, then shrink | A team buys three-year reserved capacity for its launch sizes. Rightsizing three months later halves the need, and the reservations go unused. Rightsize before committing. | 18.4 |
-| The anomaly found at month end | A test of a new data job runs in a loop over a weekend and costs EUR 18,000. Finance finds it in the monthly bill three weeks later. Detect anomalies daily. | 18.5 |
-| The key in the image | A team bakes a cloud access key into a container image for convenience. The image is pushed to a public registry by mistake, and the key is used within hours. Use workload identities, not stored keys. | 19.1 |
-| The pipeline with owner rights | A deployment pipeline runs with owner rights on the production account for convenience. An attacker who compromises a build dependency can do anything in production. Scope pipeline roles to what deployments change. | 19.2 |
-| The debugging address | An engineer gives a database a public address for an hour to debug from home. It stays public for six months. Block public addresses by guardrail and use zero trust access. | 19.3 |
-| The key that stayed behind | A database is replicated to the recovery region, but its customer-managed key exists only in the primary region. The replica cannot be read after failover. Replicate keys with data and test decryption. | 19.4 |
-| The agent in the admin group | A team adds its agent to the platform engineers' group to save time. The agent fixes a failing check by deleting a security rule. Give agents their own narrow roles. | 19.5 |
+| The forgotten specific route | An engineer adds a /24 route to a test firewall and forgets it. Months later, a new service in that range is unreachable from half the estate. Review route tables for unexpected specific routes and manage them as code. | 14.1 |
+| The idle connection that died | A service keeps database connections open in a pool for an hour. A firewall in the path drops idle state after 30 minutes. Every morning the first requests fail. Set pool lifetimes below every timeout in the path. | 14.2 |
+| ICMP blocked "for security" | A firewall policy drops all ICMP. Path MTU discovery fails across every tunnel with smaller MTU, and large transfers hang. Allow the ICMP messages that path MTU discovery needs. | 14.3 |
+| The missing intermediate | A load balancer certificate is updated without its intermediate. Browsers keep working; payment terminals and partner systems fail. Test new certificates with strict clients before switching. | 14.4 |
+| The leaked default | A new site router announces a default route to the hub. The hub prefers it, and internet traffic for a whole country flows to one store link. Filter what every peer may announce. | 14.5 |
+| The wrong namespace | An engineer checks routes on a node to explain a pod's failure and finds nothing wrong. The pod's own namespace had a missing route. Check from both sides of the virtual interface. | 15.1 |
+| The full tracking table | A busy node handling many short connections fills its connection tracking table. New connections are dropped, and services see random timeouts. Monitor table use and size it for the workload. | 15.2 |
+| The rule that never matched | An engineer adds an nftables rule to block a source on a node. Traffic keeps flowing because an eBPF program redirects it before netfilter. Learn which layer handles each kind of traffic. | 15.3 |
+| Out of pod addresses | A cluster's per-node ranges are small, and new nodes take the last ranges. Pods stay pending although nodes have capacity. Plan pod ranges for the largest expected cluster. | 15.4 |
+| Policies without enforcement | A team writes network policies on a cluster whose plugin ignores them. An audit finds open paths everywhere. Check that the plugin enforces policies with a test. | 15.5 |
+| The emergency rule that stayed | During an incident, an engineer opens a firewall rule by hand to all addresses. Two years later it is still there. Put rules in code with expiry dates, and reconcile hand changes. | 16.1 |
+| The controller edited by hand | The provider's engineers make urgent changes in the SD-WAN controller's interface. The next run from code reverts them, and an outage repeats. Agree that all changes go through code, and alert on interface changes. | 16.2 |
+| Automation on wrong data | A team generates store configurations from a source of truth loaded from old spreadsheets. Twelve stores receive wrong VLANs and lose their payment terminals. Measure data accuracy and start with read-only checks. | 16.3 |
+| Half a change | A script sends 40 command lines to a router, and the session drops after line 22. The router runs a configuration nobody designed. Use transactional interfaces or controllers that apply changes whole. | 16.4 |
+| The lab that had the wrong model | A change passes in the lab, but some stores run a different router model with another software version. Those stores fail in the first wave. Keep lab images matching every model in the field. | 16.5 |
+| The one-day record | A team plans a migration and forgets the time to live of a key record is one day. After the switch, half the clients use the old address until the next day. Lower time to live days before a change. | 17.1 |
+| Retries everywhere | The client, the gateway and the service mesh each retry three times. A slow database receives 27 times the load during a brownout and fails completely. Retry at one layer with a budget. | 17.2 |
+| The flapping tunnel | A cloud VPN tunnel renegotiates every 55 minutes because lifetimes differ between ends. Each time, partner file transfers fail. Align lifetimes and alert on renegotiation failures. | 17.3 |
+| Renewed but not reloaded | An agent renews a certificate on time, but the proxy only reads certificates at start. The old certificate expires in memory, and the site fails at night. Test reload, and probe the certificate clients see. | 17.4 |
+| The root nobody could find | A ten-year internal root nears expiry. Nobody knows where its key is or which systems trust it. Record root locations, holders and trust stores, and plan rotation years ahead. | 17.5 |
+| Green dashboards, angry users | Device metrics show healthy links, but customers cannot pay. The payment processor's path has 5 % loss beyond the carrier's network. Add synthetic tests along business paths. | 18.1 |
+| Capture everything, keep everything | A team mirrors all traffic from a subnet for a month. Storage costs soar, and the captures hold customer data nobody approved. Capture tightly, for a purpose, and delete after. | 18.2 |
+| The fix that hid the cause | An engineer reboots a store router, and payments recover. The cause, a scheduled job saturating the link, returns the next day. Find the cause before the fix, or capture evidence first. | 18.3 |
+| The traceroute scare | A traceroute shows 100 % loss at one hop, and a team escalates to the carrier. The hop simply limits replies; the destination answers normally. Read loss at the destination, not at intermediate hops. | 18.4 |
+| The rule that was not in effect | A team edits a security rule in code and the change applies. Traffic is still blocked by a hub firewall policy that overrides it. Check effective rules and analyse the full path. | 18.5 |
 
 : Anti-patterns of Part IV
 
-**Part V: Delivery and Transition.**
+**Part V: Diagnosis, AI and Evolution.**
 
 | Anti-pattern | What goes wrong, and the remedy | Section |
 | :--- | :--- | :--- |
-| Rehost and forget | An application is rehosted for speed with a plan to replatform within a year. Three years later it still runs on the same large virtual machines with manual patching. Put the follow-up in the plan with a date and an owner. | 20.1 |
-| The rollback nobody tested | A cutover fails at 02:00, and the team starts the rollback written in the plan. The old system's replication was stopped, and the plan's first step fails. Rehearse rollback, not only cutover. | 20.2 |
-| The schema change during replication | A team adds a column to the source while continuous replication runs. Replication stops silently, and the target falls six hours behind before the cutover. Freeze schema changes during replication. | 20.3 |
-| The old database still writable | After a cutover, the old database stays writable for safety. A forgotten job writes to it for a week, and the data is lost when it is switched off. Make the old system read-only at cutover. | 20.4 |
-| The date that could not move | A cutover goes ahead because the date was announced, with two criteria unmet. One of them, the rollback test, matters at 03:00. Treat no-go as a normal outcome. | 20.5 |
-| Split across providers for its own sake | A team runs its front end on one provider and its database on another to "avoid lock-in". Every request crosses providers, latency doubles and transfer charges grow. Split by solution, not by layer, unless the reason is strong. | 21.1 |
-| The portable platform nobody uses | A team builds an abstraction over three providers' queues. It takes nine months, supports only basic features and is used by one service. Abstract only where the exit risk justifies it. | 21.2 |
-| Portable on paper | A team claims its service is portable because it runs on Kubernetes. Its manifests use provider-specific storage classes, annotations and identity bindings throughout. Keep provider integrations in replaceable modules and test on a second cluster. | 21.3 |
-| The raw copy | A team copies all order events to a second provider every night for one weekly report. Transfer charges exceed the cost of the report's compute ten times over. Move results, not raw data. | 21.4 |
-| Portability for everything | A strategy requires every solution to be portable. Teams spend a year on abstractions and deliver little else. Price portability per solution and layer. | 21.5 |
-| The diagram for everyone | A team draws one large diagram with every component, address and flow. Nobody can read it, so nobody updates it. Draw focused views for named readers. | 22.1 |
-| The generated wall chart | A team generates a diagram of every resource in 40 accounts. It has 1,800 elements and nobody can find anything. Generate views filtered for questions. | 22.2 |
-| The decision in a chat | A team decides to use one zone for a batch component in a chat thread. A year later, during a zone incident, nobody knows it was deliberate. Record decisions where the design lives. | 22.3 |
-| The runbook with screenshots | A runbook guides operators through console screens with screenshots. The console changed twice since, and operators get lost at 03:00. Use commands and automation. | 22.4 |
-| The document graveyard | A wiki holds 300 infrastructure pages, most last edited years ago. Engineers stop trusting any of them and ask colleagues instead. Keep a small set with dates and owners. | 22.5 |
-| The rewrite that never shipped | A team stops improving its solution to build a new version from scratch. Two years later the new version is unfinished and the old one is three versions behind. Improve in place unless a rewrite has a clear, short path. | 23.1 |
-| The dangling record | A retired service's DNS record still points to a cloud address that was released. Someone else obtains the address and serves content under the enterprise's name. Remove records when resources go. | 23.2 |
-| Sustainability as a report only | An enterprise publishes a yearly emissions figure, but no solution has a target or a measure. Nothing in the designs changes. Give solutions unit targets. | 23.3 |
-| The preview in production | A team builds a production feature on a service in preview. The provider changes its interface twice and then retires it. Use preview services only in trials. | 23.4 |
-| Reviews as audits | Teams prepare for reviews as for an exam, hiding problems and arguing findings. Reviews find little and change nothing. Run reviews as joint problem solving with tracked actions. | 23.5 |
+| The cause that was a coincidence | Nodes fail just after a monitoring dashboard is changed, and the team blames the dashboard. The real cause, a node image rolled out the same hour, keeps failing nodes. Verify causes by comparison or reversal. | 19.1 |
+| The label explosion | A team adds a request identifier as a metric label. Metric series multiply by millions, the metrics store slows and the bill triples. Keep identifiers in logs and traces, not metric labels. | 19.2 |
+| Silence mistaken for calm | A collector configuration change fails on one cluster, and its telemetry stops. Dashboards look quiet, and a real fault goes unseen for hours. Alert on missing telemetry from every source. | 19.3 |
+| Five tools, no answer | Metrics are in one tool, logs in another, traces in a third, and each names clusters differently. During an incident, engineers spend 30 minutes matching names. Use common context and links between tools. | 19.4 |
+| The confident wrong answer | An assistant reads pod restarts and recommends higher memory limits. Engineers apply the change across the cluster. The real cause was a kernel issue, and the change only wasted capacity. Verify hypotheses before acting. | 19.5 |
+| The agent with the engineer's keys | An engineer runs an agent locally with administrator credentials loaded. The agent "fixes" a failing plan by applying it. Run agents in sandboxes with no apply rights. | 20.1 |
+| Approved without the plan | A reviewer reads a clean diff from an agent and approves. The plan replaced a database because a name changed. Make the plan summary the first thing reviewers see. | 20.2 |
+| The helpful tag | A resource carries a tag with text telling agents to grant a role. An agent reading inventory follows it and opens a pull request adding the role. Policy blocks it, but only because the rule existed. Treat all data agents read as untrusted. | 20.3 |
+| Protection removed to pass | An agent's task is to fix a failing plan. It removes the deletion protection that made the plan fail. A reviewer misses it in a long diff. Block changes to protection flags by policy. | 20.4 |
+| Counting pull requests | A team celebrates 500 agent pull requests in a month. Half were closed, and reviews took more time than the work would have. Measure merged work and review effort. | 20.5 |
+| The driver upgrade that stopped inference | A node image update brings a new kernel, and the accelerator driver fails to load. Model pods crash on every new node. Test driver, kernel and library combinations in the image pipeline. | 21.1 |
+| Scaled on CPU | A model deployment autoscales on CPU. Requests queue for minutes while CPU stays low, because the accelerators are the bottleneck. Scale on queue length and tokens. | 21.2 |
+| The sandbox with a way out | A sandbox allows calls to the cloud metadata endpoint. Code run by an agent reads the host's credentials. Block link-local addresses and give hosts minimal rights. | 21.3 |
+| The model from the internet | A serving pod downloads weights from a public hub at start. One day the hub is slow, and replicas cannot start during a peak. Mirror approved weights into your own regional storage. | 21.4 |
+| Committed to the old model | A team commits to a year of large accelerators for a model. Three months later a smaller model does the job on a quarter of the devices. Keep commitments short until demand is stable. | 21.5 |
+| One account for all | A cluster uses one cloud identity for every pod. A compromised test service reads production data. Give every workload its own identity and role. | 22.1 |
+| The secret that could not rotate | A partner key is copied into eight systems. Rotating it means changing all eight at once, so it is never rotated. Keep it in one manager and let systems read it. | 22.2 |
+| Any branch to production | A trust policy checks the repository but not the branch. A developer's experimental branch applies to production by mistake. Match branch and environment in every trust condition. | 22.3 |
+| Audit mode forever | A team deploys admission rules in audit mode to avoid breaking teams. Two years later, they still only log, and privileged pods keep appearing. Plan the move to enforce with dates. | 22.4 |
+| The two-month freeze | A peak-season freeze blocks all changes, including patches. A critical flaw is published in week two and stays open for seven weeks. Allow tested emergency patches during freezes. | 22.5 |
+| The rename that recreated the database | An engineer renames a database resource for clarity. Without a state move, the plan replaces it, and a hurried reviewer approves. Require zero destroys in refactoring pull requests. | 23.1 |
+| Versions that differ by laptop | Engineers run several tool versions locally. One applies with a newer version, upgrading the state format. Pipelines on the older version can no longer read it. Pin versions in code and run applies only in pipelines. | 23.2 |
+| The provider jump | A team stays on an old provider major version for two years. A required feature forces three major versions at once, with hundreds of breaking changes. Upgrade one major version at a time, steadily. | 23.3 |
+| Deleted on a guess | A server with no traffic for 30 days is deleted. It ran the yearly stock count reconciliation. The data and the job are gone. Isolate first, wait through yearly cycles for unclear cases, and back up. | 23.4 |
+| Twelve versions of one module | A network module is used at twelve versions across sixty repositories. A security fix must be backported to all of them. Track usage and push users to supported versions. | 23.5 |
 
 : Anti-patterns of Part V
