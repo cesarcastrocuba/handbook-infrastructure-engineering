@@ -126,6 +126,11 @@
       "number": "16",
       "title": "16. Testable Architecture",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch16-testable-architecture.html#sec-testable-architecture"
+    },
+    "SW:19": {
+      "number": "19",
+      "title": "19. Performance and Concurrency by Design",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch19-performance-concurrency.html#sec-performance-concurrency"
     }
   }
 }

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Pending pods"]; a [class="focal", label="Node autoscaler"]; q [label="Provider\ncapacity and\nquotas"]; n [label="New nodes\njoin"]; i [label="Idle nodes\ndrained and\nremoved"]; p -> a; a -> q; q -> n; a -> i;
+}

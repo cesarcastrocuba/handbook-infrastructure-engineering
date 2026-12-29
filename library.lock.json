@@ -464,12 +464,26 @@
       "status": "active",
       "url": "https://k9scli.io/"
     },
+    "karpenter": {
+      "category": "autoscaling",
+      "licence": "Apache-2.0",
+      "name": "Karpenter",
+      "status": "active",
+      "url": "https://karpenter.sh/"
+    },
     "kata-containers": {
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
       "name": "Kata Containers",
       "status": "active",
       "url": "https://katacontainers.io/"
+    },
+    "keda": {
+      "category": "autoscaling",
+      "licence": "Apache-2.0",
+      "name": "KEDA",
+      "status": "active",
+      "url": "https://keda.sh/"
     },
     "kics": {
       "category": "infrastructure-security-scanners",
@@ -484,6 +498,20 @@
       "name": "kubectl",
       "status": "active",
       "url": "https://kubernetes.io/docs/reference/kubectl/"
+    },
+    "kubernetes-cluster-autoscaler": {
+      "category": "autoscaling",
+      "licence": "Apache-2.0",
+      "name": "Cluster Autoscaler",
+      "status": "active",
+      "url": "https://github.com/kubernetes/autoscaler"
+    },
+    "kubernetes-vertical-pod-autoscaler": {
+      "category": "pod-autoscalers",
+      "licence": "Apache-2.0",
+      "name": "Vertical Pod Autoscaler",
+      "status": "active",
+      "url": "https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler"
     },
     "kubevirt": {
       "category": "virtual-machines-on-kubernetes",
@@ -1538,6 +1566,14 @@
       "definition": "Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.",
       "source": "book:CNA:2.2.4",
       "term": "Headroom"
+    },
+    "horizontal-pod-autoscaling": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Kubernetes feature that changes the number of replicas of a workload based on observed metrics.",
+      "source": "book:INE:11.4.1",
+      "term": "Horizontal pod autoscaling"
     },
     "hub-and-spoke": {
       "areas": [

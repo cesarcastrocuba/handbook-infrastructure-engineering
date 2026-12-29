@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; m [label="Signals: CPU,\nrequests per second,\nqueue depth"]; a [label="Metrics API\nor adapter"]; h [class="focal", label="Horizontal pod\nautoscaler"]; e [label="Event-driven\nscaler"]; d [label="Replicas\nchanged"]; m -> a; a -> h; m -> e; h -> d; e -> d;
+}

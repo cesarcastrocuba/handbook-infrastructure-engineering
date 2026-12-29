@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; t [label="Request rate\nmetrics"]; a [label="Metrics adapter:\none replica"]; h [class="focal", label="Pod autoscaler"]; c [label="Fallback CPU\nmetric added later"]; n [label="Node headroom\n25 %"]; p [label="Web pods"]; t -> a; a -> h; c -> h; h -> p; n -> p; a -> h [style=dashed, label="lost at 08:40"];
+}
