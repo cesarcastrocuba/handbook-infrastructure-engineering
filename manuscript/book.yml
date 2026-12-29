@@ -23,6 +23,7 @@ chapters:
   - chapters/ch17-dns-proxies-vpns-and-certificates.qmd
   - chapters/ch18-network-monitoring-and-troubleshooting.qmd
   - chapters/ch19-diagnosing-infrastructure.qmd
+  - chapters/ch20-ai-assisted-infrastructure-engineering.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

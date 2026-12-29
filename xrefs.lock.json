@@ -60,6 +60,16 @@
   "companions": [],
   "schema_version": "1.1",
   "targets": {
+    "AIE:11": {
+      "number": "11",
+      "title": "11. From Assistance to Delegation",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch11-from-assistance-to-delegation.html#sec-assistance-to-delegation"
+    },
+    "AIE:13": {
+      "number": "13",
+      "title": "13. Context Engineering for Codebases",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch13-context-engineering-for-codebases.html#sec-context-engineering-codebases"
+    },
     "AIE:19": {
       "number": "19",
       "title": "19. The Developer Platform for Agents",

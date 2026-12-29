@@ -1,5 +1,5 @@
 {
-  "commit": "0e3f85bc15620c00379cc9fb4468b8f045b44353",
+  "commit": "87564e9ab5034de336ee1c6b115feb90c170f508",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -114,6 +114,13 @@
       "status": "active",
       "url": "https://aws.amazon.com/image-builder/"
     },
+    "aws-mcp-servers": {
+      "category": "mcp-servers",
+      "licence": "Apache-2.0",
+      "name": "AWS MCP Servers",
+      "status": "active",
+      "url": "https://github.com/awslabs/mcp"
+    },
     "aws-secrets-manager": {
       "category": "secrets",
       "licence": "proprietary service",
@@ -190,6 +197,13 @@
       "name": "Azure Landing Zones",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/"
+    },
+    "azure-mcp-server": {
+      "category": "mcp-servers",
+      "licence": "MIT",
+      "name": "Azure MCP Server",
+      "status": "active",
+      "url": "https://github.com/microsoft/mcp"
     },
     "azure-monitor": {
       "category": "observability",
@@ -316,6 +330,13 @@
       "name": "Cilium",
       "status": "active",
       "url": "https://cilium.io/"
+    },
+    "claude-code": {
+      "category": "coding-agents",
+      "licence": "Commercial",
+      "name": "Claude Code",
+      "status": "active",
+      "url": "https://www.anthropic.com/claude-code"
     },
     "cloud-custodian": {
       "category": "open-source-policy-engines-for-guardrails",
@@ -527,12 +548,26 @@
       "status": "active",
       "url": "https://fluxcd.io/"
     },
+    "gemini-cli": {
+      "category": "coding-agents",
+      "licence": "Apache-2.0",
+      "name": "Gemini CLI",
+      "status": "active",
+      "url": "https://github.com/google-gemini/gemini-cli"
+    },
     "github-codespaces": {
       "category": "development-environments",
       "licence": "proprietary service",
       "name": "GitHub Codespaces",
       "status": "active",
       "url": "https://github.com/features/codespaces"
+    },
+    "github-copilot-coding-agent": {
+      "category": "coding-agents",
+      "licence": "Commercial",
+      "name": "GitHub Copilot coding agent",
+      "status": "active",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent"
     },
     "gitleaks": {
       "category": "secret-scanning",
@@ -891,6 +926,13 @@
       "status": "active",
       "url": "https://www.openpolicyagent.org/"
     },
+    "openai-codex": {
+      "category": "coding-agents",
+      "licence": "Commercial; CLI Apache-2.0",
+      "name": "OpenAI Codex",
+      "status": "active",
+      "url": "https://openai.com/codex/"
+    },
     "openbao": {
       "category": "secrets",
       "licence": "MPL-2.0",
@@ -1107,6 +1149,13 @@
       "name": "terraform-docs",
       "status": "active",
       "url": "https://terraform-docs.io/"
+    },
+    "terraform-mcp-server": {
+      "category": "mcp-servers",
+      "licence": "MPL-2.0",
+      "name": "Terraform MCP Server",
+      "status": "active",
+      "url": "https://github.com/hashicorp/terraform-mcp-server"
     },
     "terragrunt": {
       "category": "infrastructure-code-orchestration",
@@ -1621,6 +1670,12 @@
       "label": "OpenTelemetry Authors",
       "title": "OpenTelemetry Specification",
       "url": "https://opentelemetry.io/docs/specs/otel/"
+    },
+    "owasp-foundation-2025-agentic-ai-threats": {
+      "citation": "OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.",
+      "kind": "web",
+      "title": "Agentic AI: Threats and Mitigations",
+      "year": 2025
     },
     "rfc-1034": {
       "citation": "Mockapetris, P. *Domain Names - Concepts and Facilities*. RFC 1034. IETF, 1987.",
@@ -2390,6 +2445,16 @@
       "definition": "A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.",
       "source": "book:CNA:5.4.1",
       "term": "MicroVM"
+    },
+    "model-context-protocol-mcp": {
+      "abbreviation": "MCP",
+      "areas": [
+        "architecture",
+        "ai"
+      ],
+      "definition": "An open protocol that connects AI applications with tools and data sources.",
+      "source": "book:AIG:19.4.2",
+      "term": "Model Context Protocol (MCP)"
     },
     "multi-cloud": {
       "areas": [

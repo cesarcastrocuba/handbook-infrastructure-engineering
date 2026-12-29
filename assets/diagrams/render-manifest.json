@@ -569,6 +569,36 @@
       "png_sha256": "5b644137ef5540af6964ef9ad07b813cba5ce81c807f13e477d956f115ddafc8",
       "source_sha256": "0dae456b5af8b6c4c97c7c8de5e3207931ac687857782e8cf8bb230512044cd1",
       "styled_source_sha256": "471e9297ec089d6efa453b7b762aa445b84dbc12dbe6ed5196159fa8e89b5fad"
+    },
+    "ch20-agentcase": {
+      "png_sha256": "0d8413b8fa92da618b24779bb0a43b08f25adccf2fcd31963389f773b3287f0e",
+      "source_sha256": "29ea21e6732f3e8bbcd7e8740d6ab9c9e8aa9a666b1e8cde48bd8b51d7c57fcd",
+      "styled_source_sha256": "b50e05c87224cb3d278b1a179e59a2da3f1a18130ebb8b3aea90109f566b1ccf"
+    },
+    "ch20-agentflow": {
+      "png_sha256": "f9c791cd27601d16f6bbba81800df27cf4ae473159c02d9bb7262c270bb3de8d",
+      "source_sha256": "73580cf55d8ef8561e044d93e22fea2f2d9e649883ddafce19d40ac74440d913",
+      "styled_source_sha256": "2e67be8c44fc333d5232415b2e2cbc9a4f08ecb7f3bb886c3e787a9311079057"
+    },
+    "ch20-guard": {
+      "png_sha256": "b7a0b1eeacb5941bb6cb316596efa2dcced700e9da92adcc7900381e3b33fad1",
+      "source_sha256": "5740a1d68b678e9e9ce7f7950b99bcf485023398b8eca3fe83b1f04f10509e4b",
+      "styled_source_sha256": "67dec07d6911041242a26ed62a8ae728a282a52a1d3145f06c198709768d9f0b"
+    },
+    "ch20-mcp": {
+      "png_sha256": "beed58a454981b9c62d464f99c78254230c53ce1f8719a4590fcf58036ffb97f",
+      "source_sha256": "c75ba010be9a5883dcda91b2e4b524e0b010f1302a3436f2dedbae943220aff2",
+      "styled_source_sha256": "2e9d01c72bb961a1f2a18e9094caf1ad91d46a3fa3d02098a062345cd62826e0"
+    },
+    "ch20-measure": {
+      "png_sha256": "9fb3af88325ca36567283d3e9ac6b079569d7ad718fe90ab28f3345f490c8838",
+      "source_sha256": "4aa6fb5aa20f57d668ca4351c147cb6ce98e5253fd6156c034fa9771362c0866",
+      "styled_source_sha256": "c979fb100a215ad94da5bcb97cbb23db9a2b7f3ed8446e5726c75e9187a6a47b"
+    },
+    "ch20-review": {
+      "png_sha256": "f31b38f8c297e86c571f6ba1700170b8321e69a00c17c333a01588048cabd4d7",
+      "source_sha256": "cef988ed6f26f431e7d50da70c2c060d4887241647aaaa45002db36d96179868",
+      "styled_source_sha256": "6b880a6220f085fccee0c069602feeef28410eabf8e61a476043f57ab206697e"
     }
   },
   "style": {

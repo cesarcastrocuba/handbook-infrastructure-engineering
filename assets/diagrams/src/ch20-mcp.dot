@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Agent"]; m [class="focal", label="Tool servers\n(MCP)"]; c [label="Cloud APIs:\nread-only"]; k [label="Cluster APIs:\nread-only"]; i [label="Code tools:\nplans, docs"]; l [label="Audit log of\ntool calls"]; a -> m; m -> c; m -> k; m -> i; m -> l;
+}
