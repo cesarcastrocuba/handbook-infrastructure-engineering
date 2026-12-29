@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Define the symptom\nprecisely"]; s [label="Scope: where,\nwhen, who"]; l [class="focal", label="Check layers:\nlink, IP, transport,\nTLS, application"]; h [label="Hypothesis\nand test"]; f [label="Fix and verify"]; r [label="Record and\nprevent"]; d -> s; s -> l; l -> h; h -> f; f -> r;
+}

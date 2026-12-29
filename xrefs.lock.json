@@ -16,6 +16,14 @@
       "source_sha256": "63b3312b1a8a7bc50d47ea42154b96236745c620e2b7d117aedd73e4cb32206c",
       "tag": "v1.0.1"
     },
+    "DIR": {
+      "edition": "1.13.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
+      "slug": "detection-response-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.2/book-source.zip",
+      "source_sha256": "85f3e69aa77963c2fa7d65f5138e6426500b06e4c39c50566c080222b163d6e9",
+      "tag": "v1.13.2"
+    },
     "SA": {
       "edition": "6.13.2",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
@@ -61,6 +69,11 @@
       "number": "18",
       "title": "18. Backup, Restore and Disaster Recovery",
       "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch18-backup-restore-disaster-recovery.html#sec-backup-restore-disaster-recovery"
+    },
+    "DIR:9": {
+      "number": "9",
+      "title": "9. Cloud and SaaS Detection",
+      "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch09-cloud-saas-detection.html#sec-cloud-saas-detection"
     },
     "SA:12": {
       "number": "12",

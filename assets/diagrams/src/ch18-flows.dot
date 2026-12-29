@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; f [label="Flow records:\naddresses, ports,\nbytes, verdicts"]; q [label="Questions: which\nflows, when, how big?"]; c [class="focal", label="Targeted packet\ncapture"]; a [label="Analysis:\nhandshakes, loss,\nretransmissions"]; f -> q; q -> c; c -> a;
+}

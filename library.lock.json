@@ -1,5 +1,5 @@
 {
-  "commit": "7f473db6c249c879f827ad9ad4e50d3cede0868e",
+  "commit": "e48f9094042dd1888c784069c5423cb3eceb798e",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-ecr": {
@@ -611,6 +611,13 @@
       "status": "active",
       "url": "https://www.hashicorp.com/products/terraform"
     },
+    "iperf3": {
+      "category": "network-diagnostics",
+      "licence": "BSD-3-Clause",
+      "name": "iperf3",
+      "status": "active",
+      "url": "https://software.es.net/iperf/"
+    },
     "k3s": {
       "category": "lightweight-kubernetes-for-the-edge",
       "licence": "Apache-2.0",
@@ -695,6 +702,13 @@
       "status": "active",
       "url": "https://k8slens.dev/"
     },
+    "librenms": {
+      "category": "network-monitoring",
+      "licence": "GPL-3.0",
+      "name": "LibreNMS",
+      "status": "active",
+      "url": "https://www.librenms.org/"
+    },
     "longhorn": {
       "category": "kubernetes-storage",
       "licence": "Apache-2.0",
@@ -715,6 +729,13 @@
       "name": "Modal Sandboxes",
       "status": "active",
       "url": "https://modal.com/docs/guide/sandbox"
+    },
+    "mtr": {
+      "category": "network-diagnostics",
+      "licence": "GPL-2.0",
+      "name": "mtr",
+      "status": "active",
+      "url": "https://github.com/traviscross/mtr"
     },
     "napalm": {
       "category": "network-automation",
@@ -856,6 +877,13 @@
       "status": "active",
       "url": "https://www.powerdns.com/"
     },
+    "prometheus": {
+      "category": "telemetry",
+      "licence": "Apache-2.0",
+      "name": "Prometheus",
+      "status": "active",
+      "url": "https://prometheus.io/"
+    },
     "proxmox-ve": {
       "category": "open-source-virtualization",
       "licence": "AGPL-3.0",
@@ -967,6 +995,13 @@
       "name": "Talos Linux",
       "status": "active",
       "url": "https://www.talos.dev/"
+    },
+    "tcpdump": {
+      "category": "packet-tools",
+      "licence": "BSD-3-Clause",
+      "name": "tcpdump",
+      "status": "active",
+      "url": "https://www.tcpdump.org/"
     },
     "teleport": {
       "category": "access-platforms",
@@ -1080,6 +1115,13 @@
       "status": "active",
       "url": "https://www.wireguard.com/"
     },
+    "wireshark": {
+      "category": "packet-tools",
+      "licence": "GPL-2.0",
+      "name": "Wireshark",
+      "status": "active",
+      "url": "https://www.wireshark.org/"
+    },
     "wolfi": {
       "category": "open-source-minimal-images",
       "licence": "Apache-2.0",
@@ -1093,6 +1135,13 @@
       "name": "XCP-ng",
       "status": "active",
       "url": "https://xcp-ng.org/"
+    },
+    "zabbix": {
+      "category": "network-monitoring",
+      "licence": "AGPL-3.0",
+      "name": "Zabbix",
+      "status": "active",
+      "url": "https://www.zabbix.com/"
     }
   },
   "schema_version": "1.0",
@@ -1506,6 +1555,14 @@
       "url": "https://www.rfc-editor.org/rfc/rfc1918",
       "year": 1918
     },
+    "rfc-3411": {
+      "citation": "Harrington, D., Presuhn, R. and Wijnen, B. *An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks*. RFC 3411. IETF, 2002.",
+      "kind": "standard",
+      "label": "RFC 3411",
+      "title": "An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks",
+      "url": "https://www.rfc-editor.org/rfc/rfc3411",
+      "year": 2002
+    },
     "rfc-4271": {
       "citation": "Rekhter, Y. (ed.), Li, T. (ed.) and Hares, S. (ed.). *A Border Gateway Protocol 4 (BGP-4)*. RFC 4271. IETF, 2006.",
       "kind": "standard",
@@ -1553,6 +1610,14 @@
       "title": "IANA-Reserved IPv4 Prefix for Shared Address Space",
       "url": "https://www.rfc-editor.org/rfc/rfc6598",
       "year": 2012
+    },
+    "rfc-7011": {
+      "citation": "Claise, B. (ed.), Trammell, B. (ed.) and Aitken, P. *Specification of the IP Flow Information Export (IPFIX) Protocol for the Exchange of Flow Information*. RFC 7011. IETF, 2013.",
+      "kind": "standard",
+      "label": "RFC 7011",
+      "title": "Specification of the IP Flow Information Export (IPFIX) Protocol for the Exchange of Flow Information",
+      "url": "https://www.rfc-editor.org/rfc/rfc7011",
+      "year": 2013
     },
     "rfc-7296": {
       "citation": "Kaufman, C., Hoffman, P., Nir, Y., Eronen, P. and Kivinen, T. *Internet Key Exchange Protocol Version 2 (IKEv2)*. RFC 7296. IETF, 2014.",

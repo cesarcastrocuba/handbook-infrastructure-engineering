@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; e [label="Effective routes\nand rules"]; f [label="Flow logs with\nverdicts"]; a [class="focal", label="Provider path\nanalysers"]; c [label="Mirroring or host\ncapture"]; h [label="Provider health\nand quotas"]; e -> a; f -> a; a -> c; h -> a [style=dashed];
+}

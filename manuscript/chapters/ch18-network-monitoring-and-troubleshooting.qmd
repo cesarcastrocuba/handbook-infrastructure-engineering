@@ -1,0 +1,555 @@
+---
+title: "18. Network Monitoring and Troubleshooting"
+profile: standard
+---
+
+# 18. Network Monitoring and Troubleshooting {#sec-network-troubleshooting}
+
+Networks fail in partial and puzzling ways. A link loses a few packets, a path slows at certain
+hours, one store fails while its neighbours work. Finding the fault needs good data and a method.
+This chapter covers what to monitor in networks, flow logs and packet capture, and a method for
+finding faults. It then covers the tools engineers use and the specifics of troubleshooting in the
+cloud. It closes with a store that lost its card payments every day at noon.
+
+::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
+- Network problems are reported by users before monitoring sees them.
+- Teams argue whether "it is the network" without data.
+- Engineers cannot capture packets in the cloud or in stores when needed.
+- Faults that come and go are closed as "could not reproduce".
+- Flow logs are switched off to save cost, or kept but never read.
+:::
+
+::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
+Network monitoring combines device metrics, flow records, synthetic tests and packet capture. Each
+answers a different question. A method narrows a fault by scope, time and layer before any fix is
+tried. Standard tools show paths, loss, throughput and packets. In the cloud, flow logs, provider
+tools and capture services replace access to wires.
+:::
+
+## 18.1 Monitoring Networks {#sec-monitoring-networks}
+
+Networks must be watched from inside and from the user's side. This section describes what to
+measure.
+
+![Figure 18.1 — Four sources of network monitoring data and the questions each answers](../../assets/diagrams/rendered/ch18-netmon.png){#fig-18-1 width="52%"}
+
+### 18.1.1 Device and Link Metrics
+
+**Definition.** Device and link metrics are measurements that network devices report about
+themselves and their interfaces.
+
+**Purpose.** They show whether devices and links are healthy and how full they are.
+
+**What it includes.** Interface utilization, errors and drops. Device CPU and memory. Routing
+session state. Tunnel state. Collection by polling under the SNMP architecture of
+[RFC 3411]{source=rfc-3411}, or by streaming telemetry from Chapter 16.
+
+**Why it is needed.** Five-minute averages hide one-minute saturation. Use short intervals or
+streaming for busy links.
+
+### 18.1.2 Synthetic Tests
+
+**Definition.** Synthetic tests send regular test traffic along important paths to measure
+reachability, latency, loss and application response.
+
+**Purpose.** They detect problems before users report them.
+
+**What it includes.** Probes from stores, offices and cloud regions. Tests to payment processors,
+SaaS and APIs. DNS and TLS timings. Path traces. Alerts on thresholds.
+
+**Why it is needed.** Device metrics can be green while users fail. Synthetic tests measure what
+users experience.
+
+### 18.1.3 Baselines and Thresholds
+
+**Definition.** Baselines record normal behaviour for each link and path so that deviations stand
+out.
+
+**Purpose.** They make alerts meaningful.
+
+**What it includes.** Normal utilization by time of day. Typical latency per path. Seasonal
+patterns. Thresholds from baselines. Anomaly detection.
+
+**Why it is needed.** A store link at 90 % during the morning delivery may be normal. Thresholds
+without baselines alert on normal days.
+
+### 18.1.4 Network Service Levels
+
+**Definition.** Network service levels set targets for availability, latency and loss for each class
+of site and path.
+
+**Purpose.** They tell teams what good looks like and when to act.
+
+**What it includes.** Targets per site class. Measurement from synthetic tests. Reports to business
+owners. Carrier and provider service levels. Credits and reviews.
+
+**Why it is needed.** Carrier service levels measure the carrier's network, not the store's
+experience. Measure end to end yourself.
+
+### 18.1.5 Alerts and Correlation
+
+**Definition.** Network alert correlation groups related alerts so that one cause produces one
+incident.
+
+**Purpose.** It stops engineers drowning in alerts during outages.
+
+**What it includes.** Topology-aware grouping. Suppression of alerts behind a failed device. Links
+to changes. Routing to owners. Summaries per site.
+
+**Why it is needed.** A failed hub can raise thousands of alerts from sites behind it. Correlate by
+topology.
+
+**Example.** From year 2 the retailer ran synthetic tests from every store to the payment
+processors, the order platform and two SaaS suites every minute. Results went to the central
+observability platform.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Green dashboards, angry users. Device metrics show healthy links, but customers cannot pay. The
+payment processor's path has 5 % loss beyond the carrier's network. Add synthetic tests along
+business paths.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide how sites are monitored.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Device metrics by polling | Small estates | Cheap; slow and blind to user experience |
+| Device metrics and synthetic tests | Most estates | Sees user experience; probes to run |
+| Streaming telemetry, flows and synthetic tests | Large or critical estates | Full picture; storage and tooling cost |
+:::
+
+## 18.2 Flow Logs and Packet Capture {#sec-flows-capture}
+
+Flows summarize traffic; packets show it in full. This section describes both.
+
+![Figure 18.2 — From summaries to detail: flow records first, packet capture where needed](../../assets/diagrams/rendered/ch18-flows.png){#fig-18-2 width="28%"}
+
+### 18.2.1 Flow Records
+
+**Definition.** Flow records summarize traffic as conversations with addresses, ports, protocol,
+byte counts and times, exported in formats such as IPFIX in [RFC 7011]{source=rfc-7011}.
+
+**Purpose.** They show who talks to whom and how much, without storing packets.
+
+**What it includes.** Exports from routers and firewalls. Cloud flow logs. Flow records from eBPF
+network plugins. Sampling. Collectors and storage. Retention by purpose.
+
+**Why it is needed.** Sampled flows miss small conversations. Use unsampled flows where security or
+troubleshooting needs them.
+
+### 18.2.2 Cloud Flow Logs
+
+**Definition.** Cloud flow logs record traffic accepted or rejected in virtual networks, subnets or
+interfaces.
+
+**Purpose.** They replace packet visibility that cloud networks do not offer directly.
+
+**What it includes.** Logs per network, subnet or interface. Accept and reject verdicts. Delay
+before delivery. Storage and query costs. Enrichment with resource names.
+
+**Why it is needed.** Flow logs arrive minutes late and cost money. Enable them where they answer
+questions, and keep them long enough to compare.
+
+### 18.2.3 Packet Capture
+
+**Definition.** Packet capture records packets on an interface for detailed analysis.
+
+**Purpose.** It shows exactly what happened in a conversation.
+
+**What it includes.** Capture on hosts, routers and firewalls. Filters to limit volume. Ring buffers
+for capture over time. Capture in pods through debug containers. Storage of captures as evidence.
+
+**Why it is needed.** Captures contain data that may be sensitive. Limit who can capture, filter
+tightly and delete captures after use.
+
+### 18.2.4 Capture in the Cloud and in Clusters
+
+**Definition.** Capture in the cloud and in clusters uses provider mirroring services, host capture
+and eBPF tools instead of physical taps.
+
+**Purpose.** It gives packet detail where there are no wires to tap.
+
+**What it includes.** Traffic mirroring to analysis hosts. Capture agents on nodes. Ephemeral debug
+containers. eBPF tools that record selected flows. Limits on mirrored volume.
+
+**Why it is needed.** Mirroring all traffic is expensive and risky. Mirror selected flows for
+limited times.
+
+### 18.2.5 Encrypted Traffic
+
+**Definition.** Encrypted traffic analysis diagnoses problems in TLS traffic without reading
+content.
+
+**Purpose.** Most traffic is encrypted, but timing and handshakes still tell a lot.
+
+**What it includes.** Handshake details. Packet sizes and timings. Retransmissions and resets. Key
+logging in test environments. Proxy logs where TLS ends.
+
+**Why it is needed.** Decrypting production traffic for diagnosis creates risk. Use handshakes,
+timings and logs at termination points first.
+
+**Example.** The retailer's store routers exported flow records to a central collector from year 2.
+The eBPF plugin supplied flows inside the shared clusters, as Chapter 15 described.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Capture everything, keep everything. A team mirrors all traffic from a subnet for a month. Storage
+costs soar, and the captures hold customer data nobody approved. Capture tightly, for a purpose, and
+delete after.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide how long flow records are kept.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Days | Troubleshooting only | Cheap; no history for trends |
+| Weeks to months | Troubleshooting and capacity | Comparisons possible; storage cost |
+| A year or more, for selected flows | Security and compliance | Evidence for investigations; higher cost |
+:::
+
+## 18.3 A Method for Finding the Fault {#sec-method}
+
+Without a method, troubleshooting becomes guessing. This section describes a method that works for
+networks.
+
+![Figure 18.3 — A troubleshooting method: define, scope, layer by layer, test, fix and record](../../assets/diagrams/rendered/ch18-method.png){#fig-18-3 width="26%"}
+
+### 18.3.1 Defining the Symptom
+
+**Definition.** Defining the symptom states exactly what fails, for whom, since when and how it
+shows.
+
+**Purpose.** A precise symptom halves the search.
+
+**What it includes.** Error messages and codes. Affected users, sites and services. Start time and
+pattern. What still works. Recent changes.
+
+**Why it is needed.** "The network is slow" is not a symptom. "Payments time out in one store
+between 12:00 and 12:20" is.
+
+### 18.3.2 Scoping
+
+**Definition.** Scoping finds what the failing cases have in common and what the working cases do
+not.
+
+**Purpose.** It narrows the search to a site, path, time or component.
+
+**What it includes.** Comparison of failing and working sites. Time patterns. Common paths and
+devices. Changes in the window. Maps from flow records.
+
+**Why it is needed.** Comparing one failing store with one working store often points straight at
+the difference.
+
+### 18.3.3 Layer by Layer
+
+**Definition.** Checking layer by layer tests the network from link up to application in order.
+
+**Purpose.** It avoids fixing the wrong layer.
+
+**What it includes.** Link state and errors. Addresses and routes. Reachability and path. Transport:
+connections, loss, retransmissions. TLS. Application responses.
+
+**Why it is needed.** Engineers often start at the layer they know best. Start at the bottom, or
+start in the middle and move with evidence.
+
+### 18.3.4 Hypotheses and Tests
+
+**Definition.** Hypotheses and tests propose a cause and check it with an experiment that could
+prove it wrong.
+
+**Purpose.** They turn opinions into evidence.
+
+**What it includes.** One hypothesis at a time. A test that distinguishes causes. Captures before
+and after. Changes that are reversible. Notes of each test.
+
+**Why it is needed.** Changing several things at once may fix the problem without showing the cause.
+It then returns.
+
+### 18.3.5 Recording and Preventing
+
+**Definition.** Recording and preventing turns each fault into knowledge: a record, a new check and
+a fixed cause.
+
+**Purpose.** It stops the same fault from returning.
+
+**What it includes.** Incident notes with evidence. New synthetic tests or alerts. Runbook updates.
+Fixes in code. Reviews of recurring faults.
+
+**Why it is needed.** Faults closed as "resolved itself" come back. Record what was seen even when
+the cause is unknown.
+
+**Example.** The retailer's network team used one troubleshooting template from year 2: symptom,
+scope, layers checked, hypotheses, tests and result. Each incident record followed it.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+The fix that hid the cause. An engineer reboots a store router, and payments recover. The cause, a
+scheduled job saturating the link, returns the next day. Find the cause before the fix, or capture
+evidence first.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide when to restore service before finding the cause.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Always restore first | Customer-facing outages | Shortest outage; cause may be lost |
+| Capture evidence, then restore | Most incidents | Short outage and evidence; discipline needed |
+| Investigate live | Minor, recurring faults | Best evidence; longer impact |
+:::
+
+## 18.4 Tools of the Trade {#sec-tools}
+
+A few tools answer most network questions. This section describes them and what each shows.
+
+![Figure 18.4 — Common tools and the layer each examines](../../assets/diagrams/rendered/ch18-tools.png){#fig-18-4 width="27%"}
+
+### 18.4.1 Reachability and Path Tools
+
+**Definition.** Reachability and path tools test whether hosts answer and which path packets take.
+
+**Purpose.** They locate where along a path traffic stops or slows.
+
+**What it includes.** Ping for reachability and round-trip time. Traceroute for hops. Continuous
+path tools that combine both. Tests with different protocols and ports. Tests from both ends.
+
+**Why it is needed.** Many devices limit or drop the messages traceroute relies on. A "lost" hop is
+not always a problem.
+
+### 18.4.2 Throughput Tools
+
+**Definition.** Throughput tools measure how much data a path can carry.
+
+**Purpose.** They separate link capacity problems from application problems.
+
+**What it includes.** Test servers and clients. TCP and UDP tests. Parallel streams. Tests in both
+directions. Tests at quiet and busy times.
+
+**Why it is needed.** Throughput tests load the link they measure. Run them with care on production
+links.
+
+### 18.4.3 Packet Tools
+
+**Definition.** Packet tools capture and decode packets on the command line or in graphical
+analysers.
+
+**Purpose.** They show the conversation itself.
+
+**What it includes.** Command-line capture with filters. Graphical analysis of streams. Expert views
+of retransmissions and resets. TLS handshake decoding. Exports of conversations.
+
+**Why it is needed.** A capture on one side shows only that side. Capture at both ends to see what
+was lost between.
+
+### 18.4.4 Socket and Host Tools
+
+**Definition.** Socket and host tools show connections, queues and errors on hosts.
+
+**Purpose.** They reveal problems such as full queues, retransmissions and port exhaustion.
+
+**What it includes.** Socket statistics. Connection tracking counts. Interface statistics. Kernel
+network counters. DNS and TLS command-line clients.
+
+**Why it is needed.** Many "network" problems are host problems: full queues or exhausted ports.
+Check the host first.
+
+### 18.4.5 Monitoring Platforms
+
+**Definition.** Network monitoring platforms collect device metrics, flows and test results into one
+place with dashboards and alerts.
+
+**Purpose.** They give a shared view for operations.
+
+**What it includes.** Device discovery. Metric collection. Flow analysis. Synthetic tests. Alerting
+and reports. Integrations with the source of truth.
+
+**Why it is needed.** A monitoring platform with its own device list drifts from reality. Feed it
+from the source of truth.
+
+**Example.** The retailer's debug image, described in Chapter 15, carried the command-line tools
+named here. Store routers could run captures remotely through the SD-WAN controller.
+
+**Market examples (as of December 2026).**
+
+| Category | Examples | What differs |
+| :--- | :--- | :--- |
+| Packet tools | [tcpdump]{product=tcpdump}, [Wireshark]{product=wireshark} | Interface and analysis depth |
+| Path and throughput tools | [mtr]{product=mtr}, [iperf3]{product=iperf3} | Measurements and protocols |
+| Network monitoring platforms | [Zabbix]{product=zabbix}, [LibreNMS]{product=librenms}, [Prometheus]{product=prometheus} | Collection model, discovery and scale |
+
+Examples, not recommendations; names and offers change, so check the provider's current
+documentation.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+The traceroute scare. A traceroute shows 100 % loss at one hop, and a team escalates to the carrier.
+The hop simply limits replies; the destination answers normally. Read loss at the destination, not
+at intermediate hops.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide how remote sites are diagnosed.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Engineers on site | Very few sites | Full access; slow and costly |
+| Remote access to devices | Most estates | Fast; needs secure access |
+| Remote capture and probes built in | Many sites | Fast evidence; tooling and storage |
+:::
+
+## 18.5 Troubleshooting in the Cloud {#sec-cloud-troubleshooting}
+
+Cloud networks hide the wires. This section describes how to troubleshoot them.
+
+![Figure 18.5 — Cloud troubleshooting sources: effective routes and rules, flow logs, provider analysers and capture](../../assets/diagrams/rendered/ch18-cloudts.png){#fig-18-5 width="70%"}
+
+### 18.5.1 Effective Routes and Rules
+
+**Definition.** Effective routes and rules are the routes and firewall rules actually applied to an
+interface after all tables and policies combine.
+
+**Purpose.** They answer why traffic goes where it goes or is blocked.
+
+**What it includes.** Effective route tables per interface. Effective security rules. Policies
+inherited from hubs. Overlapping rules. Tools in provider consoles and APIs.
+
+**Why it is needed.** The rule written in code may not be the rule in effect. Check effective views,
+not just files.
+
+### 18.5.2 Provider Path Analysers
+
+**Definition.** Provider path analysers test whether a path between two cloud resources is allowed
+and which components it crosses.
+
+**Purpose.** They find blocking rules and missing routes without sending traffic.
+
+**What it includes.** Reachability analysis between endpoints. Explanations of blocking components.
+Checks across accounts. Scheduled checks for important paths.
+
+**Why it is needed.** Analysers check configuration, not live behaviour. Combine them with real
+tests.
+
+### 18.5.3 Quotas and Limits
+
+**Definition.** Network quotas and limits are provider caps on connections, ports, routes and
+throughput.
+
+**Purpose.** Hitting a limit looks like a network fault.
+
+**What it includes.** NAT port limits. Connection limits on load balancers. Route limits. Bandwidth
+per instance type. Packet rate limits. Metrics and alerts at 70 % and 85 %.
+
+**Why it is needed.** Exceeded limits drop traffic silently. Watch limit metrics like any capacity.
+
+### 18.5.4 Provider Incidents
+
+**Definition.** Provider incidents are faults in the cloud provider's own network or services.
+
+**Purpose.** Knowing quickly avoids wasted diagnosis.
+
+**What it includes.** Provider health dashboards. Notifications for affected resources. Synthetic
+tests from several regions. Support cases with evidence.
+
+**Why it is needed.** Provider status pages often lag. Your own tests from several regions show
+problems first.
+
+### 18.5.5 Hybrid Paths
+
+**Definition.** Hybrid paths run between cloud and on-premises networks over interconnects and VPNs.
+
+**Purpose.** Faults on them involve several teams and providers.
+
+**What it includes.** BGP state on both sides. Interconnect metrics. Tunnel state. Path MTU. Tests
+from both ends. Contacts at each provider.
+
+**Why it is needed.** Each side sees its half as healthy. Test end to end, with timestamps both
+sides agree on.
+
+**Example.** The retailer alerted on NAT ports, connection counts and quotas at 70 % and 85 %. The
+*Cloud and Network Architecture Handbook*, Chapter 17 (Performance, Capacity and Observability),
+describes those alerts.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+The rule that was not in effect. A team edits a security rule in code and the change applies.
+Traffic is still blocked by a hub firewall policy that overrides it. Check effective rules and
+analyse the full path.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide what cloud network data is collected by default.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Nothing until needed | Sandboxes | No cost; no history in incidents |
+| Flow logs for hubs and critical spokes | Most estates | Evidence where it matters; moderate cost |
+| Flow logs everywhere with long retention | Regulated estates | Full evidence; high cost |
+:::
+
+## 18.6 Worked Example — The Store That Lost Its Payments at Noon {#sec-payments-at-noon}
+
+**Context and constraints.** In month 29, one large store reported that card payments failed for
+about 15 minutes most days around noon. Terminals fell back to offline limits, and some customers
+left. Other stores in the same city were fine. Synthetic tests from the store showed loss to the
+payment processor at those times.
+
+**Approach.** The network team followed its method. The symptom was defined precisely. Scope showed
+one store, weekdays, 12:00 to 12:20. Link metrics at one-minute resolution showed the fibre link at
+100 % during that window. Flow records showed what filled it.
+
+| Time | Fibre link use | Largest flow | Payment loss |
+| :--- | :--- | :--- | :--- |
+| 11:55 | 35 % | Normal mix | 0 % |
+| 12:02 | 100 % | Camera system upload, about 180 Mbit/s | 6 % |
+| 12:18 | 100 % | Camera system upload | 4 % |
+| 12:24 | 40 % | Normal mix | 0 % |
+
+**Decisions.** A new camera system, installed by the facilities team in month 28, uploaded
+recordings to its cloud service at noon. The store's quality-of-service policy classified payment
+traffic by port. New terminal firmware had moved payments to another port, so payment traffic sat in
+the default class with the upload.
+
+![Figure 18.6 — The noon failure: a scheduled upload and a stale classification; dashed: the fixes](../../assets/diagrams/rendered/ch18-noon.png){#fig-18-6 width="52%"}
+
+**Failure scenario.** The same firmware ran in 60 stores. The camera system was due in 80 more
+stores that quarter. Without the fix, noon payment failures would have spread with every
+installation.
+
+**Outcome.** The store template classified payments by application signature and destination, not by
+port. Camera uploads moved to 02:00 with a rate limit. A synthetic payment test with an alert at 2 %
+loss was added to every store. New store devices now needed a network review before installation.
+
+::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Network Monitoring and Troubleshooting"}
+- [ ] Device metrics are collected at intervals short enough to see saturation.
+- [ ] Synthetic tests run from sites along business paths, with baselines.
+- [ ] Flow records are exported from routers, firewalls, clouds and clusters.
+- [ ] Engineers can capture packets remotely, with limits on access and retention.
+- [ ] Troubleshooting follows a method and records evidence.
+- [ ] Engineers know the standard tools and their pitfalls.
+- [ ] Cloud quotas and limits are monitored like capacity.
+- [ ] Effective routes and rules are checked, not only code.
+:::
+
+## 18.7 Chapter Review
+
+### 18.7.1 Key Takeaways
+
+- Network monitoring needs device metrics, flows, synthetic tests and packet capture together.
+- Flow records show who talks to whom; packet capture shows exactly what happened.
+- A method narrows faults by symptom, scope and layer before any fix.
+- A few standard tools answer most questions if their pitfalls are known.
+- In the cloud, effective views, flow logs, analysers and limits replace access to wires.
+
+### 18.7.2 Review Questions
+
+1. Would your monitoring see a link saturated for 15 minutes a day?
+2. Which business paths have synthetic tests today?
+3. Can you capture packets in a store or a pod within ten minutes?
+4. Which cloud limits could silently drop your traffic?
+5. How do you classify payment traffic, and what would break that classification?
+
+## 18.8 Further Reading
+
+- *Detection and Incident Response Handbook*, Chapter 9 (Cloud and SaaS Detection) ({DIR:9}): cloud
+  telemetry for security.
+- *Cloud and Network Architecture Handbook*, Chapter 17 (Performance, Capacity and Observability):
+  what to measure in infrastructure.
+- [RFC 7011]{source=rfc-7011}: IPFIX flow records.

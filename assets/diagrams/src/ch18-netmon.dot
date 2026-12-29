@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Device metrics:\nis the device and\nlink healthy?"]; f [label="Flow records:\nwho talks to whom,\nhow much?"]; s [class="focal", label="Synthetic tests:\ncan users reach\nservices, how fast?"]; p [label="Packet capture:\nwhat exactly\nhappened?"]; d -> s [style=invis]; f -> s [style=invis]; s -> p [style=invis];
+}
