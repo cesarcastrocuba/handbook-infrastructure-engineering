@@ -188,7 +188,8 @@ estate.
 
 **What it includes.** Protected branches and required reviews. Signed commits where supported.
 Least-privilege agent permissions. Separation of repositories by environment and team. Audit of who
-merged what.
+merged what. No plaintext secrets in Git: references resolved by a secrets operator, or encrypted
+files, as Chapter 22 describes.
 
 **Why it is needed.** A GitOps repository with weak protection is a production console open to
 anyone with write access.

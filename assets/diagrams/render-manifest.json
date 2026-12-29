@@ -16,9 +16,9 @@
       "styled_source_sha256": "c8dc632a410bdc4366fb4ca8c241eb6399f73cd93dc6bc50b5ba5ee4cdc898e5"
     },
     "ch01-org": {
-      "png_sha256": "c96b059a83ce734dc6b20caf72d53f390dbde6b1de884cec7dbaa5697575d30e",
-      "source_sha256": "5e07761737ec2718bc8fd81483905957622897ee8006238545ee71d36d2f4eb2",
-      "styled_source_sha256": "6197c1457ff41d32c6a630d3a765a4c727e4ffe8f0c2d356b4b50902cd75bfe6"
+      "png_sha256": "4e25dbbbfd3e3bfdb74d4a29f93aa0193476af90cc56146c92bd5ba537ad4824",
+      "source_sha256": "442f6ac31764a285dfcd695959fa992f7f94c453b30fe74eb5cc1c2a3660d114",
+      "styled_source_sha256": "7c9974dca2b70769bb2387bf714b2603f23bdcff37f6bda8a8ef71165e3da677"
     },
     "ch01-teams": {
       "png_sha256": "3771c6b47331beda5ce87bd7bea20f4e5e1dd400d37b00c878502e7c64579db9",
@@ -241,9 +241,9 @@
       "styled_source_sha256": "f642d91038acd49eb6d05420afaf30b98194e06044915b0b712b5158fb838bd3"
     },
     "ch09-emergency": {
-      "png_sha256": "901ccf5977307921cbeaac124416e8f600d8912411df5f753fdb5cadb173fce7",
-      "source_sha256": "5f27e0cb020fda9822c63813b6667337cea8c9a3b83f5c585183163838d708bc",
-      "styled_source_sha256": "fc09099cbd41d23243f020999e51ac1178128045d2c2578cc300377d7f1ff61d"
+      "png_sha256": "7d1d3ea1e04d75e223ab8d3c974d535f6985135f960d86d703bf8ebc80b36d05",
+      "source_sha256": "0b519da757b59203cdbbc5134d3e1167bc54139cf71561d74a744ba6a337e311",
+      "styled_source_sha256": "c7e1646c0da0161a85e036a491dfda97376c0d5064e3b8789e5a2d0726d31fef"
     },
     "ch09-loop": {
       "png_sha256": "3f45c0787447076bf736976d8f2051e56068b5632127ca7227b4d49092036460",
@@ -406,9 +406,9 @@
       "styled_source_sha256": "abc7fda3cdb819475b52409cee1585f772a51b56d07d02b5207e39d81222f83f"
     },
     "ch14-mtu": {
-      "png_sha256": "9924c7fe2ec81f93f2f7b07b2d5e5480a7db633f3c6f2f23eb5b8edc1f051d94",
-      "source_sha256": "4c6347a30c0d3620abe58fb382bf15967d56e2e0ab8f05b536eb40cafa3b5033",
-      "styled_source_sha256": "aa06b6fb261ec649d753164d2af398e7e427b089273f5be6c4610e6feef67aa0"
+      "png_sha256": "1e19e63197bc69b96246a0815c6c57aa0d6462cd36685d8234881e7b49b11be4",
+      "source_sha256": "7dcb571f353a0c7cff23b74f9ada6f87daa94d367b2c15f5efcb9de89da54cb4",
+      "styled_source_sha256": "c3ded666870dc08f81e18688be32384993138a899fb6bf62a85fdd09db668408"
     },
     "ch14-tcp": {
       "png_sha256": "10bfa108a22c18a88b7908640ca69186e584f6bf46560c9c89610446a501a7ff",
@@ -571,9 +571,9 @@
       "styled_source_sha256": "471e9297ec089d6efa453b7b762aa445b84dbc12dbe6ed5196159fa8e89b5fad"
     },
     "ch20-agentcase": {
-      "png_sha256": "0d8413b8fa92da618b24779bb0a43b08f25adccf2fcd31963389f773b3287f0e",
-      "source_sha256": "29ea21e6732f3e8bbcd7e8740d6ab9c9e8aa9a666b1e8cde48bd8b51d7c57fcd",
-      "styled_source_sha256": "b50e05c87224cb3d278b1a179e59a2da3f1a18130ebb8b3aea90109f566b1ccf"
+      "png_sha256": "1a3208d5935561f1e352d0eac67b3ef5d9017cdff8bc62bf3dae497fac7cdf9b",
+      "source_sha256": "a5ea626c59809520711d051222b256160ff3096c74d7e62551a01bff5e123406",
+      "styled_source_sha256": "fa3798617a039df4144b673bf66dc0bc8efc0ed5d28e9edb998cd96859076008"
     },
     "ch20-agentflow": {
       "png_sha256": "f9c791cd27601d16f6bbba81800df27cf4ae473159c02d9bb7262c270bb3de8d",
@@ -591,9 +591,9 @@
       "styled_source_sha256": "2e9d01c72bb961a1f2a18e9094caf1ad91d46a3fa3d02098a062345cd62826e0"
     },
     "ch20-measure": {
-      "png_sha256": "9fb3af88325ca36567283d3e9ac6b079569d7ad718fe90ab28f3345f490c8838",
-      "source_sha256": "4aa6fb5aa20f57d668ca4351c147cb6ce98e5253fd6156c034fa9771362c0866",
-      "styled_source_sha256": "c979fb100a215ad94da5bcb97cbb23db9a2b7f3ed8446e5726c75e9187a6a47b"
+      "png_sha256": "4381782e24efacd4c8a3b016d6af14d3ec348cca8577624e9ab6048d5b297dd6",
+      "source_sha256": "06dcdbb24bc98faf655efcc3a4811bb699188cba4dcf3e94d61e09ca0295fcee",
+      "styled_source_sha256": "64cd247ded746c9a2d3f5b9c79fa9263ffec901f0abe03befb6ad9a66fe32159"
     },
     "ch20-review": {
       "png_sha256": "f31b38f8c297e86c571f6ba1700170b8321e69a00c17c333a01588048cabd4d7",

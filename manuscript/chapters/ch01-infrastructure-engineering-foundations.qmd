@@ -492,8 +492,9 @@ teams deliver reliably and improve.
 
 **Purpose.** They guide where to invest effort.
 
-**What it includes.** Lead time for standard requests. Change failure rate and time to restore.
-Share of resources from code. Toil share. Drift findings. Satisfaction of delivery teams.
+**What it includes.** Lead time for standard requests. Change failure rate and failed deployment
+recovery time. Share of resources from code. Toil share. Drift findings. Satisfaction of delivery
+teams.
 
 **Why it is needed.** Counting tickets closed rewards busy work. Lead time, failure rate and toil
 show whether the estate is getting easier to run.
@@ -542,7 +543,7 @@ service levels. Engineers measured toil for two weeks before choosing automation
 a development container. Toil was capped at half of each engineer's time. The first automation
 targets were account vending, certificate renewal and image rebuilds.
 
-![Figure 1.6 — The retailer's infrastructure teams in year 1, with the three largest sources of toil they automated first](../../assets/diagrams/rendered/ch01-org.png){#fig-1-6 width="79%"}
+![Figure 1.6 — The retailer's infrastructure teams in year 1, with the three largest sources of toil they automated first](../../assets/diagrams/rendered/ch01-org.png){#fig-1-6 width="100%"}
 
 **Failure scenario.** The new teams agreed on ownership but not on on-call. In month 7, a store
 network change by the network team broke the store edge clusters' access to the registry. The store

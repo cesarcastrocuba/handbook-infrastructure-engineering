@@ -12,9 +12,9 @@ All figures are illustrative. They describe a fictitious company and are not ben
 | :--- | :--- | :--- | :--- |
 | Cloud foundation | 8 | Landing zones, account vending, infrastructure modules, identity in code | Chapters 5, 6, 8, 22 and 23 |
 | Kubernetes platform | 6 | Shared clusters, GitOps, add-ons, sandbox service | Chapters 4, 9–13 and 20 |
-| Network | 12 | Hubs, store networks, DNS, certificates, tunnels | Chapters 14–18 |
+| Network | 12 | Hubs, store networks, DNS, tunnels; certificate automation with the platform team | Chapters 14–18 |
 | Store and edge | 10 | Store clusters, store servers, edge images | Chapters 3, 13 and 18 |
-| Observability and tooling | 6 | Collectors, images, pipelines, diagnosis tools | Chapters 3, 7 and 19 |
+| Observability and tooling | 6 | Collectors, images, pipelines, diagnosis tools; certificate renewal by hand until Chapter 17 | Chapters 3, 7 and 19 |
 | Server operations | 6 | Data centre and colocation servers, virtualization | Chapters 2, 4 and 7 |
 
 : Teams in the cases
@@ -40,12 +40,12 @@ All figures are illustrative. They describe a fictitious company and are not ben
 
 | Group | Failures | Lesson |
 | :--- | :--- | :--- |
-| Changes without a full test path | Store network change broke registry access (1); image tests used a pre-configured network (7); template passed the lab but not an older router (16); new node image with a leaking agent (19) | Test on the real provisioning path and every model in the field, then roll out in rings |
+| Changes without a full test path | Image tests used a pre-configured network (7); template passed the lab but not an older router (16); new node image with a leaking agent (19) | Test on the real provisioning path and every model in the field, then roll out in rings |
 | Hidden dependencies | Add-ons pulled from the production registry (9); secrets key held in one region (12); a monitoring agent's own filter rules (15); a quarterly job on a forgotten server (22); an old runner pool (23) | Inventory what systems really use, and rehearse in other regions and on fresh builds |
 | Limits and capacity | API server flooded by list requests (10); store disks full of old images (13); backup link MTU below the tunnel setting (14); fibre filled by a camera upload (18) | Measure saturation and limits, and protect critical traffic and controllers |
 | Single points in automation | One metrics adapter replica froze autoscaling (11); concurrent runs read the same free range (6); a changed default lengthened DNS times to live (5) | Run supporting components redundantly and make shared resources atomic |
 | Agents and defaults | Sandbox reached the metadata endpoint (4); a module option defaulted to public (8); an agent removed deletion protection (20); weights downloaded from a public hub at start (21) | Block by policy what must never happen, and keep agents and defaults inside guardrails |
-| People and process | Agent update broke session access on 60 servers (2); a rebuilt image without a shell (3); a pinned intermediate certificate at a partner (17) | Keep break-glass paths tested, add start-up tests and tell partners before rotations |
+| People and process | A change whose rollback nobody on call could run broke registry access (1); agent update broke session access on 60 servers (2); a rebuilt image without a shell (3); a pinned intermediate certificate at a partner (17) | Keep break-glass paths tested, add start-up tests and tell partners before rotations |
 
 : The failures of the worked examples by group (chapter numbers in brackets)
 
@@ -61,7 +61,7 @@ All figures are illustrative. They describe a fictitious company and are not ben
 | Data centre servers | About 1,190 (980 virtual machines and 210 physical); data centre closed in month 30 | 2, 23 |
 | Base images | 6 container bases rebuilt weekly; 4 server images rebuilt monthly, 48-hour emergency path | 3, 7, 22 |
 | Sandbox service | MicroVM per task, start in about 1.5 seconds; about 4,000 sandboxes a working day in year 3 | 4 |
-| Clusters | Four shared, two dedicated, two sandbox; 220 store clusters of one node, two in the 12 largest stores | 9, 13 |
+| Clusters | Four shared and two dedicated (Chapter 9); two sandbox clusters for upgrade tests (Chapter 13); 220 store clusters of one node, two in the 12 largest stores | 9, 13 |
 | Shared clusters | About 180 services from 14 teams in year 2 | 11 |
 | Restore drills | Regional restore 7 h 10 min in month 22; 2 h 40 min in month 25, against 4 hours | 12 |
 | Store network | One /22 per store; fibre or broadband with 5G backup, IPsec to two colocation hubs | 14, 16 |

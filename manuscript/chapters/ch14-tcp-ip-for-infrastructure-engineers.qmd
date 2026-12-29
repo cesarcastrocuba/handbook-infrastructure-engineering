@@ -212,7 +212,7 @@ Decide what clients use at the public edge.
 Packets have a size limit and addresses are often translated. This section describes both and the
 failures they cause.
 
-![Figure 14.3 — How tunnel overhead reduces the packet size a path can carry](../../assets/diagrams/rendered/ch14-mtu.png){#fig-14-3 width="27%"}
+![Figure 14.3 — How tunnel overhead reduces the packet size a path can carry](../../assets/diagrams/rendered/ch14-mtu.png){#fig-14-3 width="23%"}
 
 ### 14.3.1 MTU and MSS
 
@@ -237,7 +237,8 @@ carry by using error messages from routers, as [RFC 1191]{source=rfc-1191} and
 
 **What it includes.** The do-not-fragment flag in IPv4. ICMP "fragmentation needed" and ICMPv6
 "packet too big" messages. Cached path MTUs. Packetization-layer discovery as a fallback in
-[RFC 4821]{source=rfc-4821}.
+[RFC 4821]{source=rfc-4821}, also used by QUIC over UDP. ICMPv6 is never blocked wholesale, because
+neighbour discovery and "packet too big" depend on it.
 
 **Why it is needed.** Firewalls that drop all ICMP break path MTU discovery. Large packets vanish
 while small ones pass, and connections hang.
@@ -501,7 +502,8 @@ ICMP messages came back to the sender.
 
 **Decisions.** The store tunnels clamped TCP to a segment size that fit the fibre path but not the
 backup path. The hub firewall dropped ICMP "fragmentation needed" messages under a policy from year
-0. Senders never learned to use smaller packets.
+0. Neither the hub tunnel gateway nor the servers behind it lowered their path MTU. Senders never
+learned to use smaller packets.
 
 ![Figure 14.6 — The failure and the fixes. Dashed: the ICMP message the firewall dropped](../../assets/diagrams/rendered/ch14-mss.png){#fig-14-6 width="29%"}
 

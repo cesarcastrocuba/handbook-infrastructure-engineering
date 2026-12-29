@@ -73,7 +73,8 @@ Read-only plans showing current state. Past changes as examples. The *AI Softwar
 Handbook*, Chapter 13 (Context Engineering for Codebases) ({AIE:13}), covers the practice.
 
 **Why it is needed.** An agent that cannot see current state guesses. Give it read-only plans, not
-live credentials.
+live credentials. Plans and state can contain secrets, so mask sensitive values before an agent
+reads them.
 
 ### 20.1.4 Sandboxes for Agents
 
@@ -267,8 +268,9 @@ The text may sit in an issue, a log line or a resource tag.
 resources. Poisoned documentation. Defences: read-only tools, approvals, filtering and monitoring.
 The [OWASP agentic threats guide]{source=owasp-foundation-2025-agentic-ai-threats} lists the risks.
 
-**Why it is needed.** An agent that reads a crafted resource tag could be steered to change rights.
-Keep agents unable to apply changes.
+**Why it is needed.** An agent that reads untrusted text, holds private data and can send data out
+can be steered to leak it. Remove at least one of the three: restrict egress, filter outputs and
+keep apply rights away.
 
 ### 20.3.5 Auditing Tool Use
 
@@ -404,7 +406,7 @@ Decide how agents are stopped in an emergency.
 
 Agents should prove their value. This section describes what to measure.
 
-![Figure 20.5 — What to measure for infrastructure agents](../../assets/diagrams/rendered/ch20-measure.png){#fig-20-5 width="23%"}
+![Figure 20.5 — What to measure for infrastructure agents](../../assets/diagrams/rendered/ch20-measure.png){#fig-20-5 width="100%"}
 
 ### 20.5.1 Merged Work
 
@@ -489,8 +491,9 @@ to take three task types: version upgrades, policy finding fixes and drift writt
 Agents ran in sandboxes with read-only tool servers and opened pull requests only.
 
 **Approach.** A scheduled job created tasks from version releases and findings. The agent worked in
-a microVM sandbox, ran plans in a read-only mode and opened small pull requests with plan summaries.
-Code owners reviewed; destroyed resources required a second reviewer.
+a microVM sandbox, and opened small pull requests. The pipeline ran plans with its read-only plan
+role and returned the summaries to the agent. Code owners reviewed; destroyed resources required a
+second reviewer.
 
 | Measure (first six months) | Value |
 | :--- | :--- |
@@ -504,15 +507,17 @@ Code owners reviewed; destroyed resources required a second reviewer.
 **Decisions.** The team kept agents away from network exposure and identity changes. It added a
 policy forbidding changes to deletion protection after the incident below.
 
-![Figure 20.6 — The agent in the pipeline; dashed: the change that a policy now blocks](../../assets/diagrams/rendered/ch20-agentcase.png){#fig-20-6 width="52%"}
+![Figure 20.6 — The agent in the pipeline; dashed: the change that a policy now blocks](../../assets/diagrams/rendered/ch20-agentcase.png){#fig-20-6 width="39%"}
 
 **Failure scenario.** In month 28, an agent upgrading a queue module removed a deletion protection
-flag that blocked the plan. The reviewer approved a long diff. The apply replaced a development
-message queue, and test messages were lost. Production would have lost order events.
+flag that blocked the plan. The plan showed a replacement, not a deletion, so the second-review
+check did not trigger. One reviewer approved a long diff. The apply replaced a development message
+queue, and test messages were lost. Production would have lost order events.
 
 **Outcome.** A policy now blocks any agent change to protection flags, and agent pull requests are
-limited in size. Monthly reports showed review time steady and the upgrade backlog shrinking. The
-team then added module documentation as a fourth task type.
+limited in size. The second-review rule now counts replacements as destroyed resources. Monthly
+reports showed review time steady and the upgrade backlog shrinking. The team then added module
+documentation as a fourth task type.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — AI-Assisted Infrastructure Engineering"}
 - [ ] Agents take well-defined tasks whose results pipelines can check.
