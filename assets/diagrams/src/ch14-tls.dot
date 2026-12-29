@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; t [label="TCP connection"]; c [label="ClientHello:\nversions, ciphers,\nserver name"]; s [class="focal", label="ServerHello,\ncertificate,\nfinished"]; v [label="Client checks\nchain and name"]; d [label="Encrypted\napplication data"]; t -> c; c -> s; s -> v; v -> d;
+}

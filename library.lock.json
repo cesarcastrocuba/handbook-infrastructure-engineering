@@ -1,5 +1,5 @@
 {
-  "commit": "de57df015ad8c31a531cb0baf99d3841f2b11d8a",
+  "commit": "6fbb6c3cddd06a61aafdae17d5c4b4ec8dfa86f2",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-ecr": {
@@ -1267,6 +1267,14 @@
       "title": "OpenTelemetry Specification",
       "url": "https://opentelemetry.io/docs/specs/otel/"
     },
+    "rfc-1191": {
+      "citation": "Mogul, J. and Deering, S. *Path MTU Discovery*. RFC 1191. IETF, 1990.",
+      "kind": "standard",
+      "label": "RFC 1191",
+      "title": "Path MTU Discovery",
+      "url": "https://www.rfc-editor.org/rfc/rfc1191",
+      "year": 1990
+    },
     "rfc-1918": {
       "citation": "Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.",
       "kind": "standard",
@@ -1274,6 +1282,14 @@
       "title": "Address Allocation for Private Internets",
       "url": "https://www.rfc-editor.org/rfc/rfc1918",
       "year": 1918
+    },
+    "rfc-4271": {
+      "citation": "Rekhter, Y. (ed.), Li, T. (ed.) and Hares, S. (ed.). *A Border Gateway Protocol 4 (BGP-4)*. RFC 4271. IETF, 2006.",
+      "kind": "standard",
+      "label": "RFC 4271",
+      "title": "A Border Gateway Protocol 4 (BGP-4)",
+      "url": "https://www.rfc-editor.org/rfc/rfc4271",
+      "year": 2006
     },
     "rfc-4786": {
       "citation": "Abley, J. and Lindqvist, K. *RFC 4786: Operation of Anycast Services*. IETF, December 2006.",
@@ -1307,12 +1323,28 @@
       "url": "https://www.rfc-editor.org/rfc/rfc7432",
       "year": 2015
     },
+    "rfc-791": {
+      "citation": "Postel, J. *Internet Protocol*. RFC 791. IETF, 1981.",
+      "kind": "standard",
+      "label": "RFC 791",
+      "title": "Internet Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc791",
+      "year": 1981
+    },
     "rfc-8200": {
       "citation": "Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.",
       "kind": "standard",
       "label": "RFC 8200",
       "title": "Internet Protocol, Version 6 (IPv6) Specification",
       "url": "https://www.rfc-editor.org/rfc/rfc8200",
+      "year": 2017
+    },
+    "rfc-8201": {
+      "citation": "McCann, J., Deering, S., Mogul, J. and Hinden, R. (eds.). *Path MTU Discovery for IP version 6*. RFC 8201. IETF, 2017.",
+      "kind": "standard",
+      "label": "RFC 8201",
+      "title": "Path MTU Discovery for IP version 6",
+      "url": "https://www.rfc-editor.org/rfc/rfc8201",
       "year": 2017
     },
     "rfc-8365": {
@@ -1322,6 +1354,22 @@
       "title": "A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)",
       "url": "https://www.rfc-editor.org/rfc/rfc8365",
       "year": 2018
+    },
+    "rfc-8446": {
+      "citation": "Rescorla, E. *The Transport Layer Security (TLS) Protocol Version 1.3*. RFC 8446. IETF, 2018.",
+      "kind": "standard",
+      "label": "RFC 8446",
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446",
+      "year": 2018
+    },
+    "rfc-9000": {
+      "citation": "Iyengar, J. and Thomson, M. (eds.). *QUIC: A UDP-Based Multiplexed and Secure Transport*. RFC 9000. IETF, 2021.",
+      "kind": "standard",
+      "label": "RFC 9000",
+      "title": "QUIC: A UDP-Based Multiplexed and Secure Transport",
+      "url": "https://www.rfc-editor.org/rfc/rfc9000",
+      "year": 2021
     },
     "rfc-9110": {
       "citation": "Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9110: HTTP Semantics*. IETF, June 2022.",
@@ -1337,6 +1385,14 @@
       "label": "RFC 9111",
       "title": "RFC 9111: HTTP Caching",
       "url": "https://www.rfc-editor.org/rfc/rfc9111",
+      "year": 2022
+    },
+    "rfc-9293": {
+      "citation": "Eddy, W. (ed.). *Transmission Control Protocol (TCP)*. RFC 9293. IETF, 2022.",
+      "kind": "standard",
+      "label": "RFC 9293",
+      "title": "Transmission Control Protocol (TCP)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293",
       "year": 2022
     },
     "rosenthal-2020-chaos-engineering-system": {
@@ -1883,6 +1939,14 @@
       "source": "book:ECS:3.3.4",
       "term": "Multi-cloud"
     },
+    "network-address-translation": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "Rewriting of packet addresses and ports as they cross a device, with state kept for each flow.",
+      "source": "book:INE:14.3.4",
+      "term": "Network address translation"
+    },
     "network-policy": {
       "areas": [
         "networking",
@@ -1891,6 +1955,14 @@
       "definition": "A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.",
       "source": "book:CNA:14.5.1",
       "term": "Network policy"
+    },
+    "path-mtu-discovery": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "Technique that finds the largest packet a network path can carry by using error messages from routers.",
+      "source": "book:INE:14.3.2",
+      "term": "Path MTU discovery"
     },
     "policy-as-code": {
       "areas": [

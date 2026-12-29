@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Store device\n10.x address"]; r [label="Store router:\ndefault route\nto overlay"]; h [class="focal", label="Hub: route to\ncloud prefixes"]; c [label="Cloud gateway:\nroute to spoke"]; v [label="Service in\nspoke subnet"]; s -> r; r -> h; h -> c; c -> v;
+}
