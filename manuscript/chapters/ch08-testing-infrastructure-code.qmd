@@ -405,7 +405,7 @@ request. Full suites ran nightly and cost about EUR 900 a month.
 
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
-| Infrastructure test frameworks | [Terratest]{product=terratest}, [OpenTofu test]{product=opentofu}, [Terraform test]{product=terraform} | Language, real or mocked resources, and licence |
+| Infrastructure test frameworks | [Terratest]{product=terratest}; test commands of [OpenTofu]{product=opentofu} and [Terraform]{product=terraform} | Language, real or mocked resources, and licence |
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
