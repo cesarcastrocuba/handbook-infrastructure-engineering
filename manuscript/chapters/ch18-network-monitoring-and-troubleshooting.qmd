@@ -298,7 +298,7 @@ Decide when to restore service before finding the cause.
 | Investigate live | Minor, recurring faults | Best evidence; longer impact |
 :::
 
-## 18.4 Tools of the Trade {#sec-tools}
+## 18.4 Tools of the Trade {#sec-network-tools}
 
 A few tools answer most network questions. This section describes them and what each shows.
 

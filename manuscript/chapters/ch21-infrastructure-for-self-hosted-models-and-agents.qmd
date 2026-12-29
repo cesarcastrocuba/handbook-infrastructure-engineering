@@ -230,7 +230,7 @@ Decide how open-weight models are served.
 | Managed serving of open models | Teams without serving skills | Less work; provider dependence |
 :::
 
-## 21.3 Agent Sandboxes on Kubernetes and MicroVMs {#sec-agent-sandboxes}
+## 21.3 Agent Sandboxes on Kubernetes and MicroVMs {#sec-agent-sandboxes-k8s}
 
 Agents that run code need isolation. This section describes sandboxes for agents on clusters and
 microVMs.
