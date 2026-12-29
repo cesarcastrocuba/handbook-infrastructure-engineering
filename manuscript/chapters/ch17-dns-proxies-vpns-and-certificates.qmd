@@ -295,8 +295,9 @@ tools with recording. Multi-factor authentication. Short-lived access.
 **Why it is needed.** A standing VPN for administrators is a broad path into the estate. Replace it
 with brokered, recorded access, as Chapter 2 describes.
 
-**Example.** The retailer's stores used IPsec tunnels over fibre and 5G to the colocation hubs from
-year 1. VPN tunnels to the cloud backed up the two interconnects.
+**Example.** Stores on the new wide-area network used IPsec tunnels over fibre and 5G to the
+network hubs. By month 24 the hubs sat in two colocation sites. VPN tunnels to the cloud backed up
+the interconnects.
 
 **Market examples (as of December 2026).**
 
@@ -395,9 +396,9 @@ Dashboards of upcoming expiries.
 **Why it is needed.** Monitoring the authority's records misses certificates installed by hand.
 Probe what clients actually see.
 
-**Example.** In year 1 the retailer had two outages caused by expired certificates. One delayed the
-first regional failover test, as the *Enterprise Cloud Strategy Handbook*, Chapter 19
-(Infrastructure Resilience Strategy), records.
+**Example.** In the year to month 14 the retailer had two outages caused by expired certificates.
+One delayed the first regional failover test, as the *Enterprise Cloud Strategy Handbook*, Chapter
+19 (Infrastructure Resilience Strategy), records.
 
 **Market examples (as of December 2026).**
 
@@ -530,8 +531,8 @@ Decide where internal certificates come from.
 
 **Context and constraints.** After the month-14 failover test, the platform and network teams
 inventoried certificates. Endpoint scans and authority records found about 1,400 certificates. About
-35 % were renewed by hand, many with one-year lifetimes. Public lifetimes were due to fall to 200
-days from March 2026.
+35 % were renewed by hand, many with one-year lifetimes. Public lifetimes had fallen to 200 days in
+March 2026 and were due to fall to 100 days in March 2027.
 
 **Approach.** The teams set a target: every certificate automated, with expiry alerts as a safety
 net. Public endpoints moved to ACME, through the edge provider or a certificate operator. Internal

@@ -196,8 +196,8 @@ and its source definition.
 
 **What it includes.** Resources discovered from provider APIs and device controllers. Links to the
 repository that defines each resource. Owner and lifecycle state. Differences between code and
-reality. The *Enterprise Cloud Strategy Handbook*, Chapter 2 (Infrastructure Inventory and Current
-State), describes the enterprise inventory.
+reality. The *Enterprise Cloud Strategy Handbook*, Chapter 2 (Knowing the Infrastructure
+Estate), describes the enterprise inventory.
 
 **Why it is needed.** An inventory built by hand is out of date within weeks. An inventory generated
 from code and provider APIs stays current.
@@ -428,7 +428,7 @@ Decide how production changes are applied.
 Infrastructure engineering is shared among several teams. This section describes common team types
 and how they divide the work.
 
-![Figure 1.5 — Infrastructure teams around shared products, serving delivery teams](../../assets/diagrams/rendered/ch01-teams.png){#fig-1-5 width="98%"}
+![Figure 1.5 — Infrastructure teams serving delivery teams](../../assets/diagrams/rendered/ch01-teams.png){#fig-1-5 width="98%"}
 
 ### 1.5.1 Team Types
 
@@ -440,7 +440,7 @@ skills.
 **What it includes.** Cloud foundation teams own accounts, identity integration and guardrails.
 Platform teams own clusters and shared runtimes. Network teams own hubs, links, DNS and devices.
 Edge teams own site and store infrastructure. Tooling teams own pipelines, observability and
-diagnostics.
+diagnostics. Enabling teams coach other teams in new skills for a limited time.
 
 **Why it is needed.** One large infrastructure team becomes a queue. Teams aligned to products can
 own their roadmap and their service levels.
@@ -466,7 +466,10 @@ teams that build applications.
 **Purpose.** It makes infrastructure useful to the people who consume it.
 
 **What it includes.** Self-service modules and templates. Office hours and chat channels. Shared
-repositories for requests. Documentation written for users. Feedback surveys.
+repositories for requests. Documentation written for users. Feedback surveys. An interaction mode
+agreed per team pair: collaboration while a product is new, then self-service through the platform,
+and facilitation when an enabling team spreads skills, as [Skelton and
+Pais]{source=skelton-2019-team-topologies} describe.
 
 **Why it is needed.** Infrastructure teams that only answer tickets become bottlenecks. Self-service
 with good defaults lets delivery teams move without waiting.
@@ -492,15 +495,16 @@ teams deliver reliably and improve.
 
 **Purpose.** They guide where to invest effort.
 
-**What it includes.** Lead time for standard requests. Change failure rate and failed deployment
-recovery time. Share of resources from code. Toil share. Drift findings. Satisfaction of delivery
-teams.
+**What it includes.** Lead time for standard requests. Change failure rate, deployment rework rate
+and failed deployment recovery time, as [DORA]{source=dora-research-program} defines them. Share of
+resources from code. Toil share. Drift findings. Satisfaction of delivery teams.
 
 **Why it is needed.** Counting tickets closed rewards busy work. Lead time, failure rate and toil
 show whether the estate is getting easier to run.
 
 **Example.** The retailer measured lead time for a new account at two to three weeks in year 0.
-After account vending from code, it fell below one day. The change failure rate for infrastructure
+After account vending from code, it fell to under an hour for non-production and a day for
+production. The change failure rate for infrastructure
 changes fell from about 14 % to 5 % by year 3.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -522,9 +526,9 @@ Decide how infrastructure teams are organized.
 ## 1.6 Worked Example — The Infrastructure Team of the Retailer {#sec-retailer-team}
 
 **Context and constraints.** In year 0 the retailer ran about 1,900 instances across its data
-centre, colocation, cloud and stores. Infrastructure staff worked in three groups: servers, network
-and cloud. Most work arrived as tickets. New accounts took two to three weeks. About 40 % of cloud
-resources had been created by hand.
+centre, cloud and stores, plus a small colocation estate. Infrastructure staff worked in three
+groups: servers, network and cloud. Most work arrived as tickets. New accounts took two to three
+weeks. In year 1, about 40 % of cloud resources had been created by hand.
 
 **Approach.** The head of infrastructure reorganized the groups into five product teams plus server
 operations, which would shrink as the data centre closed. Each team got an owner, a backlog and
@@ -545,10 +549,11 @@ targets were account vending, certificate renewal and image rebuilds.
 
 ![Figure 1.6 — The retailer's infrastructure teams in year 1, with the three largest sources of toil they automated first](../../assets/diagrams/rendered/ch01-org.png){#fig-1-6 width="100%"}
 
-**Failure scenario.** The new teams agreed on ownership but not on on-call. In month 7, a store
-network change by the network team broke the store edge clusters' access to the registry. The store
-and edge team was paged but could not see or roll back the change. The outage lasted 2 hours 10
-minutes in 31 stores, which sold through offline tills.
+**Failure scenario.** The new teams agreed on ownership but not on on-call. In month 7, the managed
+service provider applied a store network change for the network team. It broke the store edge
+clusters' access to the registry. The store and edge team was paged but could not see or roll back
+the change. The outage lasted 2 hours 10 minutes in the 12 pilot stores, which sold through offline
+tills.
 
 **Outcome.** The teams wrote a responsibility table for every shared product and gave the edge team
 read access to network changes. Network changes affecting stores required a review by the edge team.

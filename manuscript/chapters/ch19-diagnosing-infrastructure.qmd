@@ -479,8 +479,10 @@ feedback. Review of answers in incident records.
 **Why it is needed.** A confident wrong answer wastes more time than no answer. Track wrong
 hypotheses, not just speed.
 
-**Example.** In year 3 the retailer gave on-call engineers an assistant with read-only access to
-metrics, logs, events and the change timeline. It had no rights to change anything.
+**Example.** From year 2 the retailer gave on-call engineers an assistant with read-only access to
+metrics, logs, events and the change timeline. It had no rights to change anything. In year 3 it
+gained six approved actions in production through an actions service. The *Cloud and Network
+Architecture Handbook*, Chapter 19 (Identity, Access and Security by Design), describes them.
 
 **Market examples (as of December 2026).**
 

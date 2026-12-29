@@ -13,8 +13,8 @@ All figures are illustrative. They describe a fictitious company and are not ben
 | Cloud foundation | 8 | Landing zones, account vending, infrastructure modules, identity in code | Chapters 5, 6, 8, 22 and 23 |
 | Kubernetes platform | 6 | Shared clusters, GitOps, add-ons, sandbox service | Chapters 4, 9–13 and 20 |
 | Network | 12 | Hubs, store networks, DNS, tunnels; certificate automation with the platform team | Chapters 14–18 |
-| Store and edge | 10 | Store clusters, store servers, edge images | Chapters 3, 13 and 18 |
-| Observability and tooling | 6 | Collectors, images, pipelines, diagnosis tools; certificate renewal by hand until Chapter 17 | Chapters 3, 7 and 19 |
+| Store and edge | 10 | Store clusters, store servers, edge images | Chapter 1; store waves with the Kubernetes platform team (Chapter 13) |
+| Observability and tooling | 6 | Collectors, images, pipelines, diagnosis tools; certificate renewal, first automated in year 1 and completed with the network team in Chapter 17 | Chapters 3, 7 and 19 |
 | Server operations | 6 | Data centre and colocation servers, virtualization | Chapters 2, 4 and 7 |
 
 : Teams in the cases
@@ -25,8 +25,8 @@ All figures are illustrative. They describe a fictitious company and are not ben
 | :--- | :--- | :--- |
 | Cloud resources from code | About 60 % | About 97 %, from about 600 modules |
 | Administrative access | Four bastions, about 2,300 SSH keys | Managed sessions and 8-hour SSH certificates; bastions retired in month 16 |
-| Base images | 41 container and 17 server images | 6 container bases and 4 server images, rebuilt on schedule |
-| Account vending | Two to three weeks, four tickets | Within an hour of approval, from a pull request |
+| Base images | 41 container and 17 server images | 6 container bases and 4 server images, rebuilt weekly |
+| Account vending | Two to three weeks, four tickets | From a pull request: within an hour for non-production, within a day for production after security review |
 | Test environment rebuild | About two days, 14 manual steps (month 14) | Two hours, no manual steps, every month |
 | Cluster upgrades | Two minor versions behind; about 400 engineer-hours | 228 clusters in ten weeks; about 60 engineer-hours |
 | Store network changes | Six working days by ticket | One working day by pull request |
@@ -43,9 +43,9 @@ All figures are illustrative. They describe a fictitious company and are not ben
 | Changes without a full test path | Image tests used a pre-configured network (7); template passed the lab but not an older router (16); new node image with a leaking agent (19) | Test on the real provisioning path and every model in the field, then roll out in rings |
 | Hidden dependencies | Add-ons pulled from the production registry (9); secrets key held in one region (12); a monitoring agent's own filter rules (15); a quarterly job on a forgotten server (22); an old runner pool (23) | Inventory what systems really use, and rehearse in other regions and on fresh builds |
 | Limits and capacity | API server flooded by list requests (10); store disks full of old images (13); backup link MTU below the tunnel setting (14); fibre filled by a camera upload (18) | Measure saturation and limits, and protect critical traffic and controllers |
-| Single points in automation | One metrics adapter replica froze autoscaling (11); concurrent runs read the same free range (6); a changed default lengthened DNS times to live (5) | Run supporting components redundantly and make shared resources atomic |
+| Single points in automation | One metrics adapter replica froze autoscaling (11); concurrent runs read the same free range (6); removing a hand-set value believed to be the default lengthened DNS times to live (5) | Run supporting components redundantly and make shared resources atomic |
 | Agents and defaults | Sandbox reached the metadata endpoint (4); a module option defaulted to public (8); an agent removed deletion protection (20); weights downloaded from a public hub at start (21) | Block by policy what must never happen, and keep agents and defaults inside guardrails |
-| People and process | A change whose rollback nobody on call could run broke registry access (1); agent update broke session access on 60 servers (2); a rebuilt image without a shell (3); a pinned intermediate certificate at a partner (17) | Keep break-glass paths tested, add start-up tests and tell partners before rotations |
+| People and process | A change whose rollback nobody on call could run broke registry access (1); an operating system update stopped the session agent on 60 servers (2); a rebuilt image without a shell (3); a pinned intermediate certificate at a partner (17) | Keep break-glass paths tested, add start-up tests and tell partners before rotations |
 
 : The failures of the worked examples by group (chapter numbers in brackets)
 
@@ -57,14 +57,14 @@ All figures are illustrative. They describe a fictitious company and are not ben
 | Toil | About 55 % of time in year 1; about 30 % in year 3, capped at half | 1 |
 | Cloud resources from code | About 90 % at the end of year 2; about 97 % in year 3 | 5 |
 | Module library | About 600 modules; about 70 used by more than five teams | 5, 23 |
-| Accounts | 31 in year 0; about 120 by year 3 | 6 |
+| Accounts | 31 hand-built in year 0; 42 at the end of wave 1 (year 0); 88 in May 2027; about 120 by year 3 | 6 |
 | Data centre servers | About 1,190 (980 virtual machines and 210 physical); data centre closed in month 30 | 2, 23 |
-| Base images | 6 container bases rebuilt weekly; 4 server images rebuilt monthly, 48-hour emergency path | 3, 7, 22 |
+| Base images | 6 container bases and 4 server images rebuilt weekly, 48-hour emergency path | 3, 7, 22 |
 | Sandbox service | MicroVM per task, start in about 1.5 seconds; about 4,000 sandboxes a working day in year 3 | 4 |
 | Clusters | Four shared and two dedicated (Chapter 9); two sandbox clusters for upgrade tests (Chapter 13); 220 store clusters of one node, two in the 12 largest stores | 9, 13 |
-| Shared clusters | About 180 services from 14 teams in year 2 | 11 |
+| Shared clusters | About 180 services from nine of the 14 delivery teams in year 2 | 11 |
 | Restore drills | Regional restore 7 h 10 min in month 22; 2 h 40 min in month 25, against 4 hours | 12 |
-| Store network | One /22 per store; fibre or broadband with 5G backup, IPsec to two colocation hubs | 14, 16 |
+| Store network | One /22 per store; fibre or broadband with 5G backup, IPsec to two colocation hubs; 40 stores in year 1, all by the end of year 2 | 14, 16 |
 | Certificates | About 1,650 in month 30; internal lifetime 90 days; mesh workload certificates 24 hours | 17 |
 | Agents in pipelines | About 1,100 pull requests in six months, about 78 % merged without major rework | 20 |
 | Self-hosted translation model | About 1.8 million texts a month; cost about 45 % of the catalogue model | 21 |
@@ -76,11 +76,11 @@ All figures are illustrative. They describe a fictitious company and are not ben
 
 | Chapter | Worked example | Failure |
 | :--- | :--- | :--- |
-| 1 | The infrastructure team of the retailer | A store network change cut edge clusters off their registry in 31 stores |
+| 1 | The infrastructure team of the retailer | A store network change cut edge clusters off their registry in the 12 pilot stores |
 | 2 | Replacing SSH keys with managed sessions | A session agent broke on 60 servers after an operating system update |
 | 3 | Rebuilding the container base images weekly | A rebuilt image without a shell stopped a nightly report |
 | 4 | A microVM sandbox for coding agents | A security test reached the metadata endpoint from a sandbox |
-| 5 | From click operations to code | A cleaned default raised 220 DNS times to live to an hour |
+| 5 | From click operations to code | Removing a hand-set value raised 220 DNS times to live to an hour |
 | 6 | Vending a new account from a pull request | Two concurrent runs gave accounts overlapping address ranges |
 | 7 | One pipeline for server and container images | New colocation servers booted without hostname or network |
 | 8 | A policy that stopped a public bucket | A module option defaulted to public storage in 12 stacks |

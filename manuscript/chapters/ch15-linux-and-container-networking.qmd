@@ -497,7 +497,8 @@ Decide how services are implemented on nodes.
 
 **Context and constraints.** In year 1 the retailer's four shared clusters used the provider's
 default network plugin with kube-proxy in iptables mode. By month 13 the primary production cluster
-had about 1,900 services and endpoints objects. Endpoint changes took up to 40 seconds to reach
+had about 1,900 Kubernetes Service and Endpoints objects, for about 180
+application services. Endpoint changes took up to 40 seconds to reach
 every node, and there was no flow visibility for the coming network policies.
 
 **Approach.** The platform team chose an eBPF plugin with kube-proxy replacement and flow records.

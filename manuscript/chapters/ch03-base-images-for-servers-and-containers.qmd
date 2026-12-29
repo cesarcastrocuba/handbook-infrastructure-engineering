@@ -525,10 +525,12 @@ Decide how quickly workloads must take new base images.
 
 ## 3.6 Worked Example — Rebuilding the Container Base Images Weekly {#sec-weekly-rebuilds}
 
-**Context and constraints.** In year 1 the retailer's registries held images built on 41 different
-container base images. About a third came from public registries without owners. Scans reported more
-than 18,000 findings across running images. Server base images numbered 17. Two engineers in the
-observability and tooling team could spend time on images.
+**Context and constraints.** At the end of year 0 the retailer's registries held images built on 41
+different container base images. About a third came from public registries without owners. Scans
+reported more than 18,000 findings across running images. Server base images numbered 17. Two
+engineers in the observability and tooling team could spend time on images. The *Enterprise Cloud
+Strategy Handbook*, Chapter 20 (Infrastructure Standards and Lifecycle), sets the policy: four
+server images and six container bases, rebuilt weekly. This example covers the engineering.
 
 **Approach.** The team defined six owned container base images and four server images. A hardened
 catalogue supplied the minimal operating system layer, mirrored into the internal registry. The
@@ -546,7 +548,8 @@ them.
 
 **Decisions.** Clusters admitted only signed images from the internal registry, at first in audit
 mode for two months. Running image age became a team measure, with 14 days as the limit in
-production. Server images were rebuilt monthly and data centre servers patched in place until exit.
+production. Server images were rebuilt weekly too, in the same pipeline from year 2 (Chapter 7).
+Data centre servers were patched in place until exit.
 
 ![Figure 3.6 — The retailer's weekly rebuild: six bases, automated update requests and admission of signed images only. Dashed: the failure path found in month 9](../../assets/diagrams/rendered/ch03-weekly.png){#fig-3-6 width="46%"}
 

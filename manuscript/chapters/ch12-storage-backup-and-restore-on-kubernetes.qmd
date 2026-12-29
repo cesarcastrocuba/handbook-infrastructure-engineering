@@ -111,9 +111,9 @@ Examples, not recommendations; names and offers change, so check the provider's 
 documentation.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-The deleted claim. A team removes a namespace to clean up a test, and its production volume goes
-too, because the storage class used reclaim policy delete. Use retain for data that matters, and
-protect production namespaces from deletion.
+The deleted claim. A team deletes a namespace it believes is a test. It holds a production volume,
+and the storage class uses reclaim policy delete, so the data goes too. Use retain for data that
+matters, and protect production namespaces from deletion.
 :::
 
 ::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
@@ -201,8 +201,9 @@ Caches that warm on start. Documentation of which data is the system of record.
 be rebuilt, and test the rebuild.
 
 **Example.** The order database stayed on a managed service. The shared clusters ran a message
-broker with three replicas and a search engine. Search was rebuilt in recovery, as Chapter 16 of the
-*Cloud and Network Architecture Handbook* records.
+broker with three replicas. Product search never ran in them: it used 12 virtual machines until
+month 20, then a managed search service. Its index was rebuilt in recovery, as
+Chapter 16 of the *Cloud and Network Architecture Handbook* records.
 
 **Market examples (as of December 2026).**
 
@@ -244,7 +245,8 @@ code.
 
 **What it includes.** Volumes of stateful workloads. Objects created by controllers rather than Git.
 Secrets not held in an external store. Custom resources of operators. Certificates issued inside the
-cluster.
+cluster. For self-managed clusters, scheduled etcd snapshots, encrypted and copied to the vault, and
+restored only into a cluster of the same version.
 
 **Why it is needed.** With GitOps, most objects come back from Git. The backup covers what Git does
 not hold.
@@ -284,7 +286,9 @@ start from.
 **Purpose.** It turns copies into usable restores.
 
 **What it includes.** Pre-backup hooks that flush or pause writes. Database-native backups instead
-of snapshots. Ordering across related volumes. Records of what each backup contains.
+of snapshots. Ordering across related volumes. Volume group snapshots, generally available since
+Kubernetes 1.36, which copy a labelled set of claims at one crash-consistent point; check driver
+support first. Records of what each backup contains.
 
 **Why it is needed.** A set of volumes copied minutes apart may not match. Group related data and
 take it together.
@@ -531,7 +535,7 @@ namespaces were encrypted with a key held only in the primary region. Snapshots 
 class were not copied to the second region, so two volumes came from file-level backups. The restore
 started workloads before the storage driver was ready.
 
-![Figure 12.6 — The regional restore after fixes; dashed: gaps found in the first drill](../../assets/diagrams/rendered/ch12-regional.png){#fig-12-6 width="49%"}
+![Figure 12.6 — The regional restore after fixes; dashed: the early workload start. Key replication and snapshot copies closed the other two gaps](../../assets/diagrams/rendered/ch12-regional.png){#fig-12-6 width="49%"}
 
 **Failure scenario.** Had the region failed that month, two namespaces would have been unreadable
 for hours. One was the store replenishment service, so stores would have ordered stock by hand for
@@ -539,8 +543,10 @@ most of a day.
 
 **Outcome.** Keys for cluster secrets were replicated to the second region. Every storage class
 gained cross-region snapshot copies. The restore pipeline waited for add-on readiness before
-workloads. The second drill, in month 25, took 2 h 40 min within the four-hour objective. Quarterly
-drills since stayed below three hours.
+workloads. The second drill, in month 25, took 2 h 40 min within the four-hour objective. Both
+drills restored from the latest daily copy, so up to 24 hours of data could be lost. That met the
+24-hour recovery point objective of these services. Quarterly cluster restores since stayed below
+three hours.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Storage, Backup and Restore on Kubernetes"}
 - [ ] Every stateful workload is listed, with what can be rebuilt and what must be restored.

@@ -384,8 +384,8 @@ incidents.
 
 **What it includes.** Code and images in a vault that production cannot alter. Bootstraps that work
 without production systems. Targets aligned with recovery objectives. Links to the recovery plan.
-The *Cloud and Network Architecture Handbook*, Chapter 16 (Disaster Recovery and Multi-Region),
-describes the design.
+The *Cloud and Network Architecture Handbook*, Chapter 16 (Disaster Recovery and Multi-Region
+Architecture), describes the design.
 
 **Why it is needed.** Rebuild code that depends on production registries or repositories fails when
 those are the casualty. Keep copies in the vault.
@@ -504,8 +504,8 @@ cluster, a managed database, queues and DNS. The resilience team wanted proof th
 could be rebuilt from code. The first attempt took about two days and stopped at 14 manual steps.
 
 **Approach.** The Kubernetes platform team and the order platform team rebuilt the test environment
-every month. After each rebuild, they listed manual steps and removed the two or three that cost
-most time. The bootstrap became a pipeline stored in the vault.
+every month. After each rebuild, they removed the manual steps that cost most time: seven after the
+first, then two or three each month. The bootstrap became a pipeline stored in the vault.
 
 | Rebuild | Month | Duration | Manual steps | Main fix after |
 | :--- | :--- | :--- | :--- | :--- |
@@ -530,9 +530,9 @@ have started.
 and an admission policy in rebuild environments rejected images from production registries. From
 month 18, the monthly rebuild took about two hours with no manual steps. The same method shaped the
 order platform's rebuild exercises of months 27 and 33. The *Cloud and Network Architecture
-Handbook*, Chapter 16 (Disaster Recovery and Multi-Region), describes those exercises. Their month
-27 finding, manifests in the vault still pointing to the production registry, showed that the vault
-copies had been missed.
+Handbook*, Chapter 16 (Disaster Recovery and Multi-Region Architecture), describes those exercises.
+Their month 27 finding, manifests in the vault still pointing to the production registry, showed
+that the vault copies had been missed.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — GitOps for Infrastructure"}
 - [ ] Desired state lives in Git, and agents reconcile it continuously.

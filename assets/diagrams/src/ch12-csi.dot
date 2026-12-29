@@ -1,3 +1,3 @@
 digraph G { rankdir=LR;
- rankdir=TB; p [label="Pod"]; c [label="Persistent\nvolume claim"]; s [label="Storage class:\ntype, zone,\nreclaim policy"]; d [class="focal", label="CSI driver"]; v [label="Disk, file share\nor storage system"]; n [label="Snapshot"]; p -> c; c -> s; s -> d; d -> v; v -> n;
+ rankdir=TB; p [label="Pod"]; c [label="Persistent\nvolume claim"]; s [label="Storage class:\ntype, zone,\nreclaim policy"]; d [class="focal", label="CSI driver"]; v [label="Disk, file share\nor storage system"]; n [label="Snapshot"]; p -> c; c -> s; s -> d; pv [label="Persistent\nvolume"]; d -> pv; pv -> v; v -> n;
 }

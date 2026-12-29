@@ -516,7 +516,8 @@ Decide how new accounts are created.
 
 **Context and constraints.** In year 0 a new account took two to three weeks. Requests passed
 through four tickets: account, network, security tools and roles. Each account was set up slightly
-differently. The estate had 31 accounts and expected about 15 more a year.
+differently. By the end of wave 1 the estate had 42 accounts, 31 of them
+hand-built, and expected about 15 more a year.
 
 **Approach.** The cloud foundation team built account vending in the landing zone repository. A
 request was a short file in a pull request. Approval by the requester's manager and the cloud
@@ -542,8 +543,9 @@ range from a spreadsheet the pipeline used before the address management system 
 accounts received overlapping ranges, and one could not attach to the hub.
 
 **Outcome.** The pipeline moved to the address management system's API, which reserved ranges
-atomically, and vending runs were serialized. New accounts were ready within an hour of approval. By
-year 3 the estate had about 120 accounts, all vended or rebuilt from the same code.
+atomically, and vending runs were serialized. Non-production accounts were ready within an hour of
+approval, production accounts within a day after security review. By year 3 the estate had about 120
+accounts, all vended or rebuilt from the same code.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Modules, Environments and Repositories"}
 - [ ] Repository layout follows ownership, with code owners on shared paths.
