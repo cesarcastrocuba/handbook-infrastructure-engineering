@@ -1,5 +1,5 @@
 {
-  "commit": "6fbb6c3cddd06a61aafdae17d5c4b4ec8dfa86f2",
+  "commit": "3ff96b3b4d430cfb6da870824cfbbb0976eb3fba",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-ecr": {
@@ -22,6 +22,13 @@
       "name": "Ansible",
       "status": "active",
       "url": "https://www.ansible.com/"
+    },
+    "antrea": {
+      "category": "kubernetes-network-plugins",
+      "licence": "Apache-2.0",
+      "name": "Antrea",
+      "status": "active",
+      "url": "https://antrea.io/"
     },
     "argo-cd": {
       "category": "gitops",
@@ -219,6 +226,13 @@
       "status": "active",
       "url": "https://github.com/moby/buildkit"
     },
+    "calico": {
+      "category": "network-plugin",
+      "licence": "Apache-2.0; enterprise editions are commercial",
+      "name": "Calico",
+      "status": "active",
+      "url": "https://docs.tigera.io/calico/latest/about/"
+    },
     "cert-manager": {
       "category": "certificate-management",
       "licence": "Apache-2.0",
@@ -246,6 +260,13 @@
       "name": "Chef",
       "status": "active",
       "url": "https://www.chef.io/"
+    },
+    "cilium": {
+      "category": "network-plugin",
+      "licence": "Apache-2.0",
+      "name": "Cilium",
+      "status": "active",
+      "url": "https://cilium.io/"
     },
     "cloud-custodian": {
       "category": "open-source-policy-engines-for-guardrails",
@@ -393,6 +414,13 @@
       "name": "Firecracker",
       "status": "active",
       "url": "https://firecracker-microvm.github.io/"
+    },
+    "flannel": {
+      "category": "kubernetes-network-plugins",
+      "licence": "Apache-2.0",
+      "name": "Flannel",
+      "status": "active",
+      "url": "https://github.com/flannel-io/flannel"
     },
     "flatcar-container-linux": {
       "category": "container-optimized-hosts",
@@ -976,6 +1004,14 @@
       "url": "https://www.cisecurity.org/cis-benchmarks",
       "year": 2026
     },
+    "cni-specification": {
+      "citation": "Container Network Interface project (CNCF). *Container Network Interface (CNI) Specification*. Consulted December 2026.",
+      "kind": "standard",
+      "label": "CNI specification",
+      "title": "Container Network Interface (CNI) Specification",
+      "url": "https://www.cni.dev/docs/spec/",
+      "year": 2026
+    },
     "ctad-2023-cncf-platforms-white": {
       "citation": "CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation, 2023.",
       "kind": "web",
@@ -1173,6 +1209,14 @@
       "url": "https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed",
       "year": 2025
     },
+    "nftables-wiki": {
+      "citation": "Netfilter project. *nftables wiki*. Consulted December 2026.",
+      "kind": "web",
+      "label": "nftables documentation",
+      "title": "nftables wiki",
+      "url": "https://wiki.nftables.org/",
+      "year": 2026
+    },
     "nist-sp-800-123": {
       "citation": "NIST SP 800-123. *Guide to General Server Security*. National Institute of Standards and Technology, 2008.",
       "kind": "guideline",
@@ -1298,6 +1342,14 @@
       "title": "RFC 4786: Operation of Anycast Services",
       "url": "https://www.rfc-editor.org/rfc/rfc4786",
       "year": 2006
+    },
+    "rfc-4821": {
+      "citation": "Mathis, M. and Heffner, J. *Packetization Layer Path MTU Discovery*. RFC 4821. IETF, 2007.",
+      "kind": "standard",
+      "label": "RFC 4821",
+      "title": "Packetization Layer Path MTU Discovery",
+      "url": "https://www.rfc-editor.org/rfc/rfc4821",
+      "year": 2007
     },
     "rfc-6598": {
       "citation": "Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.",
@@ -1537,6 +1589,14 @@
       "definition": "A geographic area where a cloud provider runs a set of zones, with its own services and control systems.",
       "source": "book:ECS:19.2.2",
       "term": "Region"
+    },
+    "configuration-drift": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A difference between the configuration intended in code and the configuration actually running.",
+      "source": "book:ECS:15.4.3",
+      "term": "Drift"
     },
     "configuration-management": {
       "areas": [
@@ -2015,6 +2075,15 @@
       "definition": "The repeated comparison of desired and actual state, followed by actions that remove the differences.",
       "source": "book:INE:9.1.2",
       "term": "Reconciliation loop"
+    },
+    "recovery-point-objective": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
+      "source": "book:CNA:2.1.3",
+      "term": "Recovery point objective"
     },
     "recovery-time-objective": {
       "areas": [

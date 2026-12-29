@@ -168,8 +168,8 @@ receives updates.
 **Purpose.** It keeps resources secure, patched and fit for their load.
 
 **What it includes.** Monitoring and alerts. Patching by rebuild or in place. Configuration changes
-through code. Capacity changes. Backups and restore tests. [Configuration
-drift]{term=configuration-drift} detection.
+through code. Capacity changes. Backups and restore tests. Configuration
+[drift]{term=configuration-drift} detection.
 
 **Why it is needed.** Most of a resource's life is spent running. A build that ignores how the
 resource will be patched and changed creates years of manual work.
@@ -593,7 +593,7 @@ resources came from code.
   securing infrastructure code and its pipelines.
 - [Kief Morris]{source=morris-infrastructure-as-code}, *Infrastructure as Code*: principles and
   patterns for infrastructure code.
-- [Site Reliability Engineering]{source=beyer-2016-site-reliability-engineering}: toil, on-call and
-  reliability practices.
+- [Beyer et al.]{source=beyer-2016-site-reliability-engineering}, *Site Reliability Engineering*:
+  toil, on-call and reliability practices.
 - [DORA]{source=dora-research-program}: measures of software delivery performance that apply to
   infrastructure changes.

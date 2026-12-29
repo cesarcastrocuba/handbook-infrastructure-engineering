@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Pod network\nnamespace: eth0,\nroutes, sockets"]; v [class="focal", label="veth pair"]; h [label="Node namespace:\nbridge or routes"]; n [label="Node interface\nto the network"]; p -> v; v -> h; h -> n;
+}

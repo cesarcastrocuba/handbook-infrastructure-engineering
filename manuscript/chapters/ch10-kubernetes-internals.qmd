@@ -41,8 +41,8 @@ store desired state, decide placement and drive the cluster towards that state.
 **Purpose.** It turns declarations into running workloads.
 
 **What it includes.** The API server. The etcd data store. The scheduler. The controller manager
-with built-in controllers. Cloud controller integration. The [Kubernetes
-documentation]{source=kubernetes-documentation} describes each component.
+with built-in controllers. Cloud controller integration. The
+[Kubernetes documentation]{source=kubernetes-documentation} describes each component.
 
 **Why it is needed.** Every action in a cluster passes through the control plane. When it slows,
 deployments, scaling and recovery slow with it.

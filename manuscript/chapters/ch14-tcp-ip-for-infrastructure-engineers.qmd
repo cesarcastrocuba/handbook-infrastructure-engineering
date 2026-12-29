@@ -230,14 +230,14 @@ the smallest along it.
 ### 14.3.2 Path MTU Discovery
 
 **Definition.** [Path MTU discovery]{term=path-mtu-discovery} finds the largest packet a path can
-carry by using error messages from routers, as [RFC 1191]{source=rfc-1191} and [RFC
-8201]{source=rfc-8201} describe.
+carry by using error messages from routers, as [RFC 1191]{source=rfc-1191} and
+[RFC 8201]{source=rfc-8201} describe.
 
 **Purpose.** It lets hosts size packets to the path without fragmentation.
 
 **What it includes.** The do-not-fragment flag in IPv4. ICMP "fragmentation needed" and ICMPv6
-"packet too big" messages. Cached path MTUs. Packetization-layer discovery as a fallback in [RFC
-4821]{source=rfc-4821}.
+"packet too big" messages. Cached path MTUs. Packetization-layer discovery as a fallback in
+[RFC 4821]{source=rfc-4821}.
 
 **Why it is needed.** Firewalls that drop all ICMP break path MTU discovery. Large packets vanish
 while small ones pass, and connections hang.

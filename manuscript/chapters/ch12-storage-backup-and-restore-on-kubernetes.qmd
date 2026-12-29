@@ -447,8 +447,8 @@ point and time objectives.
 **Purpose.** It shows whether the design meets its promise.
 
 **What it includes.** Time for each restore step. Data loss measured from the last backup.
-Comparison with [recovery time objective]{term=recovery-time-objective} and [recovery point
-objective]{term=recovery-point-objective}. Trends across drills.
+Comparison with [recovery time objective]{term=recovery-time-objective} and
+[recovery point objective]{term=recovery-point-objective}. Trends across drills.
 
 **Why it is needed.** An objective that is never measured is a hope. Record the numbers every time.
 

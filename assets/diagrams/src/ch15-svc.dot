@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Client pod"]; s [label="Service address\nand DNS name"]; e [class="focal", label="Endpoints of\nready pods"]; d [label="Data plane: rules\nor eBPF maps"]; b [label="Backend pod"]; c -> s; s -> d; e -> d; d -> b;
+}

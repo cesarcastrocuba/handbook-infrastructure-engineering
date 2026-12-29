@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; k [label="Kubelet creates\npod sandbox"]; c [class="focal", label="CNI plugin"]; i [label="Interface and\naddress in pod"]; r [label="Routes and\nrules on node"]; p [label="Policy and\nservice handling"]; k -> c; c -> i; c -> r; c -> p;
+}

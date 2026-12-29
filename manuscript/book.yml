@@ -18,6 +18,7 @@ chapters:
   - chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd
   - chapters/ch13-extending-and-operating-clusters.qmd
   - chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd
+  - chapters/ch15-linux-and-container-networking.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:
