@@ -1,12 +1,12 @@
 {
   "books": {
     "AIE": {
-      "edition": "1.9.2",
+      "edition": "1.10.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
       "slug": "ai-software-engineering-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.9.2/book-source.zip",
-      "source_sha256": "f2091943aac5db83d76d4fdc05b8ff174773b2a7e5608687b8c2ac8f6026b5bd",
-      "tag": "v1.9.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.10.0/book-source.zip",
+      "source_sha256": "5c57f97b0f3278169864811ad83352dd2491f4f4ee8b321adbe01da86739e7c9",
+      "tag": "v1.10.0"
     },
     "AIG": {
       "edition": "1.8.1",
@@ -17,12 +17,12 @@
       "tag": "v1.8.1"
     },
     "AIS": {
-      "edition": "1.8.1",
+      "edition": "1.9.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
       "slug": "ai-systems-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.8.1/book-source.zip",
-      "source_sha256": "002ee8086904c64471ea7be35dce7ae7c99bf9e2cb5a47f820841ddcb4f49af1",
-      "tag": "v1.8.1"
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.9.0/book-source.zip",
+      "source_sha256": "41ff2e5a2e1f94e6a7d0d9e8755def46002209ba86deaad25971f4ebdbf34c3d",
+      "tag": "v1.9.0"
     },
     "DA": {
       "edition": "1.0.1",
@@ -33,44 +33,44 @@
       "tag": "v1.0.1"
     },
     "DIR": {
-      "edition": "1.13.2",
+      "edition": "1.14.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
       "slug": "detection-response-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.2/book-source.zip",
-      "source_sha256": "85f3e69aa77963c2fa7d65f5138e6426500b06e4c39c50566c080222b163d6e9",
-      "tag": "v1.13.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.14.0/book-source.zip",
+      "source_sha256": "dcf9e3ec094150bb6d1cd53d83e07b505f9bc9b254c41077d63531b8af18648f",
+      "tag": "v1.14.0"
     },
     "SA": {
-      "edition": "6.13.2",
+      "edition": "6.14.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.2/book-source.zip",
-      "source_sha256": "72cf24705a423d68c8e1214a455a250dac135c798c6041f8f2307254efaf39b9",
-      "tag": "v6.13.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.14.0/book-source.zip",
+      "source_sha256": "937f7ea2bc369fc6a0dcff55b2dd7c6e41d26e64f47a0649a56dcafd16c36bca",
+      "tag": "v6.14.0"
     },
     "SEC": {
-      "edition": "1.13.2",
+      "edition": "1.14.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.2/book-source.zip",
-      "source_sha256": "f7bbf62c8b7ddb255e6e98f9e3b7a4d55b1a0d63d08da3775f38f0034a0185f9",
-      "tag": "v1.13.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.14.0/book-source.zip",
+      "source_sha256": "4dc8ca7655c4278a5b84cc96fe78c6755354f77ec691e4f11afe64fc4ad9186f",
+      "tag": "v1.14.0"
     },
     "SSD": {
-      "edition": "1.13.2",
+      "edition": "1.14.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
       "slug": "secure-software-delivery-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.2/book-source.zip",
-      "source_sha256": "6737e31e9b5c57e9253d63e7a449751df47bf7fa803982a1038841c009e933e8",
-      "tag": "v1.13.2"
+      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.14.0/book-source.zip",
+      "source_sha256": "3fda62fe0cd035096803f74a76f9df48c72448cac4a38951e5ce57f1bc6aeb02",
+      "tag": "v1.14.0"
     },
     "SW": {
-      "edition": "1.10.3",
+      "edition": "1.11.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
       "slug": "software-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.3/book-source.zip",
-      "source_sha256": "60b6c91ac04f4f8acbdac432143339f9da0d8541ce01f66780deae7cbd531194",
-      "tag": "v1.10.3"
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.11.0/book-source.zip",
+      "source_sha256": "911232b03cf972451ab897571fd495c735b7f51227c45b4d47536b6c2ea37551",
+      "tag": "v1.11.0"
     }
   },
   "companions": [
@@ -93,7 +93,7 @@
           ],
           "slug": "agents-and-models",
           "title": "A sandbox that could read its host's credentials, an agent that removed a deletion protection, and a model that cost less after its first week",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/agents-and-models/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-infrastructure-engineering/site/agents-and-models/index.html"
         },
         {
           "sections": [
@@ -109,7 +109,7 @@
           ],
           "slug": "cluster-operations",
           "title": "A slow API server, an autoscaler that froze on sale day, and 228 clusters upgraded in ten weeks",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/cluster-operations/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-infrastructure-engineering/site/cluster-operations/index.html"
         },
         {
           "sections": [
@@ -124,7 +124,7 @@
           ],
           "slug": "images-and-access",
           "title": "Ten images instead of fifty-eight, SSH keys replaced by sessions, and servers that booted without a name",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/images-and-access/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-infrastructure-engineering/site/images-and-access/index.html"
         },
         {
           "sections": [
@@ -137,7 +137,7 @@
           ],
           "slug": "infrastructure-as-code",
           "title": "Forty-eight engineers as product teams, 7,400 resources brought into code, and two accounts vended into one range",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/infrastructure-as-code/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-infrastructure-engineering/site/infrastructure-as-code/index.html"
         },
         {
           "sections": [
@@ -154,7 +154,7 @@
           ],
           "slug": "rebuild-and-restore",
           "title": "A GitOps agent in every cluster, a test environment rebuilt in two hours, and a cluster restored into the other region",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/rebuild-and-restore/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-infrastructure-engineering/site/rebuild-and-restore/index.html"
         },
         {
           "sections": [
@@ -172,12 +172,12 @@
           ],
           "slug": "store-and-cluster-networks",
           "title": "Packets too large for the 5G backup, four clusters on an eBPF plugin, and a camera that took the payments at noon",
-          "url": "https://cesarcastrocuba.github.io/docforge-solutions-architecture/site/store-and-cluster-networks/index.html"
+          "url": "https://cesarcastrocuba.github.io/docforge-infrastructure-engineering/site/store-and-cluster-networks/index.html"
         }
       ],
       "index": "https://github.com/cesarcastrocuba/docforge-infrastructure-engineering/releases/latest/download/cases-index.json",
-      "index_sha256": "7cf3afa1bf80aa122d544f7558b77c4efb37f6e315924e26a34e91adb65ebcc8",
-      "release_url": "https://github.com/cesarcastrocuba/docforge-infrastructure-engineering/releases/download/v1.0.0/",
+      "index_sha256": "3bc10e36a3a861cd95049e52b31f74458fd1ea7f174fbe869b70bad714bfaebf",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-infrastructure-engineering/releases/download/v1.0.2/",
       "repository": "https://github.com/cesarcastrocuba/docforge-infrastructure-engineering",
       "site": "https://cesarcastrocuba.github.io/docforge-infrastructure-engineering/",
       "title": "Infrastructure engineering cases"
