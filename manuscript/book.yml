@@ -19,6 +19,7 @@ chapters:
   - chapters/ch13-extending-and-operating-clusters.qmd
   - chapters/ch14-tcp-ip-for-infrastructure-engineers.qmd
   - chapters/ch15-linux-and-container-networking.qmd
+  - chapters/ch16-networks-as-code.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

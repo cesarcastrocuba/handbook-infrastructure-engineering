@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Pull request"]; v [label="Data and syntax\nchecks"]; m [class="focal", label="Model analysis:\nreachability,\npolicy"]; l [label="Virtual lab with\ndevice images"]; w [label="Rollout in\nwaves with checks"]; p -> v; v -> m; m -> l; l -> w;
+}

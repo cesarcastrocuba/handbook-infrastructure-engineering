@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; m [label="Data models:\nYANG, vendor\nand OpenConfig"]; p [class="focal", label="Protocols:\nNETCONF, RESTCONF,\ngNMI"]; d [label="Devices"]; c [label="Configuration\nfrom automation"]; t [label="Streaming telemetry\nto collectors"]; m -> p; c -> p; p -> d; d -> t;
+}

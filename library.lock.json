@@ -1,5 +1,5 @@
 {
-  "commit": "3ff96b3b4d430cfb6da870824cfbbb0976eb3fba",
+  "commit": "ef16e75410e20f37e68e6884fe121b2313a96315",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-ecr": {
@@ -198,6 +198,13 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/virtual-machines/image-builder-overview"
     },
+    "batfish": {
+      "category": "network-analysis",
+      "licence": "Apache-2.0",
+      "name": "Batfish",
+      "status": "active",
+      "url": "https://www.batfish.org/"
+    },
     "bootc": {
       "category": "bootable-container-tooling",
       "licence": "Apache-2.0 or MIT",
@@ -323,6 +330,13 @@
       "name": "containerd",
       "status": "active",
       "url": "https://containerd.io/"
+    },
+    "containerlab": {
+      "category": "network-labs",
+      "licence": "BSD-3-Clause",
+      "name": "Containerlab",
+      "status": "active",
+      "url": "https://containerlab.dev/"
     },
     "cri-o": {
       "category": "container-runtimes",
@@ -645,6 +659,34 @@
       "name": "Modal Sandboxes",
       "status": "active",
       "url": "https://modal.com/docs/guide/sandbox"
+    },
+    "napalm": {
+      "category": "network-automation",
+      "licence": "Apache-2.0",
+      "name": "NAPALM",
+      "status": "active",
+      "url": "https://napalm-automation.net/"
+    },
+    "nautobot": {
+      "category": "network-source-of-truth",
+      "licence": "Apache-2.0",
+      "name": "Nautobot",
+      "status": "active",
+      "url": "https://networktocode.com/nautobot/"
+    },
+    "netbox": {
+      "category": "open-source-asset-and-infrastructure-records",
+      "licence": "Apache-2.0",
+      "name": "NetBox",
+      "status": "active",
+      "url": "https://github.com/netbox-community/netbox"
+    },
+    "nornir": {
+      "category": "network-automation",
+      "licence": "Apache-2.0",
+      "name": "Nornir",
+      "status": "active",
+      "url": "https://nornir.tech/"
     },
     "nutanix-ahv": {
       "category": "commercial-virtualization-platforms",
@@ -1293,6 +1335,14 @@
       "url": "https://github.com/opencontainers/image-spec",
       "year": 2024
     },
+    "openconfig": {
+      "citation": "OpenConfig working group. *OpenConfig* (data models and gNMI specification). Consulted December 2026.",
+      "kind": "web",
+      "label": "OpenConfig",
+      "title": "OpenConfig",
+      "url": "https://www.openconfig.net/",
+      "year": 2026
+    },
     "opengitops-principles": {
       "citation": "OpenGitOps (CNCF GitOps Working Group). *GitOps Principles*, version 1.0.0. 2021.",
       "kind": "framework",
@@ -1351,6 +1401,14 @@
       "url": "https://www.rfc-editor.org/rfc/rfc4821",
       "year": 2007
     },
+    "rfc-6241": {
+      "citation": "Enns, R. (ed.), Bjorklund, M. (ed.), Schoenwaelder, J. (ed.) and Bierman, A. (ed.). *Network Configuration Protocol (NETCONF)*. RFC 6241. IETF, 2011.",
+      "kind": "standard",
+      "label": "RFC 6241",
+      "title": "Network Configuration Protocol (NETCONF)",
+      "url": "https://www.rfc-editor.org/rfc/rfc6241",
+      "year": 2011
+    },
     "rfc-6598": {
       "citation": "Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.",
       "kind": "standard",
@@ -1382,6 +1440,22 @@
       "title": "Internet Protocol",
       "url": "https://www.rfc-editor.org/rfc/rfc791",
       "year": 1981
+    },
+    "rfc-7950": {
+      "citation": "Bjorklund, M. (ed.). *The YANG 1.1 Data Modeling Language*. RFC 7950. IETF, 2016.",
+      "kind": "standard",
+      "label": "RFC 7950",
+      "title": "The YANG 1.1 Data Modeling Language",
+      "url": "https://www.rfc-editor.org/rfc/rfc7950",
+      "year": 2016
+    },
+    "rfc-8040": {
+      "citation": "Bierman, A., Bjorklund, M. and Watsen, K. *RESTCONF Protocol*. RFC 8040. IETF, 2017.",
+      "kind": "standard",
+      "label": "RFC 8040",
+      "title": "RESTCONF Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc8040",
+      "year": 2017
     },
     "rfc-8200": {
       "citation": "Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.",
@@ -2015,6 +2089,14 @@
       "definition": "A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.",
       "source": "book:CNA:14.5.1",
       "term": "Network policy"
+    },
+    "network-source-of-truth": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "The authoritative record of the intended network: sites, devices, interfaces, addresses, circuits and their relationships.",
+      "source": "book:ECS:13.5.1",
+      "term": "Network source of truth"
     },
     "path-mtu-discovery": {
       "areas": [
