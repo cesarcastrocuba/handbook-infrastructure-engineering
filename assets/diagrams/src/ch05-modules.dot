@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Providers:\nclouds, DNS,\nnetwork devices"]; r [label="Resources"]; m [class="focal", label="Module:\ninputs, resources,\noutputs"]; s [label="Stack for one\nsolution and\nenvironment"]; v [label="Versioned\nmodule library"]; p -> r; r -> m; m -> v; v -> s;
+}

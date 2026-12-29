@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; h [label="Hardware or\nvirtual machine"]; k [label="Kernel:\nprocesses, memory,\nnetworking, storage"]; i [label="Init system\n(systemd)"]; s [class="focal", label="Services and\ncontainers"]; u [label="Users, groups\nand permissions"]; c [label="Configuration\nfiles under /etc"]; h -> k; k -> i; i -> s; k -> u; c -> s;
+}

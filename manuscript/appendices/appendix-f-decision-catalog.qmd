@@ -1,0 +1,286 @@
+# Appendix F — Decision Catalog
+
+This catalog lists the recurring decisions from the Decision & Trade-off callouts of each chapter, with the options that the chapter compares. It is a starting point for a decision record. Find the decision, then read the options and their consequences in the cited section. Record the choice with its reasons, the source of its numbers and the event that would reopen it.
+
+**Using the catalog.** Go through one part of the book per engineering review. Mark the decisions that a team has already taken by default, because a tool, a template or a provider chose for it. These are the interesting ones.
+
+**Which decisions are hard to reverse.** Most choices here can be changed within weeks. A few cannot. They concern state layout and backends, address ranges of networks and clusters, the network plugin, and the certificate authorities that partners trust. Spend the time on these.
+
+**Which decisions expire.** Choices of tools and products are valid for a year or two. Decisions on repository layout, identity models and rollout rings are valid for several years. Write the expiry into the record.
+
+
+## F.1 Chapter 1: Infrastructure Engineering Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how much of engineers' time may go to toil. | No limit, measured only; A budget, such as half of the time; A strict target below a fifth | 1.1 |
+| Decide how resources created by hand are brought under control. | Import into code; Rebuild from code and switch; Document as an exception | 1.2 |
+| Decide where engineers run their tools. | Managed laptops with pinned tools; Development containers on laptops; Hosted remote environments | 1.3 |
+| Decide how production changes are applied. | Engineers apply from workstations; Pipelines apply after approval; Reconciliation from Git | 1.4 |
+| Decide how infrastructure teams are organized. | One central infrastructure team; Teams by product; Embedded engineers in delivery teams | 1.5 |
+
+: Decisions from Chapter 1
+
+## F.2 Chapter 2: Linux and Cloud Administration
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how many Linux distributions the estate supports. | One distribution; Two distributions; Several distributions | 2.1 |
+| Decide where scheduled jobs run. | Timers on individual servers; A central scheduler; Platform jobs in Kubernetes | 2.2 |
+| Decide how servers get more storage. | Resize the cloud volume; Logical volume management; Move data to managed storage | 2.3 |
+| Decide how engineers automate beyond infrastructure code. | Shell scripts with the command line; Programs with an SDK; Infrastructure code modules | 2.4 |
+| Decide how administrators reach servers. | Bastion with individual keys; SSH certificates from single sign-on; Managed sessions without inbound ports | 2.5 |
+
+: Decisions from Chapter 2
+
+## F.3 Chapter 3: Base Images for Servers and Containers
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where container base images come from. | Public images pinned by digest; A hardened catalogue mirrored internally; Owned images built in house | 3.1 |
+| Decide which hosts become image-based. | None yet; Kubernetes nodes and edge devices; All hosts | 3.2 |
+| Decide where model files live at run time. | Inside the image; Downloaded at start from a registry; Mounted from shared storage | 3.3 |
+| Decide how clusters treat unsigned images. | Allow and report; Block in production, report elsewhere; Block everywhere | 3.4 |
+| Decide how quickly workloads must take new base images. | Within a month; Within 14 days; Within 72 hours for critical flaws | 3.5 |
+
+: Decisions from Chapter 3
+
+## F.4 Chapter 4: Virtualization in Practice
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to give engineers virtualization in the cloud. | Nested virtualization on ordinary instances; Bare-metal instances; Managed sandbox services | 4.1 |
+| Decide how on-premises virtual machines are managed. | Through the platform console; Through infrastructure code and templates; On Kubernetes with a virtualization add-on | 4.2 |
+| Decide how to isolate untrusted code. | Hardened containers; Sandboxed container runtime; MicroVM per task | 4.3 |
+| Decide where agent sandboxes run. | A managed sandbox service; MicroVMs on own bare-metal or nested hosts; Sandboxed runtime on existing clusters | 4.4 |
+| Decide where engineers test risky infrastructure changes. | Shared test environments; Personal sandbox accounts; Ephemeral environments per change | 4.5 |
+
+: Decisions from Chapter 4
+
+## F.5 Chapter 5: Infrastructure as Code Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide which style each kind of work uses. | Declarative files; General-purpose language programs; Imperative scripts | 5.1 |
+| Decide where infrastructure state lives. | Object storage with locks; A managed state service; Provider-managed state | 5.2 |
+| Decide the default infrastructure code tool. | A multi-provider declarative tool; A provider-native tool; A programming-language tool | 5.3 |
+| Decide how to divide infrastructure code into stacks. | By environment only; By layer and environment; By solution, layer and environment | 5.4 |
+| Decide how strictly versions are pinned. | Pin major versions only; Pin exact versions with lock files; Pin exact versions and mirror providers | 5.5 |
+
+: Decisions from Chapter 5
+
+## F.6 Chapter 6: Modules, Environments and Repositories
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how infrastructure code is split across repositories. | One monorepo with code owners; One repository per layer and solution; Hybrid with a shared module library | 6.1 |
+| Decide how modules are referenced. | By branch; By version tag; From a private registry with version constraints | 6.2 |
+| Decide how many environments a solution needs. | Two: non-production and production; Three: development, test and production; Three plus ephemeral environments | 6.3 |
+| Decide how infrastructure code handles secrets. | References to a secrets manager; Encrypted files in the repository; Generated by the managed service | 6.4 |
+| Decide how new accounts are created. | By ticket to the cloud team; Vending from a form; Vending from a pull request | 6.5 |
+
+: Decisions from Chapter 6
+
+## F.7 Chapter 7: Configuration Management and Image Pipelines
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how long-lived servers are kept configured. | Manual changes with checklists; Configuration management on a schedule; Replace with images on change | 7.1 |
+| Decide how much goes into a golden image. | Base and hardening only; Base, hardening and common agents; Full application in the image | 7.2 |
+| Decide how image versions reach production. | Latest image always; Channels with timed promotion; Pinned versions per service | 7.3 |
+| Decide how operating system images are defined. | Machine image builder templates; Bootable container definitions; Distribution installer files | 7.4 |
+| Decide how cloud servers outside Kubernetes are updated. | Patch in place with configuration management; Rolling replacement from new images; Move to containers or managed services | 7.5 |
+
+: Decisions from Chapter 7
+
+## F.8 Chapter 8: Testing Infrastructure Code
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how a new scanner is introduced. | Block all findings at once; Block new findings, report old ones; Report only | 8.1 |
+| Decide where a rule is enforced. | Pipeline plan checks; Provider organization policies; Both, plus detective rules | 8.2 |
+| Decide how much testing a module release needs. | Static checks only; Static checks and plan tests; Plan, integration and upgrade tests | 8.3 |
+| Decide when integration tests run. | On every pull request; Nightly; Before releases only | 8.4 |
+| Decide how compliance findings are handled. | Central team fixes them; Owners fix them with deadlines; Automatic remediation for known cases | 8.5 |
+
+: Decisions from Chapter 8
+
+## F.9 Chapter 9: GitOps for Infrastructure
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how changes reach clusters. | Push from pipelines; Pull by agents in each cluster; Hybrid: pipelines render, agents apply | 9.1 |
+| Decide how GitOps agents are deployed. | One central agent for all clusters; One agent per cluster; Agents per cluster with central visibility | 9.2 |
+| Decide how changes move to production. | Manual edits by engineers; Automated promotion pull requests; Progressive delivery with automated analysis | 9.3 |
+| Decide how often environments are rebuilt. | Never, rebuild only when needed; Test environments monthly; Test environments weekly and production layers yearly | 9.4 |
+| Decide how emergency changes are made. | Fast-track pull requests only; Break-glass with agent pause; Both, with reviews of every use | 9.5 |
+
+: Decisions from Chapter 9
+
+## F.10 Chapter 10: Kubernetes Internals
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide who runs the control plane. | Managed service; Self-managed on virtual machines; Hosted control planes for many clusters | 10.1 |
+| Decide how heavy API clients are controlled. | No controls; Fairness rules for known tools; Fairness rules and review of every new controller | 10.2 |
+| Decide how cluster events are kept. | Default expiry only; Exported to the log platform; Exported and alerted on key reasons | 10.3 |
+| Decide how broken nodes are handled. | Repair in place; Cordon, drain and replace; Automatic repair by the platform | 10.4 |
+| Decide how often clusters are upgraded. | When forced by end of support; Every second minor version; Every minor version | 10.5 |
+
+: Decisions from Chapter 10
+
+## F.11 Chapter 11: Workloads, Scheduling and Autoscaling
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where stateful software runs. | Managed services outside the cluster; StatefulSets with operators; Virtual machines | 11.1 |
+| Decide how CPU limits are set. | No CPU limits, requests only; CPU limits above requests; CPU limits equal to requests | 11.2 |
+| Decide how replicas are spread across zones. | No rule; Preferred spread; Required spread | 11.3 |
+| Decide what signal drives a service's scaling. | CPU utilization; Requests per second or latency; Queue depth or lag | 11.4 |
+| Decide how much node headroom to keep. | None; A small fixed share; Raised before known peaks | 11.5 |
+
+: Decisions from Chapter 11
+
+## F.12 Chapter 12: Storage, Backup and Restore on Kubernetes
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where cluster volumes are replicated. | Zonal volumes only; Regional replicated volumes; Replication by the application | 12.1 |
+| Decide where a production database runs. | Managed database service; Database operator in a cluster; Virtual machines | 12.2 |
+| Decide how often cluster data is backed up. | Daily; Hourly or continuous; Continuous log archiving | 12.3 |
+| Decide how regional restores of clusters are prepared. | Restore when needed; Documented and drilled restore; Warm standby cluster | 12.4 |
+| Decide how often full cluster restores are drilled. | Yearly; Quarterly; Monthly, automated | 12.5 |
+
+: Decisions from Chapter 12
+
+## F.13 Chapter 13: Extending and Operating Clusters
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide when to adopt an operator. | Never; use managed services; Well-supported operators for real needs; Operators for everything, including own | 13.1 |
+| Decide how cloud resources for teams are created. | Infrastructure code pipelines; Cluster controllers with compositions; Both, by resource type | 13.2 |
+| Decide how add-on versions are managed. | Per cluster; One set per cluster kind and version; Provider-managed add-ons where offered | 13.3 |
+| Decide how long each ring soaks. | Hours; One to two days; A week or more | 13.4 |
+| Decide how edge clusters are updated. | By hand on site; Pull-based fleet updates in waves; Replace whole devices with new images | 13.5 |
+
+: Decisions from Chapter 13
+
+## F.14 Chapter 14: TCP/IP for Infrastructure Engineers
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where IPv6 is used. | IPv4 only; Dual stack at the edge; IPv6 inside clusters and networks | 14.1 |
+| Decide what clients use at the public edge. | HTTP/1.1 and HTTP/2 over TCP; HTTP/3 over QUIC with TCP fallback; QUIC only | 14.2 |
+| Decide how packet size is handled on tunnels. | Rely on path MTU discovery; Clamp TCP MSS on tunnel edges; Lower MTU on interfaces | 14.3 |
+| Decide where TLS terminates for internal services. | At the gateway only; At the gateway and again at each service; Mutual TLS by a mesh | 14.4 |
+| Decide how failures on interconnects are detected. | Default protocol timers; Fast failure detection; Active-active paths with load sharing | 14.5 |
+
+: Decisions from Chapter 14
+
+## F.15 Chapter 15: Linux and Container Networking
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how pod traffic crosses nodes. | Overlay; Native routing in the cloud network; Non-routed pod ranges with translation at nodes | 15.1 |
+| Decide how host firewall rules are managed. | By hand on hosts; In configuration management; Baked into images | 15.2 |
+| Decide where node packet handling runs. | Netfilter rules only; eBPF for pod traffic, nftables for the host; eBPF for everything | 15.3 |
+| Decide which network plugin new clusters use. | Provider default; eBPF plugin with policy and flow visibility; Overlay plugin | 15.4 |
+| Decide how services are implemented on nodes. | kube-proxy with netfilter rules; kube-proxy with nftables or IPVS; eBPF replacement for kube-proxy | 15.5 |
+
+: Decisions from Chapter 15
+
+## F.16 Chapter 16: Networks as Code
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide who changes cloud network rules. | Only the network team; Application teams in their spokes, with policy checks; Self-service through a platform API | 16.1 |
+| Decide how store and branch devices are configured. | By hand on each device; Through a controller's interface; Through code that drives the controller or devices | 16.2 |
+| Decide how changes to the source of truth are made. | Web interface by engineers; Reviewed requests for production data; Generated from higher-level intent | 16.3 |
+| Decide how device state is collected. | Polling with standard protocols; Streaming telemetry; Controller APIs | 16.4 |
+| Decide how far network changes are tested before production. | Review only; Data checks and model analysis; Model analysis, labs and waves | 16.5 |
+
+: Decisions from Chapter 16
+
+## F.17 Chapter 17: DNS, Proxies, VPNs and Certificates in Practice
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where internal DNS runs. | Cloud resolvers and private zones; Own DNS servers everywhere; Both, with forwarding rules | 17.1 |
+| Decide what health checks test. | Port open; Application health endpoint; Endpoint including key dependencies | 17.2 |
+| Decide how tunnel keys are managed. | Pre-shared keys; Certificates from an internal authority; Managed overlay with automatic keys | 17.3 |
+| Decide how public certificates are obtained. | Bought and installed by hand; ACME from a public authority; Managed certificates from the cloud or edge provider | 17.4 |
+| Decide where internal certificates come from. | Self-signed per service; Internal authority with automation; Managed private authority from a provider | 17.5 |
+
+: Decisions from Chapter 17
+
+## F.18 Chapter 18: Network Monitoring and Troubleshooting
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how sites are monitored. | Device metrics by polling; Device metrics and synthetic tests; Streaming telemetry, flows and synthetic tests | 18.1 |
+| Decide how long flow records are kept. | Days; Weeks to months; A year or more, for selected flows | 18.2 |
+| Decide when to restore service before finding the cause. | Always restore first; Capture evidence, then restore; Investigate live | 18.3 |
+| Decide how remote sites are diagnosed. | Engineers on site; Remote access to devices; Remote capture and probes built in | 18.4 |
+| Decide what cloud network data is collected by default. | Nothing until needed; Flow logs for hubs and critical spokes; Flow logs everywhere with long retention | 18.5 |
+
+: Decisions from Chapter 18
+
+## F.19 Chapter 19: Diagnosing Infrastructure
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how changes are tracked for diagnosis. | Ask around in the incident; Change logs from pipelines; Generated timelines from pipelines, audit logs and providers | 19.1 |
+| Decide how long infrastructure telemetry is kept. | Days; Weeks for detail, a year for aggregates; Long retention of everything | 19.2 |
+| Decide how telemetry is collected. | Each tool's own agent; One collector standard, as code; Provider-managed collection | 19.3 |
+| Decide where infrastructure telemetry is stored. | Open-source stack run by the platform team; Commercial platform; Cloud provider services | 19.4 |
+| Decide what AI assistants may do during incidents. | Nothing; engineers only; Read-only diagnosis with evidence; Run approved runbook actions with approval | 19.5 |
+
+: Decisions from Chapter 19
+
+## F.20 Chapter 20: AI-Assisted Infrastructure Engineering
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide which infrastructure tasks agents may take. | Suggestions only, in editors; Routine changes as pull requests; Broad tasks including new modules | 20.1 |
+| Decide how agent pull requests are reviewed. | Same as human changes; Plan-first review with agent-specific policies; Two reviewers for every agent change | 20.2 |
+| Decide what tool servers may do. | Read documentation and code only; Read-only access to clouds and clusters; Write access through approved operations | 20.3 |
+| Decide how agents are stopped in an emergency. | Disable each integration by hand; One switch that revokes agent tokens; Automatic stop on unusual behaviour | 20.4 |
+| Decide how agent use expands. | By enthusiasm; By measured task types; Through formal approvals per use | 20.5 |
+
+: Decisions from Chapter 20
+
+## F.21 Chapter 21: Infrastructure for Self-Hosted Models and Agents
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how accelerators are shared. | One workload per device; Hardware partitions; Time slicing and queues | 21.1 |
+| Decide how open-weight models are served. | Cloud catalogue only; Self-hosted on own clusters; Managed serving of open models | 21.2 |
+| Decide where agents run code. | Standard containers; Sandboxed runtime classes; MicroVM per session | 21.3 |
+| Decide how weights reach serving nodes. | Download at every start; Regional storage with node caches; Weights baked into images | 21.4 |
+| Decide how accelerator capacity for serving is bought. | On-demand only; Committed for the base, on-demand for peaks; Reserved blocks for events | 21.5 |
+
+: Decisions from Chapter 21
+
+## F.22 Chapter 22: Identity, Secrets and Hardening in Practice
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how workloads authenticate to cloud services. | Stored access keys; Workload identity federation; Workload identity with a cross-platform framework | 22.1 |
+| Decide how databases get credentials. | Static passwords in the manager; Rotated passwords with two versions; Dynamic credentials per workload | 22.2 |
+| Decide how pipelines reach cloud accounts. | Stored keys in pipeline settings; Federated tokens with trust conditions; Federated tokens with separate plan and apply roles | 22.3 |
+| Decide how hardening exceptions are handled. | Informal agreement; Recorded exceptions with owners and expiry; Exceptions only through security approval | 22.4 |
+| Decide how servers are patched. | In place by hand; In place by configuration management; By rebuild and replacement | 22.5 |
+
+: Decisions from Chapter 22
+
+## F.23 Chapter 23: Evolving Infrastructure Code
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how state moves are done. | State commands by hand; Moved blocks in code; Scripted moves across many stacks | 23.1 |
+| Decide how the infrastructure tool is reviewed. | Never, once chosen; Yearly review with a decision record; Continuous dual-tool compatibility | 23.2 |
+| Decide how version updates are merged. | By hand when needed; Automated requests, merged by owners weekly; Auto-merge for minor updates with tests | 23.3 |
+| Decide how unused resources are removed. | Delete when found; Isolate, wait, then delete; Owner-confirmed retirement with records | 23.4 |
+| Decide how much capacity goes to codebase health. | Only when something breaks; A fixed share of each quarter; Dedicated health sprints | 23.5 |
+
+: Decisions from Chapter 23

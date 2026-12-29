@@ -1,0 +1,74 @@
+# Appendix C — Reference Models and Viewpoints
+
+This appendix collects the models that the chapters use, in compact form. Each model is a way of looking at infrastructure that has proved useful in engineering decisions. None is a standard. Adapt the names to the enterprise, but keep the distinctions, because each distinction prevents a known mistake.
+
+## C.1 A Metamodel for Infrastructure as Code
+
+| Element | Definition | Related to |
+| :--- | :--- | :--- |
+| Module | A reusable piece of infrastructure code with a version | Stacks, owners, tests |
+| Stack | Infrastructure code applied together, with its own state | Modules, environment, pipeline |
+| State | The record linking code to real resources | Stack, backend, locks |
+| Environment | A set of stacks for one stage, such as test or production | Accounts, promotion |
+| Pipeline | The automated path that plans and applies changes | Identity, policies, approvals |
+| Policy | A rule checked on plans, organizations or admission | Pipeline, exceptions |
+| Image | A built server or container base | Pipeline, signature, consumers |
+| Desired state | What Git says should run | Agents, drift reports |
+
+: Metamodel for infrastructure as code
+
+## C.2 Layers of a Cluster
+
+| Layer | Contents | Chapter |
+| :--- | :--- | :--- |
+| Control plane | API server, etcd, scheduler, controllers | 10 |
+| Nodes | Kubelet, runtime, kernel, agents | 10, 19 |
+| Networking | Network plugin, DNS, gateway, policies | 15, 17 |
+| Storage | Drivers, storage classes, snapshots | 12 |
+| Security | Admission, certificates, secrets | 13, 22 |
+| Observability | Collectors, metrics, events | 19 |
+| Delivery | GitOps agent, autoscalers | 9, 11 |
+
+: Layers of a Kubernetes cluster and where the book covers them
+
+## C.3 The Change Path
+
+| Stage | Checks | Chapter |
+| :--- | :--- | :--- |
+| Write | Agent instructions, module standards | 5, 20 |
+| Pull request | Format, lint, security scan, secret scan | 8 |
+| Plan | Plan summary, plan policies, destroyed resources | 8, 20 |
+| Review | Code owners, second review where needed | 6, 20 |
+| Apply | Federated identity, protected branches | 22 |
+| Rings | Sandbox, non-production, production, edge waves | 9, 13, 16 |
+| Verify | Drift, health checks, post-change tests | 9, 16 |
+
+: Stages of an infrastructure change
+
+## C.4 The Network Stack in Practice
+
+| Layer | What to check | Chapter |
+| :--- | :--- | :--- |
+| Link and tunnel | Errors, MTU, tunnel state | 14, 17 |
+| IP and routing | Addresses, routes, BGP sessions | 14 |
+| Transport | Loss, retransmissions, timeouts, NAT ports | 14 |
+| Node and container | Namespaces, filter rules, eBPF programs | 15 |
+| Names and certificates | DNS answers, time to live, chains | 17 |
+| Application path | Proxies, health checks, retries | 17 |
+
+: Layers of the network stack and what to check at each
+
+## C.5 Seams with the Sibling Books
+
+| Topic | Enterprise Cloud Strategy Handbook | Cloud and Network Architecture Handbook | This book |
+| :--- | :--- | :--- | :--- |
+| Providers and placement | Chooses providers, sets placement rules | Applies them per component | Builds accounts and resources |
+| Landing zones | Designs the hierarchy and guardrails | Designs within them, asks for exceptions | Builds them as code, vends accounts |
+| Networks | Sets hubs, interconnects, addressing standards | Designs the solution's networks and paths | Configures, automates and troubleshoots them |
+| Kubernetes | Sets the platform direction | Designs clusters and their use | Builds, upgrades and operates clusters |
+| Images | Sets the base image policy | Chooses runtimes per workload | Builds, signs and rebuilds images |
+| Resilience | Sets tiers and the vault | Designs and tests recovery per solution | Automates backups, restores and rebuilds |
+| AI | Sets model access and accelerator strategy | Designs model infrastructure and sandboxes | Runs serving, sandboxes and agents in pipelines |
+| Security | Organization identity and guardrails | Roles, exposure, keys and agent actions | Workload identity, secrets, hardening and policy as code |
+
+: Where the three books of the series meet

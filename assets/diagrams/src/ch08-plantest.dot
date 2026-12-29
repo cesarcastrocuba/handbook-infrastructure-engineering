@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; e [label="Example inputs"]; m [label="Module"]; p [class="focal", label="Plan or\nsynthesized model"]; a [label="Assertions on\nresources and values"]; r [label="Pass or fail\nin pull request"]; e -> m; m -> p; p -> a; a -> r;
+}

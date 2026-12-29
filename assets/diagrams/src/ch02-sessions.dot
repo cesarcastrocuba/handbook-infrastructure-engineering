@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; e [label="Engineer"]; d [label="Directory,\nmultifactor"]; m [class="focal", label="Managed sessions\n(cloud)"]; c [label="SSH certificate\nauthority"]; s1 [label="Cloud servers"]; s2 [label="Data centre and\nstore servers"]; b [label="Serial console and\nsealed credentials"]; e -> d; d -> m; d -> c; m -> s1; c -> s2; e -> b [style=dashed]; b -> s1 [style=dashed];
+}

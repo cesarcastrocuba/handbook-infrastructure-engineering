@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; t [label="Team"]; p [label="Infrastructure\ncode pipeline"]; k [label="Custom resource\nin the cluster"]; c [class="focal", label="Cloud\ncontroller"]; d [label="Cloud\ndatabase"]; t -> p; t -> k; k -> c; p -> d; c -> d;
+}

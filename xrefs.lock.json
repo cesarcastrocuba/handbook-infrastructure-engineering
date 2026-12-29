@@ -1,0 +1,195 @@
+{
+  "books": {
+    "AIE": {
+      "edition": "1.9.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
+      "slug": "ai-software-engineering-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.9.2/book-source.zip",
+      "source_sha256": "f2091943aac5db83d76d4fdc05b8ff174773b2a7e5608687b8c2ac8f6026b5bd",
+      "tag": "v1.9.2"
+    },
+    "AIG": {
+      "edition": "1.8.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/",
+      "slug": "enterprise-ai-governance-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.8.1/book-source.zip",
+      "source_sha256": "eb753bee902a9ad3027eff53afb9686cda1e1ff54cb329aedf620838646016c4",
+      "tag": "v1.8.1"
+    },
+    "AIS": {
+      "edition": "1.8.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
+      "slug": "ai-systems-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.8.1/book-source.zip",
+      "source_sha256": "002ee8086904c64471ea7be35dce7ae7c99bf9e2cb5a47f820841ddcb4f49af1",
+      "tag": "v1.8.1"
+    },
+    "DA": {
+      "edition": "1.0.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-architecture/",
+      "slug": "data-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.1/book-source.zip",
+      "source_sha256": "63b3312b1a8a7bc50d47ea42154b96236745c620e2b7d117aedd73e4cb32206c",
+      "tag": "v1.0.1"
+    },
+    "DIR": {
+      "edition": "1.13.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-detection-response/",
+      "slug": "detection-response-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.2/book-source.zip",
+      "source_sha256": "85f3e69aa77963c2fa7d65f5138e6426500b06e4c39c50566c080222b163d6e9",
+      "tag": "v1.13.2"
+    },
+    "SA": {
+      "edition": "6.13.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
+      "slug": "solutions-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.2/book-source.zip",
+      "source_sha256": "72cf24705a423d68c8e1214a455a250dac135c798c6041f8f2307254efaf39b9",
+      "tag": "v6.13.2"
+    },
+    "SEC": {
+      "edition": "1.13.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
+      "slug": "security-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.2/book-source.zip",
+      "source_sha256": "f7bbf62c8b7ddb255e6e98f9e3b7a4d55b1a0d63d08da3775f38f0034a0185f9",
+      "tag": "v1.13.2"
+    },
+    "SSD": {
+      "edition": "1.13.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
+      "slug": "secure-software-delivery-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.2/book-source.zip",
+      "source_sha256": "6737e31e9b5c57e9253d63e7a449751df47bf7fa803982a1038841c009e933e8",
+      "tag": "v1.13.2"
+    },
+    "SW": {
+      "edition": "1.10.3",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
+      "slug": "software-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.3/book-source.zip",
+      "source_sha256": "60b6c91ac04f4f8acbdac432143339f9da0d8541ce01f66780deae7cbd531194",
+      "tag": "v1.10.3"
+    }
+  },
+  "companions": [],
+  "schema_version": "1.1",
+  "targets": {
+    "AIE:11": {
+      "number": "11",
+      "title": "11. From Assistance to Delegation",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch11-from-assistance-to-delegation.html#sec-assistance-to-delegation"
+    },
+    "AIE:13": {
+      "number": "13",
+      "title": "13. Context Engineering for Codebases",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch13-context-engineering-for-codebases.html#sec-context-engineering-codebases"
+    },
+    "AIE:19": {
+      "number": "19",
+      "title": "19. The Developer Platform for Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch19-the-developer-platform-for-agents.html#sec-developer-platform-agents"
+    },
+    "AIG:18": {
+      "number": "18",
+      "title": "18. Sourcing Models and Vendors",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch18-sourcing-models-and-vendors.html#sec-sourcing-models-vendors"
+    },
+    "AIS:4": {
+      "number": "4",
+      "title": "4. Model Selection and Sourcing",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch04-model-selection-and-sourcing.html#sec-model-selection-sourcing"
+    },
+    "DA:18": {
+      "number": "18",
+      "title": "18. Backup, Restore and Disaster Recovery",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch18-backup-restore-disaster-recovery.html#sec-backup-restore-disaster-recovery"
+    },
+    "DIR:9": {
+      "number": "9",
+      "title": "9. Cloud and SaaS Detection",
+      "url": "https://cesarcastrocuba.github.io/handbook-detection-response/manuscript/chapters/ch09-cloud-saas-detection.html#sec-cloud-saas-detection"
+    },
+    "SA:12": {
+      "number": "12",
+      "title": "12. Infrastructure and Cloud Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_ch_12"
+    },
+    "SA:14": {
+      "number": "14",
+      "title": "14. Observability, Reliability and SRE",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_ch_14"
+    },
+    "SA:15": {
+      "number": "15",
+      "title": "15. Deployment and Operations",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_ch_15"
+    },
+    "SA:17": {
+      "number": "17",
+      "title": "17. Platform Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html#sec_ch_17"
+    },
+    "SEC:11": {
+      "number": "11",
+      "title": "11. Network Security Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch11-network-security-architecture.html#sec-network-security-architecture"
+    },
+    "SEC:12": {
+      "number": "12",
+      "title": "12. Cloud Security Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch12-cloud-security-architecture.html#sec-cloud-security-architecture"
+    },
+    "SEC:13": {
+      "number": "13",
+      "title": "13. Platform and Workload Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch13-platform-and-workload-security.html#sec-platform-workload-security"
+    },
+    "SEC:9": {
+      "number": "9",
+      "title": "9. Workload and Machine Identity",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch09-workload-and-machine-identity.html#sec-workload-machine-identity"
+    },
+    "SSD:13": {
+      "number": "13",
+      "title": "13. Build Integrity and Provenance",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch13-build-integrity-and-provenance.html#sec-build-integrity-provenance"
+    },
+    "SSD:15": {
+      "number": "15",
+      "title": "15. Securing the CI/CD System",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch15-securing-the-ci-cd-system.html#sec-securing-cicd"
+    },
+    "SSD:16": {
+      "number": "16",
+      "title": "16. Infrastructure as Code Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch16-infrastructure-as-code-security.html#sec-iac-security"
+    },
+    "SSD:17": {
+      "number": "17",
+      "title": "17. Policy as Code and Guardrails",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch17-policy-as-code-and-guardrails.html#sec-policy-as-code"
+    },
+    "SSD:18": {
+      "number": "18",
+      "title": "18. Container and Kubernetes Delivery Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch18-container-and-kubernetes-delivery-security.html#sec-container-kubernetes-security"
+    },
+    "SW:16": {
+      "number": "16",
+      "title": "16. Testable Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch16-testable-architecture.html#sec-testable-architecture"
+    },
+    "SW:19": {
+      "number": "19",
+      "title": "19. Performance and Concurrency by Design",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch19-performance-concurrency.html#sec-performance-concurrency"
+    },
+    "SW:23": {
+      "number": "23",
+      "title": "23. Evolving Architecture and Technical Debt",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch23-evolving-architecture.html#sec-evolving-architecture"
+    }
+  }
+}

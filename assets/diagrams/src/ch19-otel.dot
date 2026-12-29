@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; g [label="Collector\nconfiguration in Git"]; a [label="Agent collectors\non every node"]; w [class="focal", label="Gateway collectors\nper region"]; p [label="Processing: filter,\nenrich, sample"]; b [label="Storage backends"]; g -> a; g -> w; a -> w; w -> p; p -> b;
+}

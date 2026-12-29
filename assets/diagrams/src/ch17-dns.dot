@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Client or pod"]; r [class="focal", label="Resolver with\ncache"]; p [label="Private zones:\ninternal names"]; f [label="Forwarding to\nother networks"]; a [label="Public authoritative\nservers"]; c -> r; r -> p; r -> f; r -> a;
+}

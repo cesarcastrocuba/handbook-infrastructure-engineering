@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; f [label="Find unused\nresources"]; c [label="Confirm with\nowners"]; i [class="focal", label="Isolate: stop\ntraffic, wait"]; b [label="Back up data"]; r [label="Remove through\ncode"]; d [label="Record and\nupdate inventory"]; f -> c; c -> i; i -> b; b -> r; r -> d;
+}

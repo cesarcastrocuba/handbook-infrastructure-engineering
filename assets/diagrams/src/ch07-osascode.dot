@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; g [class="focal", label="Container-style\nimage definition"]; o [label="OCI image\nin registry"]; m [label="Cloud machine\nimage"]; q [label="Hypervisor\ndisk image"]; d [label="Bare-metal or\nedge installer"]; g -> o; o -> m; o -> q; o -> d;
+}

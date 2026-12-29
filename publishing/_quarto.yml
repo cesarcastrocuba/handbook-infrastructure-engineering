@@ -1,0 +1,43 @@
+project:
+  type: book
+  output-dir: _output
+
+book:
+  title: "Infrastructure Engineering Handbook"
+  author: "Franz César Castro Cuba"
+  date: "2026-12-29"
+  search:
+    type: overlay
+    limit: 50
+    collapse-after: 0
+    show-item-context: parent
+    keyboard-shortcut: []
+  repo-url: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering"
+  repo-actions: [issue]
+  navbar:
+    right:
+      - text: "Handbook Hub"
+        href: "https://cesarcastrocuba.github.io/handbooks-hub/"
+      - text: "Source"
+        href: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/tree/main/manuscript"
+      - text: "Downloads"
+        href: "https://github.com/cesarcastrocuba/handbook-infrastructure-engineering/releases"
+
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    theme:
+      light: cosmo
+      dark: cosmo
+    respect-user-color-scheme: true
+  typst:
+    papersize: a4
+    toc: true
+    toc-depth: 3
+  docx:
+    toc: true
+    toc-depth: 3
+
+execute:
+  enabled: false

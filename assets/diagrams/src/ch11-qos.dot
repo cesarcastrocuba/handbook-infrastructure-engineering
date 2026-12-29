@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Requests:\nreserved for\nscheduling"]; l [label="Limits:\nmaximum use"]; g [label="Guaranteed:\nrequests = limits"]; b [class="focal", label="Burstable:\nrequests < limits"]; e [label="Best effort:\nnone set"]; r -> g; l -> g; r -> b; l -> b; r -> e [style=dashed];
+}

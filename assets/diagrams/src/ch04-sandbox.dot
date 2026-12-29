@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; a [label="Coding agent"]; o [label="Sandbox service"]; v [class="focal", label="MicroVM:\nrepository copy"]; p [label="Egress proxy:\ncode host, mirrors,\ntest database"]; m [label="Host metadata\nendpoint"]; r [label="Results to\nobject storage"]; a -> o; o -> v; v -> p; v -> r; v -> m [style=dashed, label="blocked"];
+}

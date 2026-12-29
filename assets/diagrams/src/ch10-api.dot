@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Request"]; n [label="Authentication"]; z [label="Authorization"]; m [label="Admission:\nmutate, validate"]; a [class="focal", label="API server"]; e [label="etcd write"]; w [label="Watchers\nnotified"]; r -> n; n -> z; z -> m; m -> a; a -> e; e -> w;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; w [label="Workload\n(pod, VM, function)"]; p [label="Platform token:\nsigned, short-lived"]; x [class="focal", label="Token exchange\nwith cloud identity"]; c [label="Short-lived cloud\ncredentials"]; r [label="Cloud resources\nwith narrow roles"]; w -> p; p -> x; x -> c; c -> r;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; w [label="Wave by\ncountry"]; u [class="focal", label="Night upgrade\nwith health checks"]; o [label="Store healthy:\nnext wave"]; f [label="Boot previous\nimage"]; r [label="Rebuild from\nfleet repository"]; w -> u; u -> o; u -> f [style=dashed]; f -> r [style=dashed];
+}

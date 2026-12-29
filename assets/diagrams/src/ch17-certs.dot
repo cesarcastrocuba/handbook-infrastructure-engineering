@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [label="Inventory from\nscans and authorities"]; p [label="Public: ACME"]; n [label="Internal: authority\nwith ACME"]; m [class="focal", label="Probes from both\nregions, alerts at\n30/14/7 days"]; x [label="Partner pinned\nold intermediate"]; i -> p; i -> n; p -> m; n -> m; n -> x [style=dashed];
+}

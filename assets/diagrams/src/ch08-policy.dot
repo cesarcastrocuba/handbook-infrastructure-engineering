@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Rules written\nas code in Git"]; p [class="focal", label="Plan checks\nin pipeline"]; o [label="Organization\npolicies at provider"]; k [label="Admission\npolicies in clusters"]; d [label="Decision: allow,\nwarn or deny"]; r -> p; r -> o; r -> k; p -> d; o -> d; k -> d;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Same modules\nand images\nas production"]; e [class="focal", label="Disposable test\nenvironment"]; v [label="Nested virtual\nmachines and\nnetwork devices"]; k [label="Local\nKubernetes"]; d [label="Destroyed after\nuse or nightly"]; c -> e; e -> v; e -> k; e -> d;
+}

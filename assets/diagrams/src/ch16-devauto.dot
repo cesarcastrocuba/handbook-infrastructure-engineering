@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Source of truth:\nsites, devices,\naddresses"]; t [label="Templates per\ndevice role"]; g [class="focal", label="Generated\nconfiguration"]; a [label="Apply through\ndevice APIs or\ncontrollers"]; c [label="Check: running\nmatches intended"]; s -> g; t -> g; g -> a; a -> c;
+}

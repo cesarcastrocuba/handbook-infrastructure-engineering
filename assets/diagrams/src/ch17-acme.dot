@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="ACME client or\ncertificate operator"]; a [class="focal", label="Certificate\nauthority with ACME"]; ch [label="Challenge:\nHTTP or DNS"]; i [label="Certificate\ninstalled"]; r [label="Renewal at about\ntwo thirds of life"]; c -> a; a -> ch; ch -> a; a -> i; i -> r; r -> c [style=dashed];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; x [label="XDP: at the\nnetwork driver"]; t [class="focal", label="Traffic control:\ningress and egress"]; s [label="Socket hooks:\nconnect, send"]; m [label="Maps shared with\nuser space"]; x -> t; t -> s; x -> m; t -> m; s -> m;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="New provider or\nmodule release"]; u [class="focal", label="Automated update\nrequest"]; t [label="Plans and tests\nin pipelines"]; m [label="Merge by\nring"]; d [label="Deprecation\nwarnings tracked"]; r -> u; u -> t; t -> m; d -> u;
+}

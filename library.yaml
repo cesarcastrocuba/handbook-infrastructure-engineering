@@ -1,0 +1,104 @@
+hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library
+book: INE
+references:
+  groups:
+    foundations:
+    - beyer-2016-site-reliability-engineering
+    - dora-research-program
+    - morris-infrastructure-as-code
+    - fhs-3-0
+    - nist-sp-800-123
+    - systemd-documentation
+    - nist-sp-800-190
+    - oci-image-spec
+    - sigstore
+    - slsa-spec
+    - agache-2020-firecracker
+    - linux-kvm
+    infrastructure-as-code:
+    - cis-benchmarks
+    - opengitops-principles
+    kubernetes-inside:
+    - etcd-documentation
+    - kubernetes-documentation
+    networks-in-practice:
+    - rfc-1191
+    - rfc-1918
+    - rfc-4271
+    - rfc-4821
+    - rfc-6598
+    - rfc-791
+    - rfc-8200
+    - rfc-8201
+    - rfc-8446
+    - rfc-9000
+    - rfc-9293
+    - cni-specification
+    - ebpf-io
+    - nftables-wiki
+    - openconfig
+    - rfc-6241
+    - rfc-7950
+    - rfc-8040
+    - cabforum-sc081
+    - donenfeld-2017-wireguard
+    - rfc-1034
+    - rfc-4301
+    - rfc-7296
+    - rfc-8555
+    - rfc-9364
+    - rfc-3411
+    - rfc-7011
+    diagnosis-ai-evolution:
+    - gregg-use-method
+    - opentelemetry-specification
+    - owasp-foundation-2025-agentic-ai-threats
+    - spiffe
+glossary:
+  groups:
+    terms:
+      columns:
+      - Term
+      - Meaning
+      - Defined in
+      terms:
+        account-vending: 6.5.2
+        acme: 17.4.2
+        agent-sandbox: 4.4.1
+        base-image: 3.1.1
+        bastion-host: 2.5.1
+        configuration-management: 7.1.1
+        container-storage-interface: 12.1.3
+        control-plane: 10.1.1
+        database-operator: 12.2.2
+        declarative-infrastructure-code: 5.1.1
+        development-container: 1.3.3
+        drift: 5.2.4
+        ebpf: 15.3.1
+        ephemeral-environment: 8.4.2
+        gitops: 9.1.1
+        golden-image: 7.2.1
+        horizontal-pod-autoscaling: 11.4.1
+        hypervisor: 4.1.1
+        idempotence: 5.1.3
+        image-based-operating-system: 3.2.1
+        immutable-infrastructure: 1.4.5
+        infrastructure-as-code: 1.4.1
+        infrastructure-engineering: 1.1.1
+        infrastructure-module: 5.4.2
+        infrastructure-state: 5.2.1
+        kubernetes-operator: 13.1.2
+        landing-zone: 6.5.1
+        logical-volume-management: 2.3.2
+        managed-session: 2.5.2
+        microvm: 4.3.1
+        network-address-translation: 14.3.4
+        network-policy: 15.5.4
+        network-source-of-truth: 16.3.1
+        path-mtu-discovery: 14.3.2
+        policy-as-code: 8.2.1
+        progressive-delivery: 9.3.4
+        reconciliation-loop: 9.1.2
+        toil: 1.1.4
+        workload-identity: 22.1.1
+      caption: Terms defined in this handbook

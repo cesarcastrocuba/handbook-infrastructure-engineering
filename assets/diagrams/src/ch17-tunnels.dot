@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Store router"]; i [class="focal", label="IPsec tunnels\nover fibre and 5G"]; h [label="Colocation hubs"]; c [label="Cloud VPN gateway\n(backup to\ninterconnect)"]; w [label="WireGuard between\nnodes or for tools"]; s -> i; i -> h; h -> c; h -> w [style=dashed];
+}

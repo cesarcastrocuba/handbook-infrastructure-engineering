@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; l [label="Link: interface\ncounters"]; i [label="IP: ping,\ntraceroute, mtr"]; t [class="focal", label="Transport: socket\nstatistics, iperf3"]; p [label="Packets: tcpdump,\nWireshark"]; a [label="Application: curl,\nDNS and TLS clients"]; l -> i; i -> t; t -> p; p -> a;
+}

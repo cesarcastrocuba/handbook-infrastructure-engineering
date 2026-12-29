@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; s [label="Static analysis\nand linting:\nseconds"]; p [label="Policy checks\non plans:\nseconds"]; u [label="Plan and unit\ntests: minutes"]; i [class="focal", label="Integration tests in\nephemeral environments:\ntens of minutes"]; c [label="Continuous checks\nafter deployment"]; s -> p; p -> u; u -> i; i -> c;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; b [label="Approved base\noperating system"]; r [label="Roles: hardening,\nagents, settings"]; g [class="focal", label="Golden image"]; c [label="Cloud machine\nimage"]; v [label="Hypervisor\ntemplate"]; e [label="Edge device\nimage"]; b -> g; r -> g; g -> c; g -> v; g -> e;
+}

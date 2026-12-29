@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; b [label="Image pipeline\nbuilds new OS image"]; r [label="Registry or\nupdate server"]; h [class="focal", label="Host downloads\nto inactive slot"]; s [label="Reboot into\nnew image"]; c [label="Health check"]; o [label="Roll back to\nprevious slot"]; b -> r; r -> h; h -> s; s -> c; c -> o [label="fails", style=dashed];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Root authority:\noffline, long-lived"]; i [class="focal", label="Issuing authorities:\nonline, per\nenvironment"]; a [label="ACME and\nAPI issuance"]; s [label="Services, meshes,\ndevices, tunnels"]; t [label="Trust stores with\nthe root"]; r -> i; i -> a; a -> s; t -> s;
+}

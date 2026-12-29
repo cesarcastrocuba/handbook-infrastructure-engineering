@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; p [label="Pull request:\ndata or template"]; c [label="Checks, model\nanalysis, lab"]; m [class="focal", label="Merge"]; w1 [label="Wave 1:\n10 pilot stores"]; w2 [label="Waves 2-5:\nby country"]; s [label="Pause and\nrollback"]; p -> c; c -> m; m -> w1; w1 -> w2; w1 -> s [style=dashed];
+}

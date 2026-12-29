@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; g [label="Desired state\nin Git"]; a [class="focal", label="Agent compares\ndesired and actual"]; e [label="Actual state\nin the estate"]; c [label="Apply changes\nto match"]; r [label="Report status\nand drift"]; g -> a; e -> a; a -> c; c -> e; a -> r;
+}

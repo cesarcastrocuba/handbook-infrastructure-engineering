@@ -1,0 +1,2109 @@
+{
+  "commit": "ad1e496e2523c2d96a97fea3c9c674915925faac",
+  "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
+  "products": {
+    "amazon-cloudwatch": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Amazon CloudWatch",
+      "status": "active",
+      "url": "https://aws.amazon.com/cloudwatch/"
+    },
+    "amazon-ecr": {
+      "category": "container-registries",
+      "licence": "proprietary service",
+      "name": "Amazon ECR",
+      "status": "active",
+      "url": "https://aws.amazon.com/ecr/"
+    },
+    "amazon-eks": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Amazon EKS",
+      "status": "active",
+      "url": "https://aws.amazon.com/eks/"
+    },
+    "amazon-route-53": {
+      "category": "dns",
+      "licence": "proprietary service",
+      "name": "Amazon Route 53",
+      "status": "active",
+      "url": "https://aws.amazon.com/route53/"
+    },
+    "ansible": {
+      "category": "fleet-gitops-and-configuration",
+      "licence": "GPL-3.0",
+      "name": "Ansible",
+      "status": "active",
+      "url": "https://www.ansible.com/"
+    },
+    "antrea": {
+      "category": "kubernetes-network-plugins",
+      "licence": "Apache-2.0",
+      "name": "Antrea",
+      "status": "active",
+      "url": "https://antrea.io/"
+    },
+    "argo-cd": {
+      "category": "gitops",
+      "licence": "Apache-2.0",
+      "name": "Argo CD",
+      "status": "active",
+      "url": "https://argo-cd.readthedocs.io/"
+    },
+    "atlantis": {
+      "category": "infrastructure-code-run-controllers",
+      "licence": "Apache-2.0",
+      "name": "Atlantis",
+      "status": "active",
+      "url": "https://www.runatlantis.io/"
+    },
+    "aws-account-factory-for-terraform": {
+      "category": "account-vending",
+      "licence": "Apache-2.0",
+      "name": "AWS Control Tower Account Factory for Terraform",
+      "status": "active",
+      "url": "https://docs.aws.amazon.com/controltower/latest/userguide/aft-overview.html"
+    },
+    "aws-cdk": {
+      "category": "infrastructure-code",
+      "licence": "Apache-2.0",
+      "name": "AWS CDK",
+      "status": "active",
+      "url": "https://aws.amazon.com/cdk/"
+    },
+    "aws-cli": {
+      "category": "cloud-command-lines",
+      "licence": "Apache-2.0",
+      "name": "AWS CLI",
+      "status": "active",
+      "url": "https://aws.amazon.com/cli/"
+    },
+    "aws-cloudformation": {
+      "category": "infrastructure-code",
+      "licence": "proprietary service",
+      "name": "AWS CloudFormation",
+      "status": "active",
+      "url": "https://aws.amazon.com/cloudformation/"
+    },
+    "aws-config": {
+      "category": "cloud-native-inventories",
+      "licence": "proprietary service",
+      "name": "AWS Config",
+      "status": "active",
+      "url": "https://aws.amazon.com/config/"
+    },
+    "aws-control-tower": {
+      "category": "provider-landing-zone-services-and-accelerators",
+      "licence": "proprietary service",
+      "name": "AWS Control Tower",
+      "status": "active",
+      "url": "https://aws.amazon.com/controltower/"
+    },
+    "aws-controllers-for-kubernetes": {
+      "category": "cloud-resources-from-kubernetes",
+      "licence": "Apache-2.0",
+      "name": "AWS Controllers for Kubernetes",
+      "status": "active",
+      "url": "https://aws-controllers-k8s.github.io/community/"
+    },
+    "aws-ec2-image-builder": {
+      "category": "machine-image-builders",
+      "licence": "proprietary service",
+      "name": "AWS EC2 Image Builder",
+      "status": "active",
+      "url": "https://aws.amazon.com/image-builder/"
+    },
+    "aws-mcp-servers": {
+      "category": "mcp-servers",
+      "licence": "Apache-2.0",
+      "name": "AWS MCP Servers",
+      "status": "active",
+      "url": "https://github.com/awslabs/mcp"
+    },
+    "aws-secrets-manager": {
+      "category": "secrets",
+      "licence": "proprietary service",
+      "name": "AWS Secrets Manager",
+      "status": "active",
+      "url": "https://aws.amazon.com/secrets-manager/"
+    },
+    "aws-systems-manager-session-manager": {
+      "category": "managed-sessions",
+      "licence": "proprietary service",
+      "name": "AWS Systems Manager Session Manager",
+      "status": "active",
+      "url": "https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html"
+    },
+    "azure-bastion": {
+      "category": "managed-sessions",
+      "licence": "proprietary service",
+      "name": "Azure Bastion",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/bastion/"
+    },
+    "azure-bicep": {
+      "category": "infrastructure-code",
+      "licence": "MIT",
+      "name": "Azure Bicep",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/azure-resource-manager/bicep/"
+    },
+    "azure-cli": {
+      "category": "cloud-command-lines",
+      "licence": "MIT",
+      "name": "Azure CLI",
+      "status": "active",
+      "url": "https://learn.microsoft.com/cli/azure/"
+    },
+    "azure-container-registry": {
+      "category": "container-registries",
+      "licence": "proprietary service",
+      "name": "Azure Container Registry",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/container-registry/"
+    },
+    "azure-dns": {
+      "category": "dns",
+      "licence": "proprietary service",
+      "name": "Azure DNS",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/dns/"
+    },
+    "azure-key-vault": {
+      "category": "key-management",
+      "licence": "proprietary service",
+      "name": "Azure Key Vault",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/key-vault/"
+    },
+    "azure-kubernetes-fleet-manager": {
+      "category": "kubernetes-fleet",
+      "licence": "proprietary service",
+      "name": "Azure Kubernetes Fleet Manager",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/kubernetes-fleet/"
+    },
+    "azure-kubernetes-service": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Azure Kubernetes Service",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/aks/"
+    },
+    "azure-landing-zones": {
+      "category": "provider-landing-zone-services-and-accelerators",
+      "licence": "MIT (reference code) / guidance",
+      "name": "Azure Landing Zones",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/"
+    },
+    "azure-mcp-server": {
+      "category": "mcp-servers",
+      "licence": "MIT",
+      "name": "Azure MCP Server",
+      "status": "active",
+      "url": "https://github.com/microsoft/mcp"
+    },
+    "azure-monitor": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Azure Monitor",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/azure-monitor/"
+    },
+    "azure-policy": {
+      "category": "cloud-governance-rules",
+      "licence": "proprietary service",
+      "name": "Azure Policy",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/governance/policy/"
+    },
+    "azure-resource-graph": {
+      "category": "cloud-native-inventories",
+      "licence": "proprietary service",
+      "name": "Azure Resource Graph",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/governance/resource-graph/"
+    },
+    "azure-service-operator": {
+      "category": "cloud-resources-from-kubernetes",
+      "licence": "MIT",
+      "name": "Azure Service Operator",
+      "status": "active",
+      "url": "https://azure.github.io/azure-service-operator/"
+    },
+    "azure-vm-image-builder": {
+      "category": "machine-image-builders",
+      "licence": "proprietary service",
+      "name": "Azure VM Image Builder",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/virtual-machines/image-builder-overview"
+    },
+    "batfish": {
+      "category": "network-analysis",
+      "licence": "Apache-2.0",
+      "name": "Batfish",
+      "status": "active",
+      "url": "https://www.batfish.org/"
+    },
+    "bind9": {
+      "category": "dns-servers",
+      "licence": "MPL-2.0",
+      "name": "BIND 9",
+      "status": "active",
+      "url": "https://www.isc.org/bind/"
+    },
+    "bootc": {
+      "category": "bootable-container-tooling",
+      "licence": "Apache-2.0 or MIT",
+      "name": "bootc",
+      "status": "active",
+      "url": "https://bootc-dev.github.io/bootc/"
+    },
+    "bottlerocket": {
+      "category": "container-optimized-hosts",
+      "licence": "Apache-2.0 or MIT",
+      "name": "Bottlerocket",
+      "status": "active",
+      "url": "https://bottlerocket.dev/"
+    },
+    "buildah": {
+      "category": "image-build-tools",
+      "licence": "Apache-2.0",
+      "name": "Buildah",
+      "status": "active",
+      "url": "https://buildah.io/"
+    },
+    "buildkit": {
+      "category": "image-build-tools",
+      "licence": "Apache-2.0",
+      "name": "BuildKit",
+      "status": "active",
+      "url": "https://github.com/moby/buildkit"
+    },
+    "calico": {
+      "category": "network-plugin",
+      "licence": "Apache-2.0; enterprise editions are commercial",
+      "name": "Calico",
+      "status": "active",
+      "url": "https://docs.tigera.io/calico/latest/about/"
+    },
+    "cert-manager": {
+      "category": "certificate-management",
+      "licence": "Apache-2.0",
+      "name": "cert-manager",
+      "status": "active",
+      "url": "https://cert-manager.io/"
+    },
+    "certbot": {
+      "category": "certificate-management",
+      "licence": "Apache-2.0",
+      "name": "Certbot",
+      "status": "active",
+      "url": "https://certbot.eff.org/"
+    },
+    "chainguard-containers": {
+      "category": "hardened-and-minimal-container-images",
+      "licence": "proprietary subscription",
+      "name": "Chainguard Containers",
+      "status": "active",
+      "url": "https://www.chainguard.dev/containers"
+    },
+    "checkov": {
+      "category": "infrastructure-security-scanners",
+      "licence": "Apache-2.0",
+      "name": "Checkov",
+      "status": "active",
+      "url": "https://www.checkov.io/"
+    },
+    "chef": {
+      "category": "configuration-management",
+      "licence": "Apache-2.0 and commercial",
+      "name": "Chef",
+      "status": "active",
+      "url": "https://www.chef.io/"
+    },
+    "cilium": {
+      "category": "network-plugin",
+      "licence": "Apache-2.0",
+      "name": "Cilium",
+      "status": "active",
+      "url": "https://cilium.io/"
+    },
+    "claude-code": {
+      "category": "coding-agents",
+      "licence": "Commercial",
+      "name": "Claude Code",
+      "status": "active",
+      "url": "https://www.anthropic.com/claude-code"
+    },
+    "cloud-custodian": {
+      "category": "open-source-policy-engines-for-guardrails",
+      "licence": "Apache-2.0",
+      "name": "Cloud Custodian",
+      "status": "active",
+      "url": "https://cloudcustodian.io/"
+    },
+    "cloud-hypervisor": {
+      "category": "microvm",
+      "licence": "Apache-2.0 or BSD-3-Clause",
+      "name": "Cloud Hypervisor",
+      "status": "active",
+      "url": "https://www.cloudhypervisor.org/"
+    },
+    "cloud-init": {
+      "category": "first-boot-configuration",
+      "licence": "Apache-2.0 or GPL-3.0",
+      "name": "cloud-init",
+      "status": "active",
+      "url": "https://cloud-init.io/"
+    },
+    "cloudnativepg": {
+      "category": "database-operator",
+      "licence": "Apache-2.0",
+      "name": "CloudNativePG",
+      "status": "active",
+      "url": "https://cloudnative-pg.io/"
+    },
+    "coder": {
+      "category": "development-environments",
+      "licence": "AGPL-3.0 and commercial",
+      "name": "Coder",
+      "status": "active",
+      "url": "https://coder.com/"
+    },
+    "config-connector": {
+      "category": "cloud-resources-from-kubernetes",
+      "licence": "Apache-2.0",
+      "name": "Config Connector",
+      "status": "active",
+      "url": "https://cloud.google.com/config-connector/docs/overview"
+    },
+    "conftest": {
+      "category": "policy-engines",
+      "licence": "Apache-2.0",
+      "name": "Conftest",
+      "status": "active",
+      "url": "https://www.conftest.dev/"
+    },
+    "containerd": {
+      "category": "container-runtimes",
+      "licence": "Apache-2.0",
+      "name": "containerd",
+      "status": "active",
+      "url": "https://containerd.io/"
+    },
+    "containerlab": {
+      "category": "network-labs",
+      "licence": "BSD-3-Clause",
+      "name": "Containerlab",
+      "status": "active",
+      "url": "https://containerlab.dev/"
+    },
+    "coredns": {
+      "category": "dns-servers",
+      "licence": "Apache-2.0",
+      "name": "CoreDNS",
+      "status": "active",
+      "url": "https://coredns.io/"
+    },
+    "cri-o": {
+      "category": "container-runtimes",
+      "licence": "Apache-2.0",
+      "name": "CRI-O",
+      "status": "active",
+      "url": "https://cri-o.io/"
+    },
+    "crossplane": {
+      "category": "infrastructure-code",
+      "licence": "Apache-2.0",
+      "name": "Crossplane",
+      "status": "active",
+      "url": "https://www.crossplane.io/"
+    },
+    "datadog": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Datadog",
+      "status": "active",
+      "url": "https://www.datadoghq.com/"
+    },
+    "daytona": {
+      "category": "agent-sandbox",
+      "licence": "AGPL-3.0; hosted service commercial",
+      "name": "Daytona",
+      "status": "active",
+      "url": "https://www.daytona.io/"
+    },
+    "debian": {
+      "category": "enterprise-linux-distributions",
+      "licence": "open source (DFSG)",
+      "name": "Debian",
+      "status": "active",
+      "url": "https://www.debian.org/"
+    },
+    "dependabot": {
+      "category": "dependency-updates",
+      "licence": "Commercial (included in GitHub)",
+      "name": "Dependabot",
+      "status": "active",
+      "url": "https://docs.github.com/en/code-security/dependabot"
+    },
+    "dev-containers": {
+      "category": "development-environments",
+      "licence": "open specification",
+      "name": "Dev Containers",
+      "status": "active",
+      "url": "https://containers.dev/"
+    },
+    "distroless": {
+      "category": "open-source-minimal-images",
+      "licence": "Apache-2.0",
+      "name": "Distroless",
+      "status": "active",
+      "url": "https://github.com/GoogleContainerTools/distroless"
+    },
+    "docker-hardened-images": {
+      "category": "hardened-and-minimal-container-images",
+      "licence": "proprietary (verify licence terms)",
+      "name": "Docker Hardened Images",
+      "status": "active",
+      "url": "https://www.docker.com/products/hardened-images/"
+    },
+    "docker-sandboxes": {
+      "category": "agent-sandbox",
+      "licence": "proprietary",
+      "name": "Docker Sandboxes",
+      "status": "active",
+      "url": "https://docs.docker.com/ai/sandboxes/"
+    },
+    "dynatrace": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Dynatrace",
+      "status": "active",
+      "url": "https://www.dynatrace.com/"
+    },
+    "e2b": {
+      "category": "agent-sandbox",
+      "licence": "Apache-2.0; hosted service commercial",
+      "name": "E2B",
+      "status": "active",
+      "url": "https://e2b.dev/"
+    },
+    "envoy": {
+      "category": "proxies",
+      "licence": "Apache-2.0",
+      "name": "Envoy",
+      "status": "active",
+      "url": "https://www.envoyproxy.io/"
+    },
+    "external-secrets-operator": {
+      "category": "secrets-management",
+      "licence": "Apache-2.0",
+      "name": "External Secrets Operator",
+      "status": "active",
+      "url": "https://external-secrets.io/"
+    },
+    "externaldns": {
+      "category": "kubernetes-dns",
+      "licence": "Apache-2.0",
+      "name": "ExternalDNS",
+      "status": "active",
+      "url": "https://github.com/kubernetes-sigs/external-dns"
+    },
+    "fedora-coreos": {
+      "category": "container-optimized-hosts",
+      "licence": "open source (various)",
+      "name": "Fedora CoreOS",
+      "status": "active",
+      "url": "https://fedoraproject.org/coreos/"
+    },
+    "firecracker": {
+      "category": "microvm",
+      "licence": "Apache-2.0",
+      "name": "Firecracker",
+      "status": "active",
+      "url": "https://firecracker-microvm.github.io/"
+    },
+    "flannel": {
+      "category": "kubernetes-network-plugins",
+      "licence": "Apache-2.0",
+      "name": "Flannel",
+      "status": "active",
+      "url": "https://github.com/flannel-io/flannel"
+    },
+    "flatcar-container-linux": {
+      "category": "container-optimized-hosts",
+      "licence": "open source (various)",
+      "name": "Flatcar Container Linux",
+      "status": "active",
+      "url": "https://www.flatcar.org/"
+    },
+    "fluent-bit": {
+      "category": "telemetry",
+      "licence": "Apache-2.0",
+      "name": "Fluent Bit",
+      "status": "active",
+      "url": "https://fluentbit.io/"
+    },
+    "flux": {
+      "category": "fleet-gitops-and-configuration",
+      "licence": "Apache-2.0",
+      "name": "Flux",
+      "status": "active",
+      "url": "https://fluxcd.io/"
+    },
+    "gemini-cli": {
+      "category": "coding-agents",
+      "licence": "Apache-2.0",
+      "name": "Gemini CLI",
+      "status": "active",
+      "url": "https://github.com/google-gemini/gemini-cli"
+    },
+    "github-codespaces": {
+      "category": "development-environments",
+      "licence": "proprietary service",
+      "name": "GitHub Codespaces",
+      "status": "active",
+      "url": "https://github.com/features/codespaces"
+    },
+    "github-copilot-coding-agent": {
+      "category": "coding-agents",
+      "licence": "Commercial",
+      "name": "GitHub Copilot coding agent",
+      "status": "active",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent"
+    },
+    "gitleaks": {
+      "category": "secret-scanning",
+      "licence": "MIT",
+      "name": "Gitleaks",
+      "status": "active",
+      "url": "https://gitleaks.io/"
+    },
+    "google-artifact-registry": {
+      "category": "container-registries",
+      "licence": "proprietary service",
+      "name": "Google Artifact Registry",
+      "status": "active",
+      "url": "https://cloud.google.com/artifact-registry"
+    },
+    "google-cloud-asset-inventory": {
+      "category": "cloud-native-inventories",
+      "licence": "proprietary service",
+      "name": "Google Cloud Asset Inventory",
+      "status": "active",
+      "url": "https://cloud.google.com/asset-inventory/docs/overview"
+    },
+    "google-cloud-cli": {
+      "category": "cloud-command-lines",
+      "licence": "Apache-2.0",
+      "name": "Google Cloud CLI",
+      "status": "active",
+      "url": "https://cloud.google.com/cli"
+    },
+    "google-cloud-dns": {
+      "category": "dns",
+      "licence": "proprietary service",
+      "name": "Cloud DNS",
+      "status": "active",
+      "url": "https://cloud.google.com/dns"
+    },
+    "google-cloud-foundation-fabric": {
+      "category": "provider-landing-zone-services-and-accelerators",
+      "licence": "Apache-2.0",
+      "name": "Google Cloud Foundation Fabric",
+      "status": "active",
+      "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric"
+    },
+    "google-cloud-iap": {
+      "category": "managed-sessions",
+      "licence": "proprietary service",
+      "name": "Google Cloud Identity-Aware Proxy",
+      "status": "active",
+      "url": "https://cloud.google.com/iap"
+    },
+    "google-cloud-observability": {
+      "category": "observability",
+      "licence": "proprietary service",
+      "name": "Google Cloud Observability",
+      "status": "active",
+      "url": "https://cloud.google.com/products/observability"
+    },
+    "google-kubernetes-engine": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Google Kubernetes Engine",
+      "status": "active",
+      "url": "https://cloud.google.com/kubernetes-engine"
+    },
+    "google-secret-manager": {
+      "category": "secrets",
+      "licence": "proprietary service",
+      "name": "Secret Manager",
+      "status": "active",
+      "url": "https://cloud.google.com/secret-manager"
+    },
+    "grafana-cloud": {
+      "category": "observability",
+      "licence": "proprietary service; Grafana is AGPL-3.0",
+      "name": "Grafana Cloud",
+      "status": "active",
+      "url": "https://grafana.com/products/cloud/"
+    },
+    "grafana-loki": {
+      "category": "log-stores",
+      "licence": "AGPL-3.0",
+      "name": "Grafana Loki",
+      "status": "active",
+      "url": "https://grafana.com/oss/loki/"
+    },
+    "grype": {
+      "category": "image-scanners",
+      "licence": "Apache-2.0",
+      "name": "Grype",
+      "status": "active",
+      "url": "https://github.com/anchore/grype"
+    },
+    "gvisor": {
+      "category": "sandboxed-runtime",
+      "licence": "Apache-2.0",
+      "name": "gVisor",
+      "status": "active",
+      "url": "https://gvisor.dev/"
+    },
+    "haproxy": {
+      "category": "proxies",
+      "licence": "GPL-2.0",
+      "name": "HAProxy",
+      "status": "active",
+      "url": "https://www.haproxy.org/"
+    },
+    "harbor": {
+      "category": "container-registries",
+      "licence": "Apache-2.0",
+      "name": "Harbor",
+      "status": "active",
+      "url": "https://goharbor.io/"
+    },
+    "hashicorp-boundary": {
+      "category": "access-platforms",
+      "licence": "BUSL-1.1 and commercial",
+      "name": "HashiCorp Boundary",
+      "status": "active",
+      "url": "https://www.boundaryproject.io/"
+    },
+    "hashicorp-vault": {
+      "category": "secrets",
+      "licence": "BUSL-1.1; enterprise editions are commercial",
+      "name": "HashiCorp Vault",
+      "status": "active",
+      "url": "https://developer.hashicorp.com/vault"
+    },
+    "hcp-terraform": {
+      "category": "infrastructure-code-run-controllers",
+      "licence": "proprietary service",
+      "name": "HCP Terraform",
+      "status": "active",
+      "url": "https://www.hashicorp.com/products/terraform"
+    },
+    "holmesgpt": {
+      "category": "ai-diagnosis",
+      "licence": "MIT",
+      "name": "HolmesGPT",
+      "status": "active",
+      "url": "https://github.com/robusta-dev/holmesgpt"
+    },
+    "iperf3": {
+      "category": "network-diagnostics",
+      "licence": "BSD-3-Clause",
+      "name": "iperf3",
+      "status": "active",
+      "url": "https://software.es.net/iperf/"
+    },
+    "jaeger": {
+      "category": "trace-stores",
+      "licence": "Apache-2.0",
+      "name": "Jaeger",
+      "status": "active",
+      "url": "https://www.jaegertracing.io/"
+    },
+    "k3s": {
+      "category": "lightweight-kubernetes-for-the-edge",
+      "licence": "Apache-2.0",
+      "name": "K3s",
+      "status": "active",
+      "url": "https://k3s.io/"
+    },
+    "k8sgpt": {
+      "category": "ai-diagnosis",
+      "licence": "Apache-2.0",
+      "name": "K8sGPT",
+      "status": "active",
+      "url": "https://k8sgpt.ai/"
+    },
+    "k9s": {
+      "category": "kubernetes-clients",
+      "licence": "Apache-2.0",
+      "name": "k9s",
+      "status": "active",
+      "url": "https://k9scli.io/"
+    },
+    "karpenter": {
+      "category": "autoscaling",
+      "licence": "Apache-2.0",
+      "name": "Karpenter",
+      "status": "active",
+      "url": "https://karpenter.sh/"
+    },
+    "kata-containers": {
+      "category": "sandboxed-runtime",
+      "licence": "Apache-2.0",
+      "name": "Kata Containers",
+      "status": "active",
+      "url": "https://katacontainers.io/"
+    },
+    "keda": {
+      "category": "autoscaling",
+      "licence": "Apache-2.0",
+      "name": "KEDA",
+      "status": "active",
+      "url": "https://keda.sh/"
+    },
+    "kics": {
+      "category": "infrastructure-security-scanners",
+      "licence": "Apache-2.0",
+      "name": "KICS",
+      "status": "active",
+      "url": "https://kics.io/"
+    },
+    "kserve": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "KServe",
+      "status": "active",
+      "url": "https://kserve.github.io/website/"
+    },
+    "kube-bench": {
+      "category": "configuration-scanning",
+      "licence": "Apache-2.0",
+      "name": "kube-bench",
+      "status": "active",
+      "url": "https://github.com/aquasecurity/kube-bench"
+    },
+    "kubectl": {
+      "category": "kubernetes-clients",
+      "licence": "Apache-2.0",
+      "name": "kubectl",
+      "status": "active",
+      "url": "https://kubernetes.io/docs/reference/kubectl/"
+    },
+    "kubernetes-cluster-autoscaler": {
+      "category": "autoscaling",
+      "licence": "Apache-2.0",
+      "name": "Cluster Autoscaler",
+      "status": "active",
+      "url": "https://github.com/kubernetes/autoscaler"
+    },
+    "kubernetes-vertical-pod-autoscaler": {
+      "category": "pod-autoscalers",
+      "licence": "Apache-2.0",
+      "name": "Vertical Pod Autoscaler",
+      "status": "active",
+      "url": "https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler"
+    },
+    "kubevirt": {
+      "category": "virtual-machines-on-kubernetes",
+      "licence": "Apache-2.0",
+      "name": "KubeVirt",
+      "status": "active",
+      "url": "https://kubevirt.io/"
+    },
+    "kueue": {
+      "category": "batch-scheduling",
+      "licence": "Apache-2.0",
+      "name": "Kueue",
+      "status": "active",
+      "url": "https://kueue.sigs.k8s.io/"
+    },
+    "kyverno": {
+      "category": "kubernetes-admission-policies",
+      "licence": "Apache-2.0",
+      "name": "Kyverno",
+      "status": "active",
+      "url": "https://kyverno.io/"
+    },
+    "lens": {
+      "category": "kubernetes-clients",
+      "licence": "proprietary",
+      "name": "Lens",
+      "status": "active",
+      "url": "https://k8slens.dev/"
+    },
+    "librenms": {
+      "category": "network-monitoring",
+      "licence": "GPL-3.0",
+      "name": "LibreNMS",
+      "status": "active",
+      "url": "https://www.librenms.org/"
+    },
+    "llm-d": {
+      "category": "model-serving",
+      "licence": "Apache-2.0",
+      "name": "llm-d",
+      "status": "active",
+      "url": "https://llm-d.ai/"
+    },
+    "longhorn": {
+      "category": "kubernetes-storage",
+      "licence": "Apache-2.0",
+      "name": "Longhorn",
+      "status": "active",
+      "url": "https://longhorn.io/"
+    },
+    "microsoft-hyper-v": {
+      "category": "commercial-virtualization-platforms",
+      "licence": "proprietary",
+      "name": "Microsoft Hyper-V",
+      "status": "active",
+      "url": "https://learn.microsoft.com/windows-server/virtualization/hyper-v/"
+    },
+    "modal-sandboxes": {
+      "category": "agent-sandbox",
+      "licence": "proprietary service",
+      "name": "Modal Sandboxes",
+      "status": "active",
+      "url": "https://modal.com/docs/guide/sandbox"
+    },
+    "mtr": {
+      "category": "network-diagnostics",
+      "licence": "GPL-2.0",
+      "name": "mtr",
+      "status": "active",
+      "url": "https://github.com/traviscross/mtr"
+    },
+    "napalm": {
+      "category": "network-automation",
+      "licence": "Apache-2.0",
+      "name": "NAPALM",
+      "status": "active",
+      "url": "https://napalm-automation.net/"
+    },
+    "nautobot": {
+      "category": "network-source-of-truth",
+      "licence": "Apache-2.0",
+      "name": "Nautobot",
+      "status": "active",
+      "url": "https://networktocode.com/nautobot/"
+    },
+    "netbox": {
+      "category": "open-source-asset-and-infrastructure-records",
+      "licence": "Apache-2.0",
+      "name": "NetBox",
+      "status": "active",
+      "url": "https://github.com/netbox-community/netbox"
+    },
+    "nginx": {
+      "category": "proxies",
+      "licence": "BSD-2-Clause",
+      "name": "NGINX",
+      "status": "active",
+      "url": "https://nginx.org/"
+    },
+    "nornir": {
+      "category": "network-automation",
+      "licence": "Apache-2.0",
+      "name": "Nornir",
+      "status": "active",
+      "url": "https://nornir.tech/"
+    },
+    "nutanix-ahv": {
+      "category": "commercial-virtualization-platforms",
+      "licence": "proprietary",
+      "name": "Nutanix AHV",
+      "status": "active",
+      "url": "https://www.nutanix.com/products/ahv"
+    },
+    "nvidia-gpu-operator": {
+      "category": "accelerator-operators",
+      "licence": "Apache-2.0",
+      "name": "NVIDIA GPU Operator",
+      "status": "active",
+      "url": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/index.html"
+    },
+    "oci-cli": {
+      "category": "cloud-command-lines",
+      "licence": "UPL-1.0 or Apache-2.0",
+      "name": "OCI CLI",
+      "status": "active",
+      "url": "https://docs.oracle.com/iaas/Content/API/Concepts/cliconcepts.htm"
+    },
+    "oci-landing-zones": {
+      "category": "provider-landing-zone-services-and-accelerators",
+      "licence": "UPL-1.0",
+      "name": "OCI Landing Zones",
+      "status": "active",
+      "url": "https://github.com/oci-landing-zones"
+    },
+    "opa-gatekeeper": {
+      "category": "kubernetes-admission-policies",
+      "licence": "Apache-2.0",
+      "name": "OPA Gatekeeper",
+      "status": "active",
+      "url": "https://open-policy-agent.github.io/gatekeeper/"
+    },
+    "open-cluster-management": {
+      "category": "kubernetes-fleet",
+      "licence": "Apache-2.0",
+      "name": "Open Cluster Management",
+      "status": "active",
+      "url": "https://open-cluster-management.io/"
+    },
+    "open-policy-agent": {
+      "category": "open-source-policy-engines-for-guardrails",
+      "licence": "Apache-2.0",
+      "name": "Open Policy Agent",
+      "status": "active",
+      "url": "https://www.openpolicyagent.org/"
+    },
+    "openai-codex": {
+      "category": "coding-agents",
+      "licence": "Commercial; CLI Apache-2.0",
+      "name": "OpenAI Codex",
+      "status": "active",
+      "url": "https://openai.com/codex/"
+    },
+    "openbao": {
+      "category": "secrets",
+      "licence": "MPL-2.0",
+      "name": "OpenBao",
+      "status": "active",
+      "url": "https://openbao.org/"
+    },
+    "openebs": {
+      "category": "kubernetes-storage",
+      "licence": "Apache-2.0",
+      "name": "OpenEBS",
+      "status": "active",
+      "url": "https://openebs.io/"
+    },
+    "openshift-virtualization": {
+      "category": "virtual-machines-on-kubernetes",
+      "licence": "proprietary subscription",
+      "name": "Red Hat OpenShift Virtualization",
+      "status": "active",
+      "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization"
+    },
+    "opentelemetry-collector": {
+      "category": "telemetry",
+      "licence": "Apache-2.0",
+      "name": "OpenTelemetry Collector",
+      "status": "active",
+      "url": "https://opentelemetry.io/docs/collector/"
+    },
+    "opentofu": {
+      "category": "infrastructure-code",
+      "licence": "MPL-2.0",
+      "name": "OpenTofu",
+      "status": "active",
+      "url": "https://opentofu.org/"
+    },
+    "oracle-kubernetes-engine": {
+      "category": "managed-kubernetes",
+      "licence": "proprietary service",
+      "name": "Oracle Kubernetes Engine",
+      "status": "active",
+      "url": "https://www.oracle.com/cloud/cloud-native/kubernetes-engine/"
+    },
+    "packer": {
+      "category": "image-build-tools",
+      "licence": "BUSL-1.1",
+      "name": "Packer",
+      "status": "active",
+      "url": "https://www.packer.io/"
+    },
+    "percona-operators": {
+      "category": "database-operator",
+      "licence": "Apache-2.0",
+      "name": "Percona Operators",
+      "status": "active",
+      "url": "https://www.percona.com/software/percona-operators"
+    },
+    "portworx": {
+      "category": "kubernetes-storage",
+      "licence": "commercial",
+      "name": "Portworx",
+      "status": "active",
+      "url": "https://portworx.com/"
+    },
+    "powerdns": {
+      "category": "dns-servers",
+      "licence": "GPL-2.0",
+      "name": "PowerDNS",
+      "status": "active",
+      "url": "https://www.powerdns.com/"
+    },
+    "prometheus": {
+      "category": "telemetry",
+      "licence": "Apache-2.0",
+      "name": "Prometheus",
+      "status": "active",
+      "url": "https://prometheus.io/"
+    },
+    "proxmox-ve": {
+      "category": "open-source-virtualization",
+      "licence": "AGPL-3.0",
+      "name": "Proxmox Virtual Environment",
+      "status": "active",
+      "url": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview"
+    },
+    "pulumi": {
+      "category": "infrastructure-code",
+      "licence": "Apache-2.0; cloud service is commercial",
+      "name": "Pulumi",
+      "status": "active",
+      "url": "https://www.pulumi.com/"
+    },
+    "puppet": {
+      "category": "configuration-management",
+      "licence": "Apache-2.0 and commercial",
+      "name": "Puppet",
+      "status": "active",
+      "url": "https://www.puppet.com/"
+    },
+    "rancher-fleet": {
+      "category": "fleet-gitops-and-configuration",
+      "licence": "Apache-2.0",
+      "name": "Fleet",
+      "status": "active",
+      "url": "https://fleet.rancher.io/"
+    },
+    "red-hat-hardened-images": {
+      "category": "hardened-and-minimal-container-images",
+      "licence": "proprietary (Project Hummingbird)",
+      "name": "Red Hat Hardened Images",
+      "status": "active",
+      "url": "https://www.redhat.com/en/blog/red-hat-hardened-images"
+    },
+    "renovate": {
+      "category": "dependency-updates",
+      "licence": "AGPL-3.0",
+      "name": "Renovate",
+      "status": "active",
+      "url": "https://docs.renovatebot.com/"
+    },
+    "rhel": {
+      "category": "enterprise-linux-distributions",
+      "licence": "proprietary subscription",
+      "name": "Red Hat Enterprise Linux",
+      "status": "active",
+      "url": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
+    },
+    "rook": {
+      "category": "kubernetes-storage",
+      "licence": "Apache-2.0",
+      "name": "Rook",
+      "status": "active",
+      "url": "https://rook.io/"
+    },
+    "salt": {
+      "category": "configuration-management",
+      "licence": "Apache-2.0",
+      "name": "Salt",
+      "status": "active",
+      "url": "https://saltproject.io/"
+    },
+    "secrets-store-csi-driver": {
+      "category": "secrets-management",
+      "licence": "Apache-2.0",
+      "name": "Secrets Store CSI Driver",
+      "status": "active",
+      "url": "https://secrets-store-csi-driver.sigs.k8s.io/"
+    },
+    "sglang": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "SGLang",
+      "status": "active",
+      "url": "https://docs.sglang.ai/"
+    },
+    "sles": {
+      "category": "enterprise-linux-distributions",
+      "licence": "proprietary subscription",
+      "name": "SUSE Linux Enterprise Server",
+      "status": "active",
+      "url": "https://www.suse.com/products/server/"
+    },
+    "sops": {
+      "category": "encrypted-files",
+      "licence": "MPL-2.0",
+      "name": "SOPS",
+      "status": "active",
+      "url": "https://getsops.io/"
+    },
+    "spacelift": {
+      "category": "infrastructure-code-run-controllers",
+      "licence": "proprietary service",
+      "name": "Spacelift",
+      "status": "active",
+      "url": "https://spacelift.io/"
+    },
+    "step-ca": {
+      "category": "certificate-authorities",
+      "licence": "Apache-2.0",
+      "name": "step-ca",
+      "status": "active",
+      "url": "https://smallstep.com/docs/step-ca/"
+    },
+    "strongswan": {
+      "category": "vpn",
+      "licence": "GPL-2.0",
+      "name": "strongSwan",
+      "status": "active",
+      "url": "https://www.strongswan.org/"
+    },
+    "syft": {
+      "category": "image-scanners",
+      "licence": "Apache-2.0",
+      "name": "Syft",
+      "status": "active",
+      "url": "https://github.com/anchore/syft"
+    },
+    "talos-linux": {
+      "category": "container-optimized-hosts",
+      "licence": "MPL-2.0",
+      "name": "Talos Linux",
+      "status": "active",
+      "url": "https://www.talos.dev/"
+    },
+    "tcpdump": {
+      "category": "packet-tools",
+      "licence": "BSD-3-Clause",
+      "name": "tcpdump",
+      "status": "active",
+      "url": "https://www.tcpdump.org/"
+    },
+    "teleport": {
+      "category": "access-platforms",
+      "licence": "AGPL-3.0 community edition and commercial",
+      "name": "Teleport",
+      "status": "active",
+      "url": "https://goteleport.com/"
+    },
+    "terraform": {
+      "category": "infrastructure-code",
+      "licence": "BUSL-1.1; cloud service is commercial",
+      "name": "Terraform",
+      "status": "active",
+      "url": "https://developer.hashicorp.com/terraform"
+    },
+    "terraform-docs": {
+      "category": "infrastructure-code-documentation",
+      "licence": "MIT",
+      "name": "terraform-docs",
+      "status": "active",
+      "url": "https://terraform-docs.io/"
+    },
+    "terraform-mcp-server": {
+      "category": "mcp-servers",
+      "licence": "MPL-2.0",
+      "name": "Terraform MCP Server",
+      "status": "active",
+      "url": "https://github.com/hashicorp/terraform-mcp-server"
+    },
+    "terragrunt": {
+      "category": "infrastructure-code-orchestration",
+      "licence": "MIT",
+      "name": "Terragrunt",
+      "status": "active",
+      "url": "https://terragrunt.gruntwork.io/"
+    },
+    "terramate": {
+      "category": "infrastructure-code-orchestration",
+      "licence": "MPL-2.0 and commercial",
+      "name": "Terramate",
+      "status": "active",
+      "url": "https://terramate.io/"
+    },
+    "terratest": {
+      "category": "infrastructure-test-frameworks",
+      "licence": "Apache-2.0",
+      "name": "Terratest",
+      "status": "active",
+      "url": "https://terratest.gruntwork.io/"
+    },
+    "tflint": {
+      "category": "infrastructure-linters",
+      "licence": "MPL-2.0",
+      "name": "TFLint",
+      "status": "active",
+      "url": "https://github.com/terraform-linters/tflint"
+    },
+    "traefik": {
+      "category": "gateway-api",
+      "licence": "MIT",
+      "name": "Traefik Proxy",
+      "status": "active",
+      "url": "https://doc.traefik.io/traefik/"
+    },
+    "trivy": {
+      "category": "image-scanners",
+      "licence": "Apache-2.0",
+      "name": "Trivy",
+      "status": "active",
+      "url": "https://trivy.dev/"
+    },
+    "trufflehog": {
+      "category": "secret-scanning",
+      "licence": "AGPL-3.0",
+      "name": "TruffleHog",
+      "status": "active",
+      "url": "https://trufflesecurity.com/trufflehog"
+    },
+    "ubuntu": {
+      "category": "enterprise-linux-distributions",
+      "licence": "open source (support by subscription)",
+      "name": "Ubuntu",
+      "status": "active",
+      "url": "https://ubuntu.com/"
+    },
+    "unbound": {
+      "category": "dns-servers",
+      "licence": "BSD-3-Clause",
+      "name": "Unbound",
+      "status": "active",
+      "url": "https://nlnetlabs.nl/projects/unbound/about/"
+    },
+    "vector": {
+      "category": "telemetry",
+      "licence": "MPL-2.0",
+      "name": "Vector",
+      "status": "active",
+      "url": "https://vector.dev/"
+    },
+    "veeam-kasten": {
+      "category": "kubernetes-backup",
+      "licence": "proprietary; free edition with limits",
+      "name": "Veeam Kasten",
+      "status": "active",
+      "url": "https://www.veeam.com/products/cloud/kubernetes-data-protection.html"
+    },
+    "velero": {
+      "category": "kubernetes-backup",
+      "licence": "Apache-2.0",
+      "name": "Velero",
+      "status": "active",
+      "url": "https://velero.io/"
+    },
+    "vllm": {
+      "category": "model-server",
+      "licence": "Apache-2.0",
+      "name": "vLLM",
+      "status": "active",
+      "url": "https://docs.vllm.ai/"
+    },
+    "vmware-vsphere": {
+      "category": "commercial-virtualization-platforms",
+      "licence": "proprietary",
+      "name": "VMware vSphere",
+      "status": "active",
+      "url": "https://www.vmware.com/products/cloud-infrastructure/vsphere"
+    },
+    "wireguard": {
+      "category": "vpn",
+      "licence": "GPL-2.0",
+      "name": "WireGuard",
+      "status": "active",
+      "url": "https://www.wireguard.com/"
+    },
+    "wireshark": {
+      "category": "packet-tools",
+      "licence": "GPL-2.0",
+      "name": "Wireshark",
+      "status": "active",
+      "url": "https://www.wireshark.org/"
+    },
+    "wolfi": {
+      "category": "open-source-minimal-images",
+      "licence": "Apache-2.0",
+      "name": "Wolfi",
+      "status": "active",
+      "url": "https://github.com/wolfi-dev"
+    },
+    "xcp-ng": {
+      "category": "open-source-virtualization",
+      "licence": "GPL-2.0",
+      "name": "XCP-ng",
+      "status": "active",
+      "url": "https://xcp-ng.org/"
+    },
+    "zabbix": {
+      "category": "network-monitoring",
+      "licence": "AGPL-3.0",
+      "name": "Zabbix",
+      "status": "active",
+      "url": "https://www.zabbix.com/"
+    }
+  },
+  "schema_version": "1.0",
+  "sources": {
+    "agache-2020-firecracker": {
+      "citation": "Alexandru Agache, Marc Brooker, Andreea Florescu, Alexandra Iordache, Anthony Liguori, Rolf Neugebauer, Phil Piwonka and Diana-Maria Popa. \"Firecracker: Lightweight Virtualization for Serverless Applications\". *17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)*, 2020.",
+      "kind": "article",
+      "label": "Agache et al.",
+      "title": "17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)",
+      "url": "https://www.usenix.org/conference/nsdi20/presentation/agache",
+      "year": 2020
+    },
+    "beyer-2016-site-reliability-engineering": {
+      "aliases": [
+        "Site Reliability Engineering"
+      ],
+      "citation": "Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016.",
+      "kind": "book",
+      "label": "Beyer et al.",
+      "title": "Site Reliability Engineering: How Google Runs Production Systems",
+      "url": "https://sre.google/sre-book/table-of-contents/",
+      "year": 2016
+    },
+    "cabforum-sc081": {
+      "citation": "CA/Browser Forum. *Ballot SC-081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods*. April 2025.",
+      "kind": "guideline",
+      "label": "CA/Browser Forum ballot SC-081",
+      "title": "Ballot SC-081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods",
+      "url": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/",
+      "year": 2025
+    },
+    "cis-benchmarks": {
+      "citation": "Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.",
+      "kind": "guideline",
+      "label": "CIS Benchmarks",
+      "title": "CIS Benchmarks",
+      "url": "https://www.cisecurity.org/cis-benchmarks",
+      "year": 2026
+    },
+    "cni-specification": {
+      "citation": "Container Network Interface project (CNCF). *Container Network Interface (CNI) Specification*. Consulted December 2026.",
+      "kind": "standard",
+      "label": "CNI specification",
+      "title": "Container Network Interface (CNI) Specification",
+      "url": "https://www.cni.dev/docs/spec/",
+      "year": 2026
+    },
+    "donenfeld-2017-wireguard": {
+      "citation": "Donenfeld, J. A. \"WireGuard: Next Generation Kernel Network Tunnel\". *Network and Distributed System Security Symposium (NDSS)*, 2017.",
+      "kind": "article",
+      "label": "Donenfeld (2017)",
+      "title": "Network and Distributed System Security Symposium (NDSS)",
+      "url": "https://www.wireguard.com/papers/wireguard.pdf",
+      "year": 2017
+    },
+    "dora-research-program": {
+      "citation": "DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.",
+      "kind": "web",
+      "label": "DORA",
+      "title": "DORA Research Program and Software Delivery Performance Metrics",
+      "url": "https://dora.dev/",
+      "year": 2026
+    },
+    "ebpf-io": {
+      "citation": "eBPF Foundation. *What is eBPF?* Consulted December 2026.",
+      "kind": "web",
+      "label": "ebpf.io",
+      "title": "What is eBPF?",
+      "url": "https://ebpf.io/what-is-ebpf/",
+      "year": 2026
+    },
+    "etcd-documentation": {
+      "citation": "etcd project (CNCF). *etcd documentation*. Consulted December 2026.",
+      "kind": "web",
+      "label": "etcd documentation",
+      "title": "etcd documentation",
+      "url": "https://etcd.io/docs/",
+      "year": 2026
+    },
+    "fhs-3-0": {
+      "citation": "Linux Foundation. *Filesystem Hierarchy Standard*, version 3.0. 2015.",
+      "kind": "standard",
+      "label": "Filesystem Hierarchy Standard",
+      "title": "Filesystem Hierarchy Standard",
+      "url": "https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html",
+      "year": 2015
+    },
+    "gregg-use-method": {
+      "citation": "Gregg, B. *The USE Method*. Consulted December 2026.",
+      "kind": "web",
+      "label": "Brendan Gregg",
+      "title": "The USE Method",
+      "url": "https://www.brendangregg.com/usemethod.html",
+      "year": 2026
+    },
+    "kubernetes-documentation": {
+      "citation": "The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.",
+      "kind": "web",
+      "label": "Kubernetes documentation",
+      "title": "Kubernetes Documentation",
+      "url": "https://kubernetes.io/docs/home/",
+      "year": 2026
+    },
+    "linux-kvm": {
+      "citation": "KVM project. *Kernel Virtual Machine*, documentation. Consulted December 2026.",
+      "kind": "web",
+      "label": "KVM project",
+      "title": "Kernel Virtual Machine",
+      "url": "https://linux-kvm.org/",
+      "year": 2026
+    },
+    "morris-infrastructure-as-code": {
+      "citation": "Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*, 3rd edition. O'Reilly Media, 2025.",
+      "kind": "book",
+      "label": "Kief Morris",
+      "title": "Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age",
+      "url": "https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed",
+      "year": 2025
+    },
+    "nftables-wiki": {
+      "citation": "Netfilter project. *nftables wiki*. Consulted December 2026.",
+      "kind": "web",
+      "label": "nftables documentation",
+      "title": "nftables wiki",
+      "url": "https://wiki.nftables.org/",
+      "year": 2026
+    },
+    "nist-sp-800-123": {
+      "citation": "NIST SP 800-123. *Guide to General Server Security*. National Institute of Standards and Technology, 2008.",
+      "kind": "guideline",
+      "label": "NIST SP 800-123",
+      "title": "Guide to General Server Security",
+      "url": "https://csrc.nist.gov/pubs/sp/800/123/final",
+      "year": 2008
+    },
+    "nist-sp-800-190": {
+      "citation": "NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and Technology, 2017.",
+      "kind": "guideline",
+      "label": "NIST SP 800-190",
+      "title": "Application Container Security Guide",
+      "url": "https://csrc.nist.gov/pubs/sp/800/190/final",
+      "year": 2017
+    },
+    "oci-image-spec": {
+      "citation": "Open Container Initiative. *OCI Image Format Specification*, version 1.1. 2024.",
+      "kind": "standard",
+      "label": "OCI Image Format",
+      "title": "OCI Image Format Specification",
+      "url": "https://github.com/opencontainers/image-spec",
+      "year": 2024
+    },
+    "openconfig": {
+      "citation": "OpenConfig working group. *OpenConfig* (data models and gNMI specification). Consulted December 2026.",
+      "kind": "web",
+      "label": "OpenConfig",
+      "title": "OpenConfig",
+      "url": "https://www.openconfig.net/",
+      "year": 2026
+    },
+    "opengitops-principles": {
+      "citation": "OpenGitOps (CNCF GitOps Working Group). *GitOps Principles*, version 1.0.0. 2021.",
+      "kind": "framework",
+      "label": "OpenGitOps",
+      "title": "GitOps Principles",
+      "url": "https://opengitops.dev/",
+      "year": 2021
+    },
+    "opentelemetry-specification": {
+      "aliases": [
+        "OpenTelemetry"
+      ],
+      "citation": "OpenTelemetry Authors. *OpenTelemetry Specification*. Cloud Native Computing Foundation.",
+      "kind": "standard",
+      "label": "OpenTelemetry Authors",
+      "title": "OpenTelemetry Specification",
+      "url": "https://opentelemetry.io/docs/specs/otel/"
+    },
+    "owasp-foundation-2025-agentic-ai-threats": {
+      "citation": "OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.",
+      "kind": "web",
+      "title": "Agentic AI: Threats and Mitigations",
+      "year": 2025
+    },
+    "rfc-1034": {
+      "citation": "Mockapetris, P. *Domain Names - Concepts and Facilities*. RFC 1034. IETF, 1987.",
+      "kind": "standard",
+      "label": "RFC 1034",
+      "title": "Domain Names - Concepts and Facilities",
+      "url": "https://www.rfc-editor.org/rfc/rfc1034",
+      "year": 1987
+    },
+    "rfc-1191": {
+      "citation": "Mogul, J. and Deering, S. *Path MTU Discovery*. RFC 1191. IETF, 1990.",
+      "kind": "standard",
+      "label": "RFC 1191",
+      "title": "Path MTU Discovery",
+      "url": "https://www.rfc-editor.org/rfc/rfc1191",
+      "year": 1990
+    },
+    "rfc-1918": {
+      "citation": "Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.",
+      "kind": "standard",
+      "label": "RFC 1918",
+      "title": "Address Allocation for Private Internets",
+      "url": "https://www.rfc-editor.org/rfc/rfc1918",
+      "year": 1918
+    },
+    "rfc-3411": {
+      "citation": "Harrington, D., Presuhn, R. and Wijnen, B. *An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks*. RFC 3411. IETF, 2002.",
+      "kind": "standard",
+      "label": "RFC 3411",
+      "title": "An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks",
+      "url": "https://www.rfc-editor.org/rfc/rfc3411",
+      "year": 2002
+    },
+    "rfc-4271": {
+      "citation": "Rekhter, Y. (ed.), Li, T. (ed.) and Hares, S. (ed.). *A Border Gateway Protocol 4 (BGP-4)*. RFC 4271. IETF, 2006.",
+      "kind": "standard",
+      "label": "RFC 4271",
+      "title": "A Border Gateway Protocol 4 (BGP-4)",
+      "url": "https://www.rfc-editor.org/rfc/rfc4271",
+      "year": 2006
+    },
+    "rfc-4301": {
+      "citation": "Kent, S. and Seo, K. *Security Architecture for the Internet Protocol*. RFC 4301. IETF, 2005.",
+      "kind": "standard",
+      "label": "RFC 4301",
+      "title": "Security Architecture for the Internet Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc4301",
+      "year": 2005
+    },
+    "rfc-4821": {
+      "citation": "Mathis, M. and Heffner, J. *Packetization Layer Path MTU Discovery*. RFC 4821. IETF, 2007.",
+      "kind": "standard",
+      "label": "RFC 4821",
+      "title": "Packetization Layer Path MTU Discovery",
+      "url": "https://www.rfc-editor.org/rfc/rfc4821",
+      "year": 2007
+    },
+    "rfc-6241": {
+      "citation": "Enns, R. (ed.), Bjorklund, M. (ed.), Schoenwaelder, J. (ed.) and Bierman, A. (ed.). *Network Configuration Protocol (NETCONF)*. RFC 6241. IETF, 2011.",
+      "kind": "standard",
+      "label": "RFC 6241",
+      "title": "Network Configuration Protocol (NETCONF)",
+      "url": "https://www.rfc-editor.org/rfc/rfc6241",
+      "year": 2011
+    },
+    "rfc-6598": {
+      "citation": "Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.",
+      "kind": "standard",
+      "label": "RFC 6598",
+      "title": "IANA-Reserved IPv4 Prefix for Shared Address Space",
+      "url": "https://www.rfc-editor.org/rfc/rfc6598",
+      "year": 2012
+    },
+    "rfc-7011": {
+      "citation": "Claise, B. (ed.), Trammell, B. (ed.) and Aitken, P. *Specification of the IP Flow Information Export (IPFIX) Protocol for the Exchange of Flow Information*. RFC 7011. IETF, 2013.",
+      "kind": "standard",
+      "label": "RFC 7011",
+      "title": "Specification of the IP Flow Information Export (IPFIX) Protocol for the Exchange of Flow Information",
+      "url": "https://www.rfc-editor.org/rfc/rfc7011",
+      "year": 2013
+    },
+    "rfc-7296": {
+      "citation": "Kaufman, C., Hoffman, P., Nir, Y., Eronen, P. and Kivinen, T. *Internet Key Exchange Protocol Version 2 (IKEv2)*. RFC 7296. IETF, 2014.",
+      "kind": "standard",
+      "label": "RFC 7296",
+      "title": "Internet Key Exchange Protocol Version 2 (IKEv2)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7296",
+      "year": 2014
+    },
+    "rfc-791": {
+      "citation": "Postel, J. *Internet Protocol*. RFC 791. IETF, 1981.",
+      "kind": "standard",
+      "label": "RFC 791",
+      "title": "Internet Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc791",
+      "year": 1981
+    },
+    "rfc-7950": {
+      "citation": "Bjorklund, M. (ed.). *The YANG 1.1 Data Modeling Language*. RFC 7950. IETF, 2016.",
+      "kind": "standard",
+      "label": "RFC 7950",
+      "title": "The YANG 1.1 Data Modeling Language",
+      "url": "https://www.rfc-editor.org/rfc/rfc7950",
+      "year": 2016
+    },
+    "rfc-8040": {
+      "citation": "Bierman, A., Bjorklund, M. and Watsen, K. *RESTCONF Protocol*. RFC 8040. IETF, 2017.",
+      "kind": "standard",
+      "label": "RFC 8040",
+      "title": "RESTCONF Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc8040",
+      "year": 2017
+    },
+    "rfc-8200": {
+      "citation": "Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.",
+      "kind": "standard",
+      "label": "RFC 8200",
+      "title": "Internet Protocol, Version 6 (IPv6) Specification",
+      "url": "https://www.rfc-editor.org/rfc/rfc8200",
+      "year": 2017
+    },
+    "rfc-8201": {
+      "citation": "McCann, J., Deering, S., Mogul, J. and Hinden, R. (eds.). *Path MTU Discovery for IP version 6*. RFC 8201. IETF, 2017.",
+      "kind": "standard",
+      "label": "RFC 8201",
+      "title": "Path MTU Discovery for IP version 6",
+      "url": "https://www.rfc-editor.org/rfc/rfc8201",
+      "year": 2017
+    },
+    "rfc-8446": {
+      "citation": "Rescorla, E. *The Transport Layer Security (TLS) Protocol Version 1.3*. RFC 8446. IETF, 2018.",
+      "kind": "standard",
+      "label": "RFC 8446",
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc8446",
+      "year": 2018
+    },
+    "rfc-8555": {
+      "citation": "Barnes, R., Hoffman-Andrews, J., McCarney, D. and Kasten, J. *Automatic Certificate Management Environment (ACME)*. RFC 8555. IETF, 2019.",
+      "kind": "standard",
+      "label": "RFC 8555",
+      "title": "Automatic Certificate Management Environment (ACME)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8555",
+      "year": 2019
+    },
+    "rfc-9000": {
+      "citation": "Iyengar, J. and Thomson, M. (eds.). *QUIC: A UDP-Based Multiplexed and Secure Transport*. RFC 9000. IETF, 2021.",
+      "kind": "standard",
+      "label": "RFC 9000",
+      "title": "QUIC: A UDP-Based Multiplexed and Secure Transport",
+      "url": "https://www.rfc-editor.org/rfc/rfc9000",
+      "year": 2021
+    },
+    "rfc-9293": {
+      "citation": "Eddy, W. (ed.). *Transmission Control Protocol (TCP)*. RFC 9293. IETF, 2022.",
+      "kind": "standard",
+      "label": "RFC 9293",
+      "title": "Transmission Control Protocol (TCP)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293",
+      "year": 2022
+    },
+    "rfc-9364": {
+      "citation": "Hoffman, P. *DNS Security Extensions (DNSSEC)*. RFC 9364 (BCP 237). IETF, 2023.",
+      "kind": "standard",
+      "label": "RFC 9364",
+      "title": "DNS Security Extensions (DNSSEC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9364",
+      "year": 2023
+    },
+    "sigstore": {
+      "citation": "Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.",
+      "kind": "web",
+      "label": "Sigstore",
+      "title": "Sigstore documentation",
+      "url": "https://docs.sigstore.dev/",
+      "year": 2026
+    },
+    "slsa-spec": {
+      "citation": "OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.",
+      "kind": "framework",
+      "label": "SLSA",
+      "title": "Supply-chain Levels for Software Artifacts (SLSA) Specification",
+      "url": "https://slsa.dev/spec/v1.2/",
+      "year": 2025
+    },
+    "spiffe": {
+      "citation": "SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.",
+      "kind": "web",
+      "label": "SPIFFE",
+      "title": "Secure Production Identity Framework for Everyone (SPIFFE)",
+      "url": "https://spiffe.io/docs/latest/spiffe-about/overview/",
+      "year": 2026
+    },
+    "systemd-documentation": {
+      "citation": "systemd project. *systemd System and Service Manager*, documentation. Consulted December 2026.",
+      "kind": "web",
+      "label": "systemd",
+      "title": "systemd System and Service Manager",
+      "url": "https://systemd.io/",
+      "year": 2026
+    }
+  },
+  "terms": {
+    "account-vending": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The creation of new cloud accounts from a request through an automated pipeline, with guardrails inherited.",
+      "source": "book:ECS:16.5.1",
+      "term": "Account vending"
+    },
+    "acme": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "Automatic Certificate Management Environment: protocol that automates issuing and renewing certificates by proving control of names.",
+      "source": "book:INE:17.4.2",
+      "term": "ACME"
+    },
+    "agent-sandbox": {
+      "areas": [
+        "ai",
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "An isolated environment where an agent runs code or commands without access to systems outside the allowed scope.",
+      "source": "book:CNA:8.4.1",
+      "term": "Agent sandbox"
+    },
+    "base-image": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "A standard, hardened image from which servers or containers are built.",
+      "source": "book:ECS:20.2.2",
+      "term": "Base image"
+    },
+    "bastion-host": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "A hardened server that administrators pass through to reach servers in a private network.",
+      "source": "book:INE:2.5.1",
+      "term": "Bastion host"
+    },
+    "configuration-drift": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A difference between the configuration intended in code and the configuration actually running.",
+      "source": "book:ECS:15.4.3",
+      "term": "Drift"
+    },
+    "configuration-management": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The practice of declaring the desired configuration of servers and applying it repeatedly with a tool, so that servers stay consistent and drift is corrected.",
+      "source": "book:INE:7.1.1",
+      "term": "Configuration management"
+    },
+    "container-storage-interface": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "Standard API through which Kubernetes asks storage drivers to create, attach and snapshot volumes.",
+      "source": "book:INE:12.1.3",
+      "term": "Container Storage Interface"
+    },
+    "control-plane": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The management functions of a platform that create, change and monitor resources, as distinct from the resources that run workloads.",
+      "source": "book:ECS:7.4.3",
+      "term": "Control plane"
+    },
+    "database-operator": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "Kubernetes controller that runs a database, handling deployment, replication, backup and failover.",
+      "source": "book:INE:12.2.2",
+      "term": "Database operator"
+    },
+    "declarative-infrastructure-code": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Infrastructure code that describes the desired end state of resources and leaves the tool to work out the changes needed to reach it.",
+      "source": "book:INE:5.1.1",
+      "term": "Declarative infrastructure code"
+    },
+    "development-container": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A container image that packages the tools for working on a repository, so that engineers and pipelines use the same versions.",
+      "source": "book:INE:1.3.3",
+      "term": "Development container"
+    },
+    "drift": {
+      "areas": [
+        "ai",
+        "data"
+      ],
+      "definition": "A gradual change in data, behaviour or context that makes an earlier evaluation less valid.",
+      "source": "book:AIG:13.1.4",
+      "term": "Drift"
+    },
+    "ebpf": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A technology that runs sandboxed programs inside the operating system kernel, triggered by events such as network packets.",
+      "source": "book:CNA:14.3.1",
+      "term": "eBPF"
+    },
+    "ephemeral-environment": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A short-lived environment created from code for one test or change and destroyed afterwards.",
+      "source": "book:INE:8.4.2",
+      "term": "Ephemeral environment"
+    },
+    "gitops": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "An operating model in which systems are declared in Git and software agents continuously reconcile them to match.",
+      "source": "book:INE:9.1.1",
+      "term": "GitOps"
+    },
+    "golden-image": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A pre-built server image with the operating system, hardening and common agents already installed and configured.",
+      "source": "book:INE:7.2.1",
+      "term": "Golden image"
+    },
+    "horizontal-pod-autoscaling": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Kubernetes feature that changes the number of replicas of a workload based on observed metrics.",
+      "source": "book:INE:11.4.1",
+      "term": "Horizontal pod autoscaling"
+    },
+    "hypervisor": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Software that runs virtual machines on physical servers and shares the hardware among them.",
+      "source": "book:ECS:7.1.4",
+      "term": "Hypervisor"
+    },
+    "idempotence": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The property of an operation that gives the same result whether it runs once or many times.",
+      "source": "book:INE:5.1.3",
+      "term": "Idempotence"
+    },
+    "image-based-operating-system": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "An operating system installed and updated as a whole image with a read-only system partition, so that updates are atomic and can be rolled back.",
+      "source": "book:INE:3.2.1",
+      "term": "Image-based operating system"
+    },
+    "immutable-infrastructure": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The practice of replacing servers and containers with new ones built from updated images instead of changing them in place.",
+      "source": "book:INE:1.4.5",
+      "term": "Immutable infrastructure"
+    },
+    "inference": {
+      "areas": [
+        "ai",
+        "cloud-infrastructure"
+      ],
+      "definition": "Running a trained model to produce outputs for users or systems.",
+      "source": "book:ECS:22.1.3",
+      "term": "Inference"
+    },
+    "infrastructure-as-code": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The practice of defining infrastructure in machine-readable files that tools apply to create and change it.",
+      "source": "book:INE:1.4.1",
+      "term": "Infrastructure as code"
+    },
+    "infrastructure-engineering": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The discipline of building, running and changing compute, storage, networks and platforms through repeatable, tested methods.",
+      "source": "book:INE:1.1.1",
+      "term": "Infrastructure engineering"
+    },
+    "infrastructure-module": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A reusable package of infrastructure resources with defined inputs and outputs.",
+      "source": "book:INE:5.4.2",
+      "term": "Infrastructure module"
+    },
+    "infrastructure-state": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The record a declarative infrastructure tool keeps of the resources it manages and their last known properties.",
+      "source": "book:INE:5.2.1",
+      "term": "Infrastructure state"
+    },
+    "kubernetes-operator": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Controller that manages an application or service through custom resources, encoding operational knowledge in code.",
+      "source": "book:INE:13.1.2",
+      "term": "Kubernetes operator"
+    },
+    "landing-zone": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
+      "source": "book:ECS:16.1.1",
+      "term": "Landing zone"
+    },
+    "logical-volume-management": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "A storage layer that groups block devices and divides them into volumes that can be resized without repartitioning.",
+      "source": "book:INE:2.3.2",
+      "term": "Logical volume management"
+    },
+    "managed-session": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "An administrative shell opened on a server through an outbound agent and a service, authorized by identity instead of keys.",
+      "source": "book:INE:2.5.2",
+      "term": "Managed session"
+    },
+    "microvm": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.",
+      "source": "book:CNA:5.4.1",
+      "term": "MicroVM"
+    },
+    "model-context-protocol-mcp": {
+      "abbreviation": "MCP",
+      "areas": [
+        "architecture",
+        "ai"
+      ],
+      "definition": "An open protocol that connects AI applications with tools and data sources.",
+      "source": "book:AIG:19.4.2",
+      "term": "Model Context Protocol (MCP)"
+    },
+    "network-address-translation": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "Rewriting of packet addresses and ports as they cross a device, with state kept for each flow.",
+      "source": "book:INE:14.3.4",
+      "term": "Network address translation"
+    },
+    "network-policy": {
+      "areas": [
+        "networking",
+        "security"
+      ],
+      "definition": "A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.",
+      "source": "book:CNA:14.5.1",
+      "term": "Network policy"
+    },
+    "network-source-of-truth": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "The authoritative record of the intended network: sites, devices, interfaces, addresses, circuits and their relationships.",
+      "source": "book:ECS:13.5.1",
+      "term": "Network source of truth"
+    },
+    "path-mtu-discovery": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "Technique that finds the largest packet a network path can carry by using error messages from routers.",
+      "source": "book:INE:14.3.2",
+      "term": "Path MTU discovery"
+    },
+    "policy-as-code": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "Guardrails written as versioned code, tested and deployed through pipelines.",
+      "source": "book:ECS:16.4.4",
+      "term": "Policy as code"
+    },
+    "progressive-delivery": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "Releasing a change to a small share of users or capacity first and widening it as checks pass.",
+      "source": "book:INE:9.3.4",
+      "term": "Progressive delivery"
+    },
+    "reconciliation-loop": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The repeated comparison of desired and actual state, followed by actions that remove the differences.",
+      "source": "book:INE:9.1.2",
+      "term": "Reconciliation loop"
+    },
+    "recovery-point-objective": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
+      "source": "book:CNA:2.1.3",
+      "term": "Recovery point objective"
+    },
+    "recovery-time-objective": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
+      "source": "book:CNA:2.1.3",
+      "term": "Recovery time objective"
+    },
+    "toil": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Manual, repetitive, automatable work that grows with the size of the estate and adds no lasting value.",
+      "source": "book:INE:1.1.4",
+      "term": "Toil"
+    },
+    "workload-identity": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "An identity given to an application or automation so that it can authenticate to services without stored secrets.",
+      "source": "book:ECS:16.3.4",
+      "term": "Workload identity"
+    }
+  }
+}

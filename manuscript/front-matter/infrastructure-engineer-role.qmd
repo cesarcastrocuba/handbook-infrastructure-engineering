@@ -1,0 +1,88 @@
+# The Infrastructure Engineer Role {.unnumbered}
+
+Infrastructure engineers are often described by their tools: a cloud provider, an infrastructure code tool, a cluster distribution, a router brand. The tools change every few years. The work stays: building infrastructure from code, keeping it current, and finding and fixing faults. It also means making the next change easier than the last.
+
+This section describes what the role builds, how it works with others and what it takes. It does not describe a job title. Platform engineers, cloud engineers, systems administrators, network engineers and site reliability engineers all carry parts of it. In small organizations one team carries all of it; in large ones, product teams share it, as Chapter 1 describes.
+
+## Responsibilities and Accountabilities
+
+::: {.rc2-list-group}
+1. **Administration and images.** Administer Linux and cloud estates, build base images and run virtualization and sandboxes (Chapters 1–4).
+2. **Infrastructure as code.** Describe, test and deliver infrastructure from code, with modules, environments, configuration management and GitOps (Chapters 5–9).
+3. **Clusters.** Run Kubernetes clusters and fleets: workloads, autoscaling, storage, restores, add-ons and upgrades (Chapters 10–13).
+4. **Networks.** Engineer and troubleshoot networks: protocols, container networking, networks as code, DNS, proxies, tunnels and certificates (Chapters 14–18).
+5. **Diagnosis and AI.** Diagnose infrastructure, use assistants and agents safely and provide infrastructure for models and agents (Chapters 19–21).
+6. **Security and evolution.** Make identity, secrets, hardening and patching real, and keep the codebase current (Chapters 22 and 23).
+:::
+
+The infrastructure engineer is accountable for infrastructure that matches its code, can be rebuilt, and changes only through reviewed pipelines. The cloud and network architect is accountable for the design decisions. Security is accountable for the acceptance of risks. Service owners are accountable for their services. None of these can be delegated to a tool or to an agent.
+
+## What the Role Decides and What It Does Not
+
+| Question | The infrastructure engineer | Others |
+| :--- | :--- | :--- |
+| How is a module, stack or pipeline written and tested? | Decides | Architects review against the design |
+| Which tool versions, providers and add-ons run? | Decides within the approved tools | Enterprise approves tools and licences |
+| How are clusters upgraded and in which rings? | Decides and runs | Service owners agree windows |
+| How is a network change tested and rolled out? | Decides and runs | Network architect sets the design; security approves exposure |
+| Which rights do pipelines, workloads and agents get? | Implements least privilege from templates | Security approves templates and exceptions |
+| Which compute, storage and network design does a solution use? | Advises from operations | The cloud and network architect decides |
+| Which provider and landing zone design? | Builds them in code | The enterprise strategy decides |
+
+: What the infrastructure engineer decides, and with whom
+
+## Working with Other People
+
+| Activity | Infrastructure engineer | Architects | Service teams | Security |
+| :--- | :--- | :--- | :--- | :--- |
+| Modules, stacks and pipelines | A/R | C | C | C |
+| Base images and patching | A/R | I | C | C |
+| Cluster operations and upgrades | A/R | I | C | I |
+| Network changes and troubleshooting | A/R | C | I | C |
+| Restore drills | R | C | A | C |
+| Identity and secrets implementation | R | C | C | A |
+| Agents in infrastructure pipelines | R | C | I | A |
+
+: Typical allocation of activities (R responsible, A accountable, C consulted, I informed)
+
+**Service teams** use the clusters, networks and pipelines. They need fast, predictable changes and clear answers when something fails. The engineer gives them standard paths and removes tickets wherever code can replace them.
+
+**Cloud and network architects**, described in the *Cloud and Network Architecture Handbook*, design solutions. Engineers return what designs miss in practice: limits, upgrade pain and operating cost.
+
+**Security engineers**, described in the *Security Architecture Handbook* and the *Secure Software Delivery Handbook*, set controls. Engineers turn them into images, policies, identities and pipelines that enforce them by default.
+
+**Cloud strategists**, described in the *Enterprise Cloud Strategy Handbook*, set providers, landing zones and standards. Engineers build them and report what the standards did not foresee.
+
+**Providers and service partners** run parts of the estate, such as managed services or store networks. Engineers drive them through code and APIs and keep the intent in their own repositories.
+
+## Competencies and Career Paths
+
+- **Linux and networks.** Reading processes, logs, routes and packets without a graphical tool.
+- **Code.** Writing infrastructure code, scripts and tests that others can review and reuse.
+- **Systems thinking.** Seeing how a change in one module, image or route spreads through the estate.
+- **Diagnosis.** Following a method under pressure and proving causes before fixing.
+- **Automation judgement.** Knowing what to automate first, and when a pipeline or a person is the safer path.
+- **Security habits.** No standing keys, least privilege and patching as routine.
+- **Writing.** Runbooks, module documentation and incident records that the next engineer, or an agent, can follow.
+
+| Origin | Brings | Usually needs to develop |
+| :--- | :--- | :--- |
+| Systems administration | Linux, troubleshooting, operations | Code, reviews, pipelines |
+| Network engineering | Protocols, devices, troubleshooting | Automation, cloud networks, Kubernetes |
+| Software development | Code, tests, version control | Operating systems, networks, failure modes |
+| Site reliability engineering | Operations, observability, incidents | Infrastructure code at scale, networks |
+| Cloud support or consulting | Breadth of services | Depth in Linux, networks and code |
+
+: Paths into the role
+
+## Anti-Patterns
+
+- **The console hero.** Fixes production by hand and never writes the change back to code.
+- **The tool collector.** Adds a new tool for every problem and leaves the old ones running.
+- **The upgrade avoider.** Postpones upgrades until a provider forces a cliff.
+- **The ticket machine.** Answers requests one ticket at a time instead of building self-service.
+- **The keyholder.** Keeps long-lived keys "just in case" on laptops and runners.
+- **The restart artist.** Restarts systems until faults go away and records no cause.
+- **The unattended agent.** Lets an agent apply changes that no person reviewed.
+
+The role is rewarding because its results are visible every day: a faster change, a quieter on-call, a clean restore. It is demanding for the same reason.

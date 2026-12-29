@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; v [label="Volume: pull\nrequests opened"]; m [class="focal", label="Outcome: merged\nwithout rework"]; r [label="Review effort:\nminutes per\npull request"]; i [label="Incidents and\npolicy blocks"]; b [label="Backlog of\nroutine work"]; q [label="Monthly report"]; q -> v; q -> m; q -> r; q -> i; q -> b;
+}

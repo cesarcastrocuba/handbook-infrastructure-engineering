@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; f [label="Full distribution\nimage"]; s [label="Slim image:\nfewer packages"]; d [class="focal", label="Distroless:\nruntime only,\nno shell"]; z [label="Empty image:\nstatic binary"]; f -> s [label="remove tools"]; s -> d [label="remove shell,\npackage manager"]; d -> z [label="remove libraries"];
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Discovery\nand imports"]; s [class="focal", label="Network source\nof truth"]; a [label="Automation:\ngenerated config"]; c [label="Checks: running\nversus intended"]; m [label="Diagrams and\ninventories"]; d -> s; s -> a; s -> c; s -> m;
+}

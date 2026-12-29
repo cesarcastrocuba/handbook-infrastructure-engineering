@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; m [label="Metrics: how much,\nhow often, trends"]; l [label="Logs and events:\nwhat happened"]; t [label="Traces: where\nthe time went"]; p [label="Profiles: which\ncode used resources"]; d [class="focal", label="Diagnosis"]; m -> d; l -> d; t -> d; p -> d;
+}

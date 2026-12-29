@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; b [label="Branch and\nchange"]; r [label="Review by\nanother engineer"]; t [label="Automated tests\nand plan"]; m [class="focal", label="Merge"]; a [label="Apply through\npipeline"]; d [label="Drift and\nmonitoring"]; b -> r; r -> t; t -> m; m -> a; a -> d; d -> b [style=dashed];
+}

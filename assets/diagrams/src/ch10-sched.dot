@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Deployment"]; r [label="Replica set\ncontroller"]; p [label="Pods pending"]; s [class="focal", label="Scheduler:\nfilter and score\nnodes"]; b [label="Pods bound\nto nodes"]; k [label="Kubelet starts\ncontainers"]; d -> r; r -> p; p -> s; s -> b; b -> k;
+}

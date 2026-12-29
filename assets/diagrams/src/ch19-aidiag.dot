@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; q [label="Engineer's\nquestion"]; a [class="focal", label="AI assistant"]; t [label="Read-only tools:\nmetrics, logs,\nevents, changes"]; h [label="Hypotheses with\nevidence links"]; e [label="Engineer verifies\nand decides"]; q -> a; a -> t; t -> a; a -> h; h -> e;
+}

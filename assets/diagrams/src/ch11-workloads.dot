@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; w [class="focal", label="Workload\nresources"]; d [label="Deployment:\nstateless replicas"]; s [label="StatefulSet:\nstable identity\nand storage"]; a [label="DaemonSet:\none pod per node"]; j [label="Job and CronJob:\nrun to completion"]; w -> d; w -> s; w -> a; w -> j;
+}

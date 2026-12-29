@@ -1,0 +1,27 @@
+
+# Editors and operating systems
+# Generated and local artifacts
+# Local environment
+# Python
+*.docx
+*.docx.tmp
+*.epub
+*.pdf
+*.py[cod]
+*.swp
+*.tex
+.DS_Store
+.env
+.env.*
+.idea/
+.pytest_cache/
+.quarto/
+.ruff_cache/
+.venv/
+.vscode/
+__pycache__/
+_build/
+_output/
+_site/
+dist/
+venv/
