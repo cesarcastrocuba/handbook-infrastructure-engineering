@@ -480,8 +480,8 @@ runbook. Timing measured. Chapter 13 covers fleet upgrades.
 workloads.
 
 **Example.** In year 1 the retailer's clusters were two minor versions behind. By year 3 they were
-upgraded three times without emergency, each within two months of a new version reaching the managed
-service.
+upgraded three times a year without emergency, each within two months of a new version reaching the
+managed service.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 The upgrade cliff. A team postpones upgrades until the provider forces one. Three minor versions

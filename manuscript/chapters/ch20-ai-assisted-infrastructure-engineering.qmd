@@ -465,8 +465,8 @@ Updates to instructions and policies.
 
 **Why it is needed.** Agent use without measurement grows by enthusiasm. Measure, then decide.
 
-**Example.** The retailer's platform team reported agent outcomes monthly from year 3: merged
-changes, review minutes, policy blocks and incidents.
+**Example.** The retailer's cloud foundation team reported agent outcomes monthly from year 3:
+merged changes, review minutes, policy blocks and incidents.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Counting pull requests. A team celebrates 500 agent pull requests in a month. Half were closed, and
@@ -486,9 +486,9 @@ Decide how agent use expands.
 ## 20.6 Worked Example — An Agent in the Infrastructure Pipeline {#sec-agent-in-pipeline}
 
 **Context and constraints.** In year 3 the retailer had about 600 infrastructure modules. Upgrades
-of providers and modules waited weeks, and drift findings piled up. The platform team allowed agents
-to take three task types: version upgrades, policy finding fixes and drift written back to code.
-Agents ran in sandboxes with read-only tool servers and opened pull requests only.
+of providers and modules waited weeks, and drift findings piled up. The cloud foundation team
+allowed agents to take three task types: version upgrades, policy finding fixes and drift written
+back to code. Agents ran in sandboxes with read-only tool servers and opened pull requests only.
 
 **Approach.** A scheduled job created tasks from version releases and findings. The agent worked in
 a microVM sandbox, and opened small pull requests. The pipeline ran plans with its read-only plan
