@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Database custom\nresource"]; o [class="focal", label="Database\noperator"]; p [label="Primary and\nreplica pods"]; b [label="Continuous backup\nto object storage"]; f [label="Automatic\nfailover"]; r -> o; o -> p; o -> b; o -> f;
+}

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Cluster from code\nin second region"]; a [label="Add-ons: storage\ndriver first"]; k [label="Keys replicated\nto second region"]; s [class="focal", label="Snapshots of all\nclasses copied"]; w [label="Workloads\nrestored and checked"]; c -> a; a -> k; k -> s; s -> w; c -> w [style=dashed, label="started too early"];
+}

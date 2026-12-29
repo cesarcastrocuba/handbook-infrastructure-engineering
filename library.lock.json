@@ -1,5 +1,5 @@
 {
-  "commit": "aaa2d0306ca7405f3f3ea0ac2afc127f7c9d7141",
+  "commit": "0c6fd70637be1cac722c2ee6cd487d376cac98ad",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-ecr": {
@@ -239,6 +239,13 @@
       "name": "cloud-init",
       "status": "active",
       "url": "https://cloud-init.io/"
+    },
+    "cloudnativepg": {
+      "category": "database-operator",
+      "licence": "Apache-2.0",
+      "name": "CloudNativePG",
+      "status": "active",
+      "url": "https://cloudnative-pg.io/"
     },
     "coder": {
       "category": "development-environments",
@@ -534,6 +541,13 @@
       "status": "active",
       "url": "https://k8slens.dev/"
     },
+    "longhorn": {
+      "category": "kubernetes-storage",
+      "licence": "Apache-2.0",
+      "name": "Longhorn",
+      "status": "active",
+      "url": "https://longhorn.io/"
+    },
     "microsoft-hyper-v": {
       "category": "commercial-virtualization-platforms",
       "licence": "proprietary",
@@ -597,6 +611,13 @@
       "status": "active",
       "url": "https://openbao.org/"
     },
+    "openebs": {
+      "category": "kubernetes-storage",
+      "licence": "Apache-2.0",
+      "name": "OpenEBS",
+      "status": "active",
+      "url": "https://openebs.io/"
+    },
     "openshift-virtualization": {
       "category": "virtual-machines-on-kubernetes",
       "licence": "proprietary subscription",
@@ -624,6 +645,20 @@
       "name": "Packer",
       "status": "active",
       "url": "https://www.packer.io/"
+    },
+    "percona-operators": {
+      "category": "database-operator",
+      "licence": "Apache-2.0",
+      "name": "Percona Operators",
+      "status": "active",
+      "url": "https://www.percona.com/software/percona-operators"
+    },
+    "portworx": {
+      "category": "kubernetes-storage",
+      "licence": "commercial",
+      "name": "Portworx",
+      "status": "active",
+      "url": "https://portworx.com/"
     },
     "proxmox-ve": {
       "category": "open-source-virtualization",
@@ -666,6 +701,13 @@
       "name": "Red Hat Enterprise Linux",
       "status": "active",
       "url": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
+    },
+    "rook": {
+      "category": "kubernetes-storage",
+      "licence": "Apache-2.0",
+      "name": "Rook",
+      "status": "active",
+      "url": "https://rook.io/"
     },
     "salt": {
       "category": "configuration-management",
@@ -778,6 +820,20 @@
       "name": "Ubuntu",
       "status": "active",
       "url": "https://ubuntu.com/"
+    },
+    "veeam-kasten": {
+      "category": "kubernetes-backup",
+      "licence": "proprietary; free edition with limits",
+      "name": "Veeam Kasten",
+      "status": "active",
+      "url": "https://www.veeam.com/products/cloud/kubernetes-data-protection.html"
+    },
+    "velero": {
+      "category": "kubernetes-backup",
+      "licence": "Apache-2.0",
+      "name": "Velero",
+      "status": "active",
+      "url": "https://velero.io/"
     },
     "vmware-vsphere": {
       "category": "commercial-virtualization-platforms",
@@ -1371,6 +1427,15 @@
       "source": "book:INE:7.1.1",
       "term": "Configuration management"
     },
+    "container-storage-interface": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "Standard API through which Kubernetes asks storage drivers to create, attach and snapshot volumes.",
+      "source": "book:INE:12.1.3",
+      "term": "Container Storage Interface"
+    },
     "content-delivery-network": {
       "areas": [
         "networking",
@@ -1413,6 +1478,15 @@
       "definition": "A fee for moving data between zones, regions, providers or the internet.",
       "source": "book:CNA:18.3.1",
       "term": "Data transfer charge"
+    },
+    "database-operator": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "Kubernetes controller that runs a database, handling deployment, replication, backup and failover.",
+      "source": "book:INE:12.2.2",
+      "term": "Database operator"
     },
     "declarative-infrastructure-code": {
       "areas": [

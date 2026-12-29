@@ -15,6 +15,7 @@ chapters:
   - chapters/ch09-gitops-for-infrastructure.qmd
   - chapters/ch10-kubernetes-internals.qmd
   - chapters/ch11-workloads-scheduling-and-autoscaling.qmd
+  - chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

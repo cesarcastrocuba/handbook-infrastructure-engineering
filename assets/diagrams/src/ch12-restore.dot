@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Cluster from code\n(Chapter 9)"]; a [label="Platform add-ons\nfrom Git"]; s [label="Secrets and\ncertificates"]; d [class="focal", label="Volumes and\ndatabases restored"]; w [label="Workloads\nsynced"]; t [label="Checks and\ntraffic"]; c -> a; a -> s; s -> d; d -> w; w -> t;
+}

@@ -329,6 +329,36 @@
       "png_sha256": "e462a46e7a3a7625106abd39e3c52c9d26daba79335be23e439165c81b2688ad",
       "source_sha256": "a8a54b8346704007d98fc80c45da0dd20a76f4b5eec0f2b8c8a16cc6038d67c6",
       "styled_source_sha256": "0ef911194f70352fc7db7a4df4307413d93584db6d532fd04a0abbf7dacc0144"
+    },
+    "ch12-backup": {
+      "png_sha256": "2eab2e4efff3817f54c5516b0ae7f197f02e1e1444762998e031d2fef37cd553",
+      "source_sha256": "357243a2f07fe58be6d72ee46e9c68584ad4cdcae7ec941dd62bcea4c074f2ed",
+      "styled_source_sha256": "beca132de3bbd95d5dad6af56f4fd1a136e835678849f426c949d026f3e1199d"
+    },
+    "ch12-csi": {
+      "png_sha256": "60dda0965e290b0cbf06084dc82f6fe31a209395d046d83f5561558ecf6bd0f7",
+      "source_sha256": "c5ed02ed6b4e78ba07f6664623c61989dae7ad952aa3a2d23735320bfdfcd1ff",
+      "styled_source_sha256": "6909e6f6285b34c9df7ade2967c0894b779ddfce6b4453bfd84f2510fa1d7b7a"
+    },
+    "ch12-dbops": {
+      "png_sha256": "c4cd85661b66017d265f17240dd7f6811d779c39d2f5b9d60aee2fd013d78c40",
+      "source_sha256": "38e8f12f4d2de5e4d0dc8399935e00f9865b051289c48c64159fc1a594c2e059",
+      "styled_source_sha256": "339efd9e1521579f9683bc2f0fef439309d90c72613008f1d986acca6b57a839"
+    },
+    "ch12-drill": {
+      "png_sha256": "365fef4d3d9377f3017d75feb593301dcb707df082d7a0fcba0904fd4a85b36e",
+      "source_sha256": "20977f54c497b22418f404fbfa38339d5057901e7a398df8140ab46084fd94c8",
+      "styled_source_sha256": "c2b6d795ecf5668477959e8c6dd4b0dfba3a3efdd2e5d7ac4863d4eccfaf7116"
+    },
+    "ch12-regional": {
+      "png_sha256": "b107ce20a4e7b09175a2b9c6d7c7978303f368dd6653e70ccfdfdaaa6cbc12c1",
+      "source_sha256": "d3236f87aad76b8db7b539fdf58e0ce0dda09879f4adddc8cd4dba0ecb3141aa",
+      "styled_source_sha256": "41a8ce64dec05fd421623c69d461cf1e4c5c566a2b38aa6c1d66aa2aa7a6a71a"
+    },
+    "ch12-restore": {
+      "png_sha256": "c1c08a00e79580c6faa015e6a8241861a8a9e8f3e972b264de179581a733df14",
+      "source_sha256": "21a3d31783f238ee70a605d4adcab3a7236034d7259916d63220958dfc3b4751",
+      "styled_source_sha256": "417d25bca091ca8a662695116821584e4d994142745ec97bb4a5930bec44df5f"
     }
   },
   "style": {
