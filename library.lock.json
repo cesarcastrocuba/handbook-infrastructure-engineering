@@ -1,7 +1,14 @@
 {
-  "commit": "e379707e49bd00fa66208c1614123782fd24d9e8",
+  "commit": "ec45a65778c3d4dc9ba520a6e0fa6cbca9c7a388",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
+    "amazon-ecr": {
+      "category": "container-registries",
+      "licence": "proprietary service",
+      "name": "Amazon ECR",
+      "status": "active",
+      "url": "https://aws.amazon.com/ecr/"
+    },
     "ansible": {
       "category": "fleet-gitops-and-configuration",
       "licence": "GPL-3.0",
@@ -44,12 +51,47 @@
       "status": "active",
       "url": "https://learn.microsoft.com/cli/azure/"
     },
+    "azure-container-registry": {
+      "category": "container-registries",
+      "licence": "proprietary service",
+      "name": "Azure Container Registry",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/container-registry/"
+    },
     "azure-resource-graph": {
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
       "name": "Azure Resource Graph",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/governance/resource-graph/"
+    },
+    "bottlerocket": {
+      "category": "container-optimized-hosts",
+      "licence": "Apache-2.0 or MIT",
+      "name": "Bottlerocket",
+      "status": "active",
+      "url": "https://bottlerocket.dev/"
+    },
+    "buildah": {
+      "category": "image-build-tools",
+      "licence": "Apache-2.0",
+      "name": "Buildah",
+      "status": "active",
+      "url": "https://buildah.io/"
+    },
+    "buildkit": {
+      "category": "image-build-tools",
+      "licence": "Apache-2.0",
+      "name": "BuildKit",
+      "status": "active",
+      "url": "https://github.com/moby/buildkit"
+    },
+    "chainguard-containers": {
+      "category": "hardened-and-minimal-container-images",
+      "licence": "proprietary subscription",
+      "name": "Chainguard Containers",
+      "status": "active",
+      "url": "https://www.chainguard.dev/containers"
     },
     "chef": {
       "category": "configuration-management",
@@ -79,12 +121,47 @@
       "status": "active",
       "url": "https://containers.dev/"
     },
+    "distroless": {
+      "category": "open-source-minimal-images",
+      "licence": "Apache-2.0",
+      "name": "Distroless",
+      "status": "active",
+      "url": "https://github.com/GoogleContainerTools/distroless"
+    },
+    "docker-hardened-images": {
+      "category": "hardened-and-minimal-container-images",
+      "licence": "proprietary (verify licence terms)",
+      "name": "Docker Hardened Images",
+      "status": "active",
+      "url": "https://www.docker.com/products/hardened-images/"
+    },
+    "fedora-coreos": {
+      "category": "container-optimized-hosts",
+      "licence": "open source (various)",
+      "name": "Fedora CoreOS",
+      "status": "active",
+      "url": "https://fedoraproject.org/coreos/"
+    },
+    "flatcar-container-linux": {
+      "category": "container-optimized-hosts",
+      "licence": "open source (various)",
+      "name": "Flatcar Container Linux",
+      "status": "active",
+      "url": "https://www.flatcar.org/"
+    },
     "github-codespaces": {
       "category": "development-environments",
       "licence": "proprietary service",
       "name": "GitHub Codespaces",
       "status": "active",
       "url": "https://github.com/features/codespaces"
+    },
+    "google-artifact-registry": {
+      "category": "container-registries",
+      "licence": "proprietary service",
+      "name": "Google Artifact Registry",
+      "status": "active",
+      "url": "https://cloud.google.com/artifact-registry"
     },
     "google-cloud-asset-inventory": {
       "category": "cloud-native-inventories",
@@ -106,6 +183,20 @@
       "name": "Google Cloud Identity-Aware Proxy",
       "status": "active",
       "url": "https://cloud.google.com/iap"
+    },
+    "grype": {
+      "category": "image-scanners",
+      "licence": "Apache-2.0",
+      "name": "Grype",
+      "status": "active",
+      "url": "https://github.com/anchore/grype"
+    },
+    "harbor": {
+      "category": "container-registries",
+      "licence": "Apache-2.0",
+      "name": "Harbor",
+      "status": "active",
+      "url": "https://goharbor.io/"
     },
     "hashicorp-boundary": {
       "category": "access-platforms",
@@ -149,6 +240,13 @@
       "status": "active",
       "url": "https://opentofu.org/"
     },
+    "packer": {
+      "category": "image-build-tools",
+      "licence": "BUSL-1.1",
+      "name": "Packer",
+      "status": "active",
+      "url": "https://www.packer.io/"
+    },
     "pulumi": {
       "category": "infrastructure-code",
       "licence": "Apache-2.0; cloud service is commercial",
@@ -162,6 +260,13 @@
       "name": "Puppet",
       "status": "active",
       "url": "https://www.puppet.com/"
+    },
+    "red-hat-hardened-images": {
+      "category": "hardened-and-minimal-container-images",
+      "licence": "proprietary (Project Hummingbird)",
+      "name": "Red Hat Hardened Images",
+      "status": "active",
+      "url": "https://www.redhat.com/en/blog/red-hat-hardened-images"
     },
     "rhel": {
       "category": "enterprise-linux-distributions",
@@ -184,6 +289,20 @@
       "status": "active",
       "url": "https://www.suse.com/products/server/"
     },
+    "syft": {
+      "category": "image-scanners",
+      "licence": "Apache-2.0",
+      "name": "Syft",
+      "status": "active",
+      "url": "https://github.com/anchore/syft"
+    },
+    "talos-linux": {
+      "category": "container-optimized-hosts",
+      "licence": "MPL-2.0",
+      "name": "Talos Linux",
+      "status": "active",
+      "url": "https://www.talos.dev/"
+    },
     "teleport": {
       "category": "access-platforms",
       "licence": "AGPL-3.0 community edition and commercial",
@@ -198,12 +317,26 @@
       "status": "active",
       "url": "https://developer.hashicorp.com/terraform"
     },
+    "trivy": {
+      "category": "image-scanners",
+      "licence": "Apache-2.0",
+      "name": "Trivy",
+      "status": "active",
+      "url": "https://trivy.dev/"
+    },
     "ubuntu": {
       "category": "enterprise-linux-distributions",
       "licence": "open source (support by subscription)",
       "name": "Ubuntu",
       "status": "active",
       "url": "https://ubuntu.com/"
+    },
+    "wolfi": {
+      "category": "open-source-minimal-images",
+      "licence": "Apache-2.0",
+      "name": "Wolfi",
+      "status": "active",
+      "url": "https://github.com/wolfi-dev"
     }
   },
   "schema_version": "1.0",
@@ -443,6 +576,14 @@
       "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
       "year": 2011
     },
+    "nist-sp-800-190": {
+      "citation": "NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and Technology, 2017.",
+      "kind": "guideline",
+      "label": "NIST SP 800-190",
+      "title": "Application Container Security Guide",
+      "url": "https://csrc.nist.gov/pubs/sp/800/190/final",
+      "year": 2017
+    },
     "nist-sp-800-204a": {
       "citation": "Chandramouli, R. and Butcher, Z. *NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture*. NIST, May 2020.",
       "kind": "standard",
@@ -486,6 +627,14 @@
       "kind": "book",
       "title": "Release It! Design and Deploy Production-Ready Software",
       "year": 2018
+    },
+    "oci-image-spec": {
+      "citation": "Open Container Initiative. *OCI Image Format Specification*, version 1.1. 2024.",
+      "kind": "standard",
+      "label": "OCI Image Format",
+      "title": "OCI Image Format Specification",
+      "url": "https://github.com/opencontainers/image-spec",
+      "year": 2024
     },
     "opentelemetry-specification": {
       "aliases": [
@@ -575,6 +724,22 @@
       "title": "Chaos Engineering: System Resiliency in Practice",
       "year": 2020
     },
+    "sigstore": {
+      "citation": "Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.",
+      "kind": "web",
+      "label": "Sigstore",
+      "title": "Sigstore documentation",
+      "url": "https://docs.sigstore.dev/",
+      "year": 2026
+    },
+    "slsa-spec": {
+      "citation": "OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.",
+      "kind": "framework",
+      "label": "SLSA",
+      "title": "Supply-chain Levels for Software Artifacts (SLSA) Specification",
+      "url": "https://slsa.dev/spec/v1.2/",
+      "year": 2025
+    },
     "spiffe": {
       "citation": "SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.",
       "kind": "web",
@@ -652,6 +817,15 @@
       "definition": "A separate data centre or group of data centres within a cloud region, with independent power, cooling and network.",
       "source": "book:ECS:19.2.1",
       "term": "Zone"
+    },
+    "base-image": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "A standard, hardened image from which servers or containers are built.",
+      "source": "book:ECS:20.2.2",
+      "term": "Base image"
     },
     "bastion-host": {
       "areas": [
@@ -834,6 +1008,14 @@
       "definition": "A network model that connects many spoke networks, one per account or solution, to a central hub that provides transit and shared services.",
       "source": "book:CNA:10.2.1",
       "term": "Hub and spoke"
+    },
+    "image-based-operating-system": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "An operating system installed and updated as a whole image with a read-only system partition, so that updates are atomic and can be rolled back.",
+      "source": "book:INE:3.2.1",
+      "term": "Image-based operating system"
     },
     "immutable-copy": {
       "areas": [

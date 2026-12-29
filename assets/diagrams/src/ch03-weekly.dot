@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; m [label="Hardened catalogue\nmirrored"]; b [class="focal", label="6 base images\nrebuilt weekly"]; r [label="Update requests\nin repositories"]; t [label="Start-up and\nsmoke tests"]; c [label="Clusters admit\nsigned images"]; f [label="Report job without\nstart-up test"]; m -> b; b -> r; r -> t; t -> c; r -> f [style=dashed]; f -> c [style=dashed];
+}
