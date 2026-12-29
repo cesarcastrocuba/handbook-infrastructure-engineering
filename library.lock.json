@@ -58,6 +58,13 @@
       "status": "active",
       "url": "https://aws.amazon.com/controltower/"
     },
+    "aws-ec2-image-builder": {
+      "category": "machine-image-builders",
+      "licence": "proprietary service",
+      "name": "AWS EC2 Image Builder",
+      "status": "active",
+      "url": "https://aws.amazon.com/image-builder/"
+    },
     "aws-secrets-manager": {
       "category": "secrets",
       "licence": "proprietary service",
@@ -121,6 +128,20 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/governance/resource-graph/"
     },
+    "azure-vm-image-builder": {
+      "category": "machine-image-builders",
+      "licence": "proprietary service",
+      "name": "Azure VM Image Builder",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/virtual-machines/image-builder-overview"
+    },
+    "bootc": {
+      "category": "bootable-container-tooling",
+      "licence": "Apache-2.0 or MIT",
+      "name": "bootc",
+      "status": "active",
+      "url": "https://bootc-dev.github.io/bootc/"
+    },
     "bottlerocket": {
       "category": "container-optimized-hosts",
       "licence": "Apache-2.0 or MIT",
@@ -162,6 +183,13 @@
       "name": "Cloud Hypervisor",
       "status": "active",
       "url": "https://www.cloudhypervisor.org/"
+    },
+    "cloud-init": {
+      "category": "first-boot-configuration",
+      "licence": "Apache-2.0 or GPL-3.0",
+      "name": "cloud-init",
+      "status": "active",
+      "url": "https://cloud-init.io/"
     },
     "coder": {
       "category": "development-environments",
@@ -631,6 +659,14 @@
       "citation": "Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.",
       "kind": "framework",
       "title": "The C4 Model for Visualising Software Architecture"
+    },
+    "cis-benchmarks": {
+      "citation": "Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.",
+      "kind": "guideline",
+      "label": "CIS Benchmarks",
+      "title": "CIS Benchmarks",
+      "url": "https://www.cisecurity.org/cis-benchmarks",
+      "year": 2026
     },
     "ctad-2023-cncf-platforms-white": {
       "citation": "CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation, 2023.",
@@ -1122,6 +1158,14 @@
       "source": "book:ECS:19.2.2",
       "term": "Region"
     },
+    "configuration-management": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The practice of declaring the desired configuration of servers and applying it repeatedly with a tool, so that servers stay consistent and drift is corrected.",
+      "source": "book:INE:7.1.1",
+      "term": "Configuration management"
+    },
     "content-delivery-network": {
       "areas": [
         "networking",
@@ -1277,6 +1321,14 @@
       "definition": "A Kubernetes API for describing traffic entry and routing, with separate resources for the infrastructure, the gateway and the routes.",
       "source": "book:CNA:12.3.2",
       "term": "Gateway API"
+    },
+    "golden-image": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A pre-built server image with the operating system, hardening and common agents already installed and configured.",
+      "source": "book:INE:7.2.1",
+      "term": "Golden image"
     },
     "headroom": {
       "areas": [

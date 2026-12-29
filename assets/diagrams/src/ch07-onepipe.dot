@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Image repository"]; p [class="focal", label="One pipeline:\nbuild, test, sign"]; c [label="Cloud machine\nimages"]; h [label="Colocation\nhypervisor templates"]; e [label="Store edge\nimages"]; k [label="Container\nbases"]; x [label="First-boot data\nsource not enabled"]; r -> p; p -> c; p -> h; p -> e; p -> k; h -> x [style=dashed];
+}
