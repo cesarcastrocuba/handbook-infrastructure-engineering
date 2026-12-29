@@ -387,7 +387,7 @@ repositories. All were rotated within a week; 31 were replaced by references to 
 
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
-| Secrets managers | [AWS Secrets Manager]{product=aws-secrets-manager}, [Azure Key Vault]{product=azure-key-vault}, [Google Secret Manager]{product=google-secret-manager}, [HashiCorp Vault]{product=hashicorp-vault}, [OpenBao]{product=openbao} | Scope, rotation features and licence |
+| Secrets managers | [AWS Secrets Manager]{product=aws-secrets-manager}, [Azure Key Vault]{product=azure-key-vault}, Google Cloud [Secret Manager]{product=google-secret-manager}, [HashiCorp Vault]{product=hashicorp-vault}, [OpenBao]{product=openbao} | Scope, rotation features and licence |
 | Encrypted files and secret scanning | [Gitleaks]{product=gitleaks}, [SOPS]{product=sops}, [TruffleHog]{product=trufflehog} | Encryption backends, detectors and licence |
 
 Examples, not recommendations; names and offers change, so check the provider's current
