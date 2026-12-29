@@ -1,0 +1,74 @@
+# Appendix G — Standards, Frameworks and Regulations
+
+This appendix lists the standards, frameworks and specifications that the book cites, with what each one covers and the chapters that use it. Each is cited in the version that was current in December 2026. A standard that changes may change a recommendation, so the list is also a review list for the next edition. The full citations are in the References.
+
+## G.1 Foundations
+
+| Standard, framework or specification | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [The C4 Model for Visualising Software Architecture]{source=brown-c4-model-visualising} | The C4 Model for Visualising Software Architecture | 1, 22 |
+| [Markdown Architectural Decision Records (MADR)]{source=madr-contributors-markdown-architectural-decision} | Markdown Architectural Decision Records (MADR) | 1, 22 |
+| [Directive (EU) 2022/2555]{source=eu-directive-2022-2555} | Cybersecurity across the Union (NIS2) | 2 |
+| [Regulation (EU) 2016/679]{source=eu-regulation-2016-679} | General Data Protection Regulation (GDPR) | 2 |
+| [ISO/IEC 25010:2023]{source=iso-iec-25010} | Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model | 2 |
+| [ISO/IEC 22123-1:2023]{source=iso-iec-22123-1} | Information Technology — Cloud Computing — Part 1: Vocabulary | 3 |
+| [NIST SP 800-145]{source=nist-sp-800-145} | The NIST Definition of Cloud Computing | 3 |
+| [AWS Well-Architected Framework: Generative AI Lens]{source=amazon-web-services-2025-aws-well-architected} | AWS Well-Architected Framework: Generative AI Lens | 4 |
+| [AWS Well-Architected Framework]{source=aws-well-architected-framework} | AWS Well-Architected Framework | 4 |
+| [Azure Well-Architected Framework]{source=azure-well-architected-framework} | Azure Well-Architected Framework | 4 |
+| [Google Cloud Well-Architected Framework]{source=google-cloud-well-architected} | Google Cloud Well-Architected Framework | 4 |
+
+: Foundations sources cited in this book
+
+## G.2 Compute and Storage
+
+| Standard, framework or specification | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [CNCF Platforms White Paper]{source=ctad-2023-cncf-platforms-white} | CNCF Platforms White Paper | 6 |
+| [Kubernetes documentation]{source=kubernetes-documentation} | Kubernetes Documentation | 6 |
+
+: Compute and Storage sources cited in this book
+
+## G.3 Network Design
+
+| Standard, framework or specification | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [RFC 1918]{source=rfc-1918} | Address Allocation for Private Internets | 10 |
+| [RFC 6598]{source=rfc-6598} | IANA-Reserved IPv4 Prefix for Shared Address Space | 10 |
+| [RFC 7348]{source=rfc-7348} | Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks | 10 |
+| [RFC 7432]{source=rfc-7432} | BGP MPLS-Based Ethernet VPN | 10 |
+| [RFC 8200]{source=rfc-8200} | Internet Protocol, Version 6 (IPv6) Specification | 10 |
+| [RFC 8365]{source=rfc-8365} | A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN) | 10 |
+| [NIST SP 800-207]{source=nist-sp-800-207} | Zero Trust Architecture | 11 |
+| [Kubernetes Gateway API]{source=kubernetes-gateway-api} | Gateway API | 12 |
+| [RFC 9110]{source=rfc-9110} | RFC 9110: HTTP Semantics | 12 |
+| [RFC 4786]{source=rfc-4786} | RFC 4786: Operation of Anycast Services | 13 |
+| [RFC 9111]{source=rfc-9111} | RFC 9111: HTTP Caching | 13 |
+| [NIST SP 800-204A]{source=nist-sp-800-204a} | NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture | 14 |
+| [SPIFFE]{source=spiffe} | Secure Production Identity Framework for Everyone (SPIFFE) | 14 |
+
+: Network Design sources cited in this book
+
+## G.4 Quality Attributes
+
+| Standard, framework or specification | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [ISO 22301:2019]{source=iso-22301} | Security and Resilience — Business Continuity Management Systems — Requirements | 16 |
+| [NIST SP 800-34 Rev. 1]{source=nist-sp-800-34r1} | NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems | 16 |
+| [OpenTelemetry Authors]{source=opentelemetry-specification} | OpenTelemetry Specification | 17 |
+| [FinOps Framework]{source=finops-framework} | FinOps Framework | 18 |
+| [FOCUS]{source=focus-specification} | FinOps Open Cost and Usage Specification (FOCUS) | 18 |
+| [NIST SP 800-57 Part 1]{source=nist-sp-800-57p1} | NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General | 19 |
+
+: Quality Attributes sources cited in this book
+
+## G.5 Delivery and Transition
+
+| Standard, framework or specification | Title or subject | Chapters |
+| :--- | :--- | :--- |
+| [ISO/IEC 19941]{source=iso-iec-19941} | Information Technology — Cloud Computing — Interoperability and Portability | 21 |
+| [ISO/IEC/IEEE 42010]{source=iso-iec-ieee-42010} | Software, Systems and Enterprise — Architecture Description | 22 |
+| [GHG Protocol Corporate Standard]{source=ghg-protocol-corporate-standard} | The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard | 23 |
+| [ISO/IEC 21031:2024]{source=iso-iec-21031} | Information Technology — Software Carbon Intensity (SCI) Specification | 23 |
+
+: Delivery and Transition sources cited in this book

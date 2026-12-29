@@ -1,0 +1,71 @@
+# Appendix H — Glossary of Terms
+
+Terms are listed alphabetically. The last column points to the section that defines or discusses each term. Terms of cloud strategy, such as landing zone or exit plan, are defined in the glossary of the *Enterprise Cloud Strategy Handbook*. Security terms are defined in the *Security Architecture Handbook*, and data terms in the books of the data trilogy.
+
+The definitions describe how this book uses a term. Where a standard defines the same term, that definition prevails in its own field. The definitions are shared with the other handbooks through the library's dictionary.
+
+## H.1 Terms
+
+<!-- library:glossary terms -->
+| Term | Meaning | Defined in |
+| :--- | :--- | :--- |
+| Agent sandbox | An isolated environment where an agent runs code or commands without access to systems outside the allowed scope. | 8.4.1 |
+| Anycast | A routing method in which the same address is announced from many locations, so that each user reaches the nearest one. | 13.2.1 |
+| Architecture decision record | A document of one significant decision: its context, the options considered, the choice and its consequences (ADR). | 22.3.1 |
+| Architecture fitness function | An automated check that measures how well a system meets a chosen architectural characteristic, with a threshold, an owner and a mode. | 4.4.1 |
+| Autoscaling | The automatic adjustment of the number or size of instances according to load. | 17.2.1 |
+| Zone | A separate data centre or group of data centres within a cloud region, with independent power, cooling and network. | 3.2.2 |
+| Blast radius | The share of users, services or data affected when a component fails. | 15.1.4 |
+| Region | A geographic area where a cloud provider runs a set of zones, with its own services and control systems. | 3.2.1 |
+| Content delivery network | A distributed set of edge caches that serve content to users from locations close to them (CDN). | 13.3.1 |
+| Cut-over | The moment and procedure by which an application switches from its old place to its new one. | 20.2.1 |
+| Data gravity | The tendency of large datasets to attract the applications and services that use them, because moving the data is slow and costly. | 7.4.5 |
+| Data transfer charge | A fee for moving data between zones, regions, providers or the internet. | 18.3.1 |
+| Decommissioning | The planned removal of infrastructure, including its data, addresses, rules, records and contracts. | 23.2.1 |
+| Diagrams as code | Diagrams described in text files that tools render, kept in version control. | 22.2.1 |
+| East-west traffic | The traffic between services, workloads and data stores inside an environment, as opposed to traffic entering or leaving it. | 14.1.1 |
+| eBPF | A technology that runs sandboxed programs inside the operating system kernel, triggered by events such as network packets. | 14.3.1 |
+| Envelope encryption | The encryption of data with a data key, which is itself encrypted with a master key held in a key service. | 19.4.3 |
+| Error budget | The amount of unavailability an availability target allows in a period, used to balance reliability and change. | 15.5.5 |
+| Failure domain | A set of components that can fail together because they share a cause, such as power, software or an operator. | 15.1.1 |
+| Fleet management | Managing many clusters or sites as one estate, with shared configuration, policies and staged upgrades. | 6.2.2 |
+| Gateway | The shared service through which uses reach models, with identity, limits, protection, records and fallback. | 12.4.1 |
+| Gateway API | A Kubernetes API for describing traffic entry and routing, with separate resources for the infrastructure, the gateway and the routes. | 12.3.2 |
+| Headroom | Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes. | 2.2.4 |
+| Hub and spoke | A network model that connects many spoke networks, one per account or solution, to a central hub that provides transit and shared services. | 10.2.1 |
+| Immutable copy | A backup that cannot be changed or deleted for a retention period, even by administrators. | 16.3.2 |
+| Isolated recovery environment | A separate domain, with its own identity and network, where clean copies are kept and services can be rebuilt after an attack. | 16.3.3 |
+| Latency budget | The division of an end-to-end latency target among the components of a request path, each with a share its owner can test. | 2.3.2 |
+| Least privilege | The principle that each identity has only the permissions needed for its tasks, for as long as it needs them. | 19.2.1 |
+| Load balancer | A component that receives traffic on one address and distributes it across several backend instances. | 12.1.1 |
+| MicroVM | A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel. | 5.4.1 |
+| Multi-cloud | The use of more than one cloud provider; in its active form, the same workload runs on several providers at once. | 21.1.1 |
+| Network policy | A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses. | 14.5.1 |
+| Private DNS | Name resolution for workloads, devices and services inside the enterprise's networks. | 13.1.2 |
+| Private endpoint | A private address through which workloads reach a provider's platform service, such as a database, storage or AI model. | 11.2.1 |
+| Rate limiting | The restriction of the number of requests a client, consumer or source can make in a period. | 12.5.1 |
+| Recovery time objective | The maximum time allowed to restore a service or data store after a disaster (RTO). | 16.1.1 |
+| Reference architecture | A reusable description of building blocks, responsibilities and connections for a class of solutions. | 4.1.1 |
+| Rehost | Moving an application to new infrastructure without changing it. | 20.1.1 |
+| Replatform | Moving an application while changing some parts to use cloud services, such as a managed database. | 20.1.2 |
+| Replication lag | The delay between a write in the primary and its appearance in a replica. | 16.4.2 |
+| Rightsizing | The adjustment of the size and type of resources to match their measured use. | 18.4.1 |
+| Runbook | A documented procedure for an operational task or failure, with steps, decisions and commands. | 22.4.1 |
+| Service mesh | An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry. | 14.2.1 |
+| Service quota | An adjustable limit that a cloud provider sets per account or region, such as compute cores or accelerators, raised on request. | 3.4.2 |
+| Shared responsibility model | The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration. | 3.3.1 |
+| Software carbon intensity | The emissions of software expressed per unit of work, such as per order or per request (SCI). | 23.3.2 |
+| Solution infrastructure design | The set of decisions on where a solution runs, how its parts connect and how it meets its quality targets. | 1.1.1 |
+| Spine-leaf | A network topology in which every leaf switch connects to every spine switch, giving equal paths between any two servers. | 10.4.1 |
+| Telemetry pipeline | The components that collect metrics, logs and traces from sources, process them and send them to stores. | 17.5.1 |
+| Unit cost | Cost divided by a business measure, such as an order, a store or an employee. | 18.2.1 |
+| Warm standby | A recovery topology that runs a smaller, working copy of a solution in the recovery region, scaled up at failover. | 16.2.3 |
+| Web application firewall | A component that inspects HTTP requests and blocks those that match attack patterns or violate rules (WAF). | 13.4.1 |
+| Well-architected framework | A provider's structured guide of design principles, questions and practices for building good cloud solutions, organized in pillars. | 4.2.1 |
+| Workload identity | An identity given to an application or automation so that it can authenticate to services without stored secrets. | 19.1.2 |
+| Zero-touch provisioning | Automatic configuration of a new or replacement device when it is plugged in, without skilled staff on site. | 9.5.2 |
+| Zero trust network access | Access granted to specific applications, not to networks, after the user's identity and device are verified. | 11.4.1 |
+
+: Terms defined in this handbook
+
+<!-- /library -->

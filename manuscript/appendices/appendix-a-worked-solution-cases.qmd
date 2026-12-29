@@ -1,0 +1,105 @@
+# Appendix A — Worked Solution Cases on the Reference Scenario
+
+The chapters develop the infrastructure of the reference retailer's solutions one decision at a time. This appendix assembles those steps. A.1 describes the solutions and the teams. A.2 shows the order platform before and after the three years of the cases. A.3 groups the failures, A.4 lists the canonical facts and A.5 indexes the cases by chapter.
+
+All figures are illustrative. They describe a fictitious company and are not benchmarks.
+
+## A.1 The Solutions and Teams
+
+**Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the companion series. In year 1 it named cloud and network architects for its four largest solutions: the order platform, the store edge platform, the data platform and the integration platform. The AI platform followed in year 2.
+
+| Team | Responsible for | Appears above all in |
+| :--- | :--- | :--- |
+| Order platform architects and eight service teams | Web shop, checkout, accounts, partner and mobile APIs | Chapters 1, 2, 4, 10, 12, 15–18 |
+| Platform team | Shared Kubernetes clusters, fleet, gateways, mesh | Chapters 6, 14 and 19 |
+| Store technology | Store edge platform, tills and handhelds | Chapters 2 and 9 |
+| Network team | Hubs, colocation fabrics, interconnects, DNS | Chapters 10, 11 and 13 |
+| Data platform | Analytics, order archive, forecasting | Chapters 7, 18 and 21 |
+| AI platform | Model gateway, agent runtimes, sandboxes | Chapters 8, 11 and 19 |
+| Security and resilience | Vault, recovery tests, permissions | Chapters 16 and 19 |
+
+: Teams in the cases
+
+## A.2 The Order Platform before and after
+
+| Aspect | Go-live (years 1–2) | Year 3 |
+| :--- | :--- | :--- |
+| Compute | Managed Kubernetes in three zones; reporting on two virtual machines | Shared clusters only; last virtual machines retired in month 34 |
+| Regional failover | 5 hours 40 minutes in month 14, with manual steps | 1 hour 50 minutes from the decision in tests; used in the year 3 outage |
+| Traffic entry | Regional balancer, manual DNS change for failover | Global anycast entry, weights moved in steps |
+| Service networking | Flat cluster network | Default deny, strict mutual TLS for all 38 services |
+| Payment egress | One NAT gateway in one zone | NAT per zone, pooled connections |
+| Product images | Cache key with every parameter | Lean key, 96 % hit ratio |
+| Transfer charges | About EUR 41,000 a month | About EUR 19,000 a month |
+| Rebuild from the vault | Not tested | 22 hours in the month 33 exercise |
+| Decision records | 31 | 58, nine superseding earlier ones |
+
+: The order platform at go-live and in year 3
+
+## A.3 The Failures Together
+
+| Group | Failures | Lesson |
+| :--- | :--- | :--- |
+| Single points behind redundancy | Identity in one region (1); NAT gateway and cache in one zone (15); network diagram that hid it (22) | Trace dependencies from flows and accounts, not diagrams |
+| Limits under load | Search reindex hit a quota (3); pods ran out of addresses (10); scale-up overloaded the standby (12); NAT ports exhausted on Black Friday (17) | Test at peak with real paths, and plan quotas, addresses and ports |
+| Assumptions about time | Handheld sessions expired offline (9); promotions an hour early from local times (7); flow checks that missed a monthly job (14) | Test longer than the design limit and over full business cycles |
+| Hidden callers and paths | Shared ticket token (8); DNS zone linked in one region (11); warehouse jobs on the old database (20); carrier firewall with the old address (23) | Separate identities, check every region and make old systems fail loudly |
+| Cost and data paths | Spot capacity scarce in December (5); tracking tags in the cache key (13); zone-aware routing overloaded one zone (18); raw data across providers (21) | Put fallbacks, volumes and charges into the design |
+| Control of automation | Job without resource requests evicted checkout pods (6); agent in a human group deleted a policy (19); rebuild that depended on the production registry (16) | Guardrails, own identities and copies that production cannot reach |
+
+: The failures of the worked examples by group (chapter numbers in brackets)
+
+## A.4 Canonical Facts
+
+| Fact | Value | Chapters |
+| :--- | :--- | :--- |
+| Online orders | About 38,000 on a normal day; about 190,000 on Black Friday, about 210,000 planned in year 3 | 4, 17 |
+| December peak | Peak hour about four times the yearly average | 2, 17 |
+| Order platform targets | 99.9 % a month; checkout below 800 ms at the 95th percentile; no data loss and minutes of interruption for a zone failure; RPO 5 minutes and RTO 1 hour for database corruption; RPO 5 minutes and RTO 4 hours for a regional failure; 24 hours for a destructive attack | 2, 16 |
+| Order platform design | Six weeks, six views, 31 decision records, nine automated checks | 1 |
+| Load per order | About nine service calls and four database writes | 2, 14, 17 |
+| Order database | Managed relational engine; standby in another zone; replica in the second EU region with lag below 20 seconds | 7, 16 |
+| Shared clusters | Four shared (production and non-production in two regions) and two dedicated (data, AI) | 6 |
+| Order platform network | A /20 per region; non-routed /16 pod range per cluster; about 1,400 routable addresses used | 10 |
+| Colocation hubs | Two, each with two 10 Gbit/s interconnects to two provider locations | 10, 11 |
+| Store platform | About 150 of 220 stores in year 2; offline design 4 hours after year 3 | 9 |
+| Regional failover | 5 hours 40 minutes in month 14; 1 hour 50 minutes in month 20 | 1, 12, 16 |
+| Zone incident | Month 17; card payments failed for 38 minutes | 15 |
+| Mesh | 38 services in strict mutual TLS by month 21 | 14 |
+| Peak week, year 3 | Checkout 620 ms at the 95th percentile; 2 % of payments failed for 25 minutes on Black Friday | 17 |
+| Transfer charges | About EUR 41,000 to about EUR 19,000 a month | 18 |
+| Rebuild exercises | 34 hours in month 27; 22 hours in month 33 | 16 |
+| Platform agent | Six designed actions; about 30 % of night-time cluster alerts handled | 19 |
+| Last virtual machines | Removed in month 34; about EUR 2,300 a month saved | 23 |
+
+: Canonical facts of the reference scenario in this book
+
+## A.5 Index of Cases by Chapter
+
+| Chapter | Worked example | Failure |
+| :--- | :--- | :--- |
+| 1 | The infrastructure design of the new order platform | Customer sign-in depended on an identity service in one region |
+| 2 | Requirements for the store edge platform | No latency target for handheld stock lookups |
+| 3 | Rebuilding search on managed services | The December reindex hit an instance quota |
+| 4 | Reviewing the checkout platform | A query growth rated medium slowed checkout in December |
+| 5 | Choosing compute for six workloads | Spot capacity ran short for nightly analytics |
+| 6 | One cluster per team or one per environment | A job without resource requests evicted checkout pods |
+| 7 | Moving the pricing database to a managed service | Promotions started an hour early in two countries in rehearsal |
+| 8 | An isolated runtime for the store operations agent | A shared ticket token reached stores outside the pilot |
+| 9 | Running the store platform when the WAN is down | Handheld sessions expired after 1 hour 10 minutes |
+| 10 | A network for the order platform in two regions | Pods ran out of routable addresses at 75 % of planned peak |
+| 11 | Private access to model endpoints | The model DNS zone was linked in one region only |
+| 12 | Shifting checkout traffic between regions | Moving all traffic at once overloaded the standby cluster |
+| 13 | Serving product images to nine countries | Tracking tags in the cache key cut the hit ratio to 61 % |
+| 14 | Introducing a mesh without stopping delivery | Strict mode broke a monthly export from outside the mesh |
+| 15 | Finding the single zone in a multi-zone design | Payment egress used a NAT gateway in one zone |
+| 16 | Rebuilding accounts and clusters after an attack | Manifests pointed to the production registry |
+| 17 | Peak week capacity for the web shop | NAT ports ran out on Black Friday |
+| 18 | A design that halved transfer charges | Zone-aware routing overloaded one zone |
+| 19 | Least privilege for a platform with agents | An agent in a human group deleted a network policy |
+| 20 | Cutting over replenishment at night | Warehouse jobs kept writing to the old database |
+| 21 | Running one analytics workload in a second cloud | The job read six terabytes from the primary provider |
+| 22 | One source for the network diagram | The first generated diagram had 1,800 elements |
+| 23 | Retiring the last virtual machines of the web shop | A carrier's firewall allowed only the old address |
+
+: Worked examples and their failures by chapter

@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Strategy and\nsolution designs"]; e [class="focal", label="Infrastructure\nengineering"]; c [label="Code and\nmodules"]; t [label="Tests and\npipelines"]; o [label="Running\nestate"]; f [label="Feedback:\nincidents, costs,\ndrift"]; d -> e; e -> c; c -> t; t -> o; o -> f; f -> e;
+}

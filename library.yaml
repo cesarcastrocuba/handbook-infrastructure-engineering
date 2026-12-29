@@ -1,0 +1,117 @@
+hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library
+book: INE
+references:
+  groups:
+    foundations:
+    - brown-c4-model-visualising
+    - madr-contributors-markdown-architectural-decision
+    - nygard-2011-documenting-architecture-decisions
+    - eu-directive-2022-2555
+    - eu-regulation-2016-679
+    - iso-iec-25010
+    - iso-iec-22123-1
+    - nist-sp-800-145
+    - amazon-web-services-2025-aws-well-architected
+    - aws-well-architected-framework
+    - azure-well-architected-framework
+    - ford-2022-building-evolutionary-architectures
+    - google-cloud-well-architected
+    compute-and-storage:
+    - ctad-2023-cncf-platforms-white
+    - kubernetes-documentation
+    network-design:
+    - rfc-1918
+    - rfc-6598
+    - rfc-7348
+    - rfc-7432
+    - rfc-8200
+    - rfc-8365
+    - nist-sp-800-207
+    - kubernetes-gateway-api
+    - rfc-9110
+    - rfc-4786
+    - rfc-9111
+    - ebpf-io
+    - nist-sp-800-204a
+    - spiffe
+    quality-attributes:
+    - nygard-2018-release-it-design
+    - rosenthal-2020-chaos-engineering-system
+    - iso-22301
+    - nist-sp-800-34r1
+    - gregg-use-method
+    - opentelemetry-specification
+    - finops-framework
+    - focus-specification
+    - storment-2023-cloud-finops
+    - nist-sp-800-57p1
+    delivery-and-transition:
+    - iso-iec-19941
+    - iso-iec-ieee-42010
+    - ghg-protocol-corporate-standard
+    - iso-iec-21031
+glossary:
+  groups:
+    terms:
+      columns:
+      - Term
+      - Meaning
+      - Defined in
+      terms:
+        agent-sandbox: 8.4.1
+        anycast: 13.2.1
+        architecture-decision-record: 22.3.1
+        architecture-fitness-function: 4.4.1
+        autoscaling: 17.2.1
+        availability-zone: 3.2.2
+        blast-radius: 15.1.4
+        cloud-region: 3.2.1
+        content-delivery-network: 13.3.1
+        cut-over: 20.2.1
+        data-gravity: 7.4.5
+        data-transfer-charge: 18.3.1
+        decommissioning: 23.2.1
+        diagrams-as-code: 22.2.1
+        east-west-traffic: 14.1.1
+        ebpf: 14.3.1
+        envelope-encryption: 19.4.3
+        error-budget: 15.5.5
+        failure-domain: 15.1.1
+        fleet-management: 6.2.2
+        gateway: 12.4.1
+        gateway-api: 12.3.2
+        headroom: 2.2.4
+        hub-and-spoke: 10.2.1
+        immutable-copy: 16.3.2
+        isolated-recovery-environment: 16.3.3
+        latency-budget: 2.3.2
+        least-privilege: 19.2.1
+        load-balancer: 12.1.1
+        microvm: 5.4.1
+        multi-cloud: 21.1.1
+        network-policy: 14.5.1
+        private-dns: 13.1.2
+        private-endpoint: 11.2.1
+        rate-limiting: 12.5.1
+        recovery-time-objective: 16.1.1
+        reference-architecture: 4.1.1
+        rehost: 20.1.1
+        replatform: 20.1.2
+        replication-lag: 16.4.2
+        rightsizing: 18.4.1
+        runbook: 22.4.1
+        service-mesh: 14.2.1
+        service-quota: 3.4.2
+        shared-responsibility-model: 3.3.1
+        software-carbon-intensity: 23.3.2
+        solution-infrastructure-design: 1.1.1
+        spine-leaf: 10.4.1
+        telemetry-pipeline: 17.5.1
+        unit-cost: 18.2.1
+        warm-standby: 16.2.3
+        web-application-firewall: 13.4.1
+        well-architected-framework: 4.2.1
+        workload-identity: 19.1.2
+        zero-touch-provisioning: 9.5.2
+        zero-trust-network-access: 11.4.1
+      caption: Terms defined in this handbook

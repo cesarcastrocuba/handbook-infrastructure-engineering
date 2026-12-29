@@ -1,0 +1,27 @@
+# Conclusions {.unnumbered}
+
+This handbook has followed the infrastructure of solutions from requirements to retirement. Its chapters describe many choices, but a few principles recur in all of them.
+
+## Principles
+
+1. **Requirements with numbers.** Availability, recovery, latency, capacity and cost targets are stated with numbers and conditions, and each has a test (Chapters 2 and 17).
+2. **References before invention.** Reference designs and well-architected reviews carry the enterprise's experience; deviations are recorded decisions (Chapter 4).
+3. **The workload chooses the platform.** Compute and storage follow load patterns, state and constraints, from a short list of approved platforms (Chapters 5–7).
+4. **Isolation by default for agents.** Code written by agents runs in sandboxes, and agents act through designed actions with their own identities (Chapters 8 and 19).
+5. **Names, paths and limits are design.** Address ranges, DNS, egress, ports and quotas are decided early, because they fail late and loudly (Chapters 10, 11 and 17).
+6. **Private by default.** Services have no public exposure except through a few designed entry points, and origins accept traffic only from them (Chapters 11, 13 and 19).
+7. **Failure domains are traced, not assumed.** Every component and dependency is placed across zones with capacity to spare, and tests remove zones regularly (Chapter 15).
+8. **Recovery is tested end to end.** Failover moves identity, DNS, traffic and data together; rebuilds come from a vault that production cannot touch (Chapter 16).
+9. **Cost per unit.** Unit costs and the data paths behind transfer charges are part of the design review (Chapter 18).
+10. **Documents generated from reality.** Views of what exists come from code, accounts and flows, and drift is reported (Chapter 22).
+11. **Small steps over big rewrites.** Solutions modernize, retire and adopt new services through staged changes and trials with exit criteria (Chapters 20 and 23).
+
+## What the Reference Retailer Learned
+
+The order platform appeared in most chapters. In year 1 it was designed in six weeks, with six views and 31 decision records. Its first regional failover took 5 hours 40 minutes against a 4-hour target. In year 2 a load test stopped at three quarters of the Black Friday plan because pods ran out of addresses. A zone power problem stopped card payments for 38 minutes because payment egress used one zone. A cache key with tracking tags cut the image hit ratio to 61 %. Each failure led to a rule.
+
+In year 3 the same platform carried the busiest week of the year with checkout at 620 ms, moved to the second region during a real outage, and was rebuilt from the vault in 22 hours in an exercise. Its last virtual machines were retired in month 34. None of this came from one design. It came from designs that were tested, measured and corrected.
+
+## Where to Go Next
+
+Readers who set the enterprise direction for providers, landing zones and networks continue with the *Enterprise Cloud Strategy Handbook*. Readers who build the designs in code, clusters and networks continue with the *Infrastructure Engineering Handbook*. The security, data and AI books go deeper on the controls, stores and models that run on this infrastructure.

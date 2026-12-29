@@ -1,0 +1,1013 @@
+{
+  "commit": "e379707e49bd00fa66208c1614123782fd24d9e8",
+  "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
+  "products": {
+    "ansible": {
+      "category": "fleet-gitops-and-configuration",
+      "licence": "GPL-3.0",
+      "name": "Ansible",
+      "status": "active",
+      "url": "https://www.ansible.com/"
+    },
+    "chef": {
+      "category": "configuration-management",
+      "licence": "Apache-2.0 and commercial",
+      "name": "Chef",
+      "status": "active",
+      "url": "https://www.chef.io/"
+    },
+    "coder": {
+      "category": "development-environments",
+      "licence": "AGPL-3.0 and commercial",
+      "name": "Coder",
+      "status": "active",
+      "url": "https://coder.com/"
+    },
+    "dev-containers": {
+      "category": "development-environments",
+      "licence": "open specification",
+      "name": "Dev Containers",
+      "status": "active",
+      "url": "https://containers.dev/"
+    },
+    "github-codespaces": {
+      "category": "development-environments",
+      "licence": "proprietary service",
+      "name": "GitHub Codespaces",
+      "status": "active",
+      "url": "https://github.com/features/codespaces"
+    },
+    "k9s": {
+      "category": "kubernetes-clients",
+      "licence": "Apache-2.0",
+      "name": "k9s",
+      "status": "active",
+      "url": "https://k9scli.io/"
+    },
+    "kubectl": {
+      "category": "kubernetes-clients",
+      "licence": "Apache-2.0",
+      "name": "kubectl",
+      "status": "active",
+      "url": "https://kubernetes.io/docs/reference/kubectl/"
+    },
+    "lens": {
+      "category": "kubernetes-clients",
+      "licence": "proprietary",
+      "name": "Lens",
+      "status": "active",
+      "url": "https://k8slens.dev/"
+    },
+    "opentofu": {
+      "category": "infrastructure-code",
+      "licence": "MPL-2.0",
+      "name": "OpenTofu",
+      "status": "active",
+      "url": "https://opentofu.org/"
+    },
+    "pulumi": {
+      "category": "infrastructure-code",
+      "licence": "Apache-2.0; cloud service is commercial",
+      "name": "Pulumi",
+      "status": "active",
+      "url": "https://www.pulumi.com/"
+    },
+    "puppet": {
+      "category": "configuration-management",
+      "licence": "Apache-2.0 and commercial",
+      "name": "Puppet",
+      "status": "active",
+      "url": "https://www.puppet.com/"
+    },
+    "salt": {
+      "category": "configuration-management",
+      "licence": "Apache-2.0",
+      "name": "Salt",
+      "status": "active",
+      "url": "https://saltproject.io/"
+    },
+    "terraform": {
+      "category": "infrastructure-code",
+      "licence": "BUSL-1.1; cloud service is commercial",
+      "name": "Terraform",
+      "status": "active",
+      "url": "https://developer.hashicorp.com/terraform"
+    }
+  },
+  "schema_version": "1.0",
+  "sources": {
+    "amazon-web-services-2025-aws-well-architected": {
+      "citation": "Amazon Web Services. *AWS Well-Architected Framework: Generative AI Lens*. 2025.",
+      "kind": "framework",
+      "title": "AWS Well-Architected Framework: Generative AI Lens",
+      "year": 2025
+    },
+    "aws-well-architected-framework": {
+      "citation": "Amazon Web Services. *AWS Well-Architected Framework*. Consulted December 2026.",
+      "kind": "framework",
+      "label": "AWS Well-Architected Framework",
+      "title": "AWS Well-Architected Framework",
+      "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+      "year": 2026
+    },
+    "azure-well-architected-framework": {
+      "citation": "Microsoft. *Azure Well-Architected Framework*. Microsoft Learn, consulted December 2026.",
+      "kind": "framework",
+      "label": "Azure Well-Architected Framework",
+      "title": "Azure Well-Architected Framework",
+      "url": "https://learn.microsoft.com/azure/well-architected/",
+      "year": 2026
+    },
+    "beyer-2016-site-reliability-engineering": {
+      "citation": "Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016.",
+      "kind": "book",
+      "label": "Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.)",
+      "title": "Site Reliability Engineering: How Google Runs Production Systems",
+      "url": "https://sre.google/sre-book/table-of-contents/",
+      "year": 2016
+    },
+    "brown-c4-model-visualising": {
+      "citation": "Brown, S. *The C4 Model for Visualising Software Architecture*. c4model.com.",
+      "kind": "framework",
+      "title": "The C4 Model for Visualising Software Architecture"
+    },
+    "ctad-2023-cncf-platforms-white": {
+      "citation": "CNCF TAG App Delivery. *CNCF Platforms White Paper*. Cloud Native Computing Foundation, 2023.",
+      "kind": "web",
+      "title": "CNCF Platforms White Paper",
+      "year": 2023
+    },
+    "dora-research-program": {
+      "citation": "DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.",
+      "kind": "web",
+      "label": "DORA",
+      "title": "DORA Research Program and Software Delivery Performance Metrics",
+      "url": "https://dora.dev/",
+      "year": 2026
+    },
+    "ebpf-io": {
+      "citation": "eBPF Foundation. *What is eBPF?* Consulted December 2026.",
+      "kind": "web",
+      "label": "ebpf.io",
+      "title": "What is eBPF?",
+      "url": "https://ebpf.io/what-is-ebpf/",
+      "year": 2026
+    },
+    "eu-directive-2022-2555": {
+      "aliases": [
+        "NIS2",
+        "NIS2 Directive"
+      ],
+      "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
+      "kind": "law",
+      "label": "Directive (EU) 2022/2555",
+      "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
+      "year": 2022
+    },
+    "eu-regulation-2016-679": {
+      "aliases": [
+        "GDPR"
+      ],
+      "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
+      "kind": "law",
+      "label": "Regulation (EU) 2016/679",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "year": 2016
+    },
+    "finops-framework": {
+      "citation": "FinOps Foundation. *FinOps Framework*. Consulted December 2026.",
+      "kind": "framework",
+      "label": "FinOps Framework",
+      "title": "FinOps Framework",
+      "url": "https://www.finops.org/framework/",
+      "year": 2026
+    },
+    "focus-specification": {
+      "citation": "FinOps Foundation. *FinOps Open Cost and Usage Specification (FOCUS)*. Consulted December 2026.",
+      "kind": "standard",
+      "label": "FOCUS",
+      "title": "FinOps Open Cost and Usage Specification (FOCUS)",
+      "url": "https://focus.finops.org/",
+      "year": 2026
+    },
+    "ford-2022-building-evolutionary-architectures": {
+      "citation": "Ford, N., Parsons, R., Kua, P. and Sadalage, P. *Building Evolutionary Architectures*. O'Reilly Media, 2nd edition, 2022.",
+      "kind": "book",
+      "title": "Building Evolutionary Architectures",
+      "year": 2022
+    },
+    "ghg-protocol-corporate-standard": {
+      "aliases": [
+        "GHG Protocol Corporate Standard",
+        "GHG Protocol"
+      ],
+      "citation": "World Resources Institute and World Business Council for Sustainable Development. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. 2004.",
+      "kind": "standard",
+      "title": "The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard",
+      "url": "https://ghgprotocol.org/corporate-standard",
+      "year": 2004
+    },
+    "google-cloud-well-architected": {
+      "citation": "Google Cloud. *Google Cloud Well-Architected Framework*. Consulted December 2026.",
+      "kind": "framework",
+      "label": "Google Cloud Well-Architected Framework",
+      "title": "Google Cloud Well-Architected Framework",
+      "url": "https://cloud.google.com/architecture/framework",
+      "year": 2026
+    },
+    "gregg-use-method": {
+      "citation": "Gregg, B. *The USE Method*. Consulted December 2026.",
+      "kind": "web",
+      "label": "Brendan Gregg",
+      "title": "The USE Method",
+      "url": "https://www.brendangregg.com/usemethod.html",
+      "year": 2026
+    },
+    "iso-22301": {
+      "aliases": [
+        "ISO 22301"
+      ],
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "edition": "2019",
+      "kind": "standard",
+      "label": "ISO 22301:2019",
+      "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
+      "url": "https://www.iso.org/standard/22301",
+      "year": 2019
+    },
+    "iso-iec-19941": {
+      "citation": "ISO/IEC 19941:2017. *Information Technology — Cloud Computing — Interoperability and Portability*.",
+      "kind": "standard",
+      "label": "ISO/IEC 19941",
+      "title": "Information Technology — Cloud Computing — Interoperability and Portability",
+      "url": "https://www.iso.org/standard/66639.html",
+      "year": 1994
+    },
+    "iso-iec-21031": {
+      "citation": "ISO/IEC 21031:2024. *Information Technology — Software Carbon Intensity (SCI) Specification*.",
+      "kind": "standard",
+      "label": "ISO/IEC 21031:2024",
+      "title": "Information Technology — Software Carbon Intensity (SCI) Specification",
+      "url": "https://www.iso.org/standard/86612.html",
+      "year": 2024
+    },
+    "iso-iec-22123-1": {
+      "citation": "ISO/IEC 22123-1:2023. *Information Technology — Cloud Computing — Part 1: Vocabulary*.",
+      "kind": "standard",
+      "label": "ISO/IEC 22123-1:2023",
+      "title": "Information Technology — Cloud Computing — Part 1: Vocabulary",
+      "url": "https://www.iso.org/standard/80351.html",
+      "year": 2023
+    },
+    "iso-iec-25010": {
+      "citation": "ISO/IEC 25010:2023. *Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model*.",
+      "kind": "standard",
+      "label": "ISO/IEC 25010:2023",
+      "title": "Systems and Software Engineering — Systems and Software Quality Requirements and Evaluation (SQuaRE) — Product Quality Model",
+      "url": "https://www.iso.org/standard/78176.html",
+      "year": 2023
+    },
+    "iso-iec-ieee-42010": {
+      "citation": "ISO/IEC/IEEE 42010:2022. *Software, Systems and Enterprise — Architecture Description*.",
+      "kind": "standard",
+      "label": "ISO/IEC/IEEE 42010",
+      "title": "Software, Systems and Enterprise — Architecture Description",
+      "url": "https://www.iso.org/standard/74393.html",
+      "year": 2010
+    },
+    "kubernetes-documentation": {
+      "citation": "The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.",
+      "kind": "web",
+      "label": "Kubernetes documentation",
+      "title": "Kubernetes Documentation",
+      "url": "https://kubernetes.io/docs/home/",
+      "year": 2026
+    },
+    "kubernetes-gateway-api": {
+      "citation": "Kubernetes SIG Network. *Gateway API*. Consulted December 2026.",
+      "kind": "web",
+      "label": "Kubernetes Gateway API",
+      "title": "Gateway API",
+      "url": "https://gateway-api.sigs.k8s.io/",
+      "year": 2026
+    },
+    "madr-contributors-markdown-architectural-decision": {
+      "citation": "MADR contributors. *Markdown Architectural Decision Records (MADR)*, version 4.0.0.",
+      "kind": "web",
+      "title": "Markdown Architectural Decision Records (MADR)"
+    },
+    "morris-infrastructure-as-code": {
+      "citation": "Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*, 3rd edition. O'Reilly Media, 2025.",
+      "kind": "book",
+      "label": "Kief Morris",
+      "title": "Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age",
+      "url": "https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed",
+      "year": 2025
+    },
+    "nist-sp-800-145": {
+      "citation": "Mell, P. and Grance, T. *The NIST Definition of Cloud Computing*. NIST SP 800-145, September 2011.",
+      "kind": "standard",
+      "label": "NIST SP 800-145",
+      "title": "The NIST Definition of Cloud Computing",
+      "url": "https://csrc.nist.gov/pubs/sp/800/145/final",
+      "year": 2011
+    },
+    "nist-sp-800-204a": {
+      "citation": "Chandramouli, R. and Butcher, Z. *NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture*. NIST, May 2020.",
+      "kind": "standard",
+      "label": "NIST SP 800-204A",
+      "title": "NIST SP 800-204A: Building Secure Microservices-based Applications Using Service-Mesh Architecture",
+      "url": "https://csrc.nist.gov/pubs/sp/800/204/a/final",
+      "year": 2020
+    },
+    "nist-sp-800-207": {
+      "citation": "Rose, S., Borchert, O., Mitchell, S. and Connelly, S. *Zero Trust Architecture*. NIST Special Publication 800-207. National Institute of Standards and Technology, 2020.",
+      "kind": "standard",
+      "label": "NIST SP 800-207",
+      "title": "Zero Trust Architecture",
+      "url": "https://doi.org/10.6028/NIST.SP.800-207",
+      "year": 2020
+    },
+    "nist-sp-800-34r1": {
+      "citation": "Swanson, M. et al. *NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems*. NIST, May 2010.",
+      "kind": "standard",
+      "label": "NIST SP 800-34 Rev. 1",
+      "title": "NIST SP 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems",
+      "url": "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final",
+      "year": 2010
+    },
+    "nist-sp-800-57p1": {
+      "citation": "Barker, E. *NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General*. NIST, May 2020.",
+      "kind": "standard",
+      "label": "NIST SP 800-57 Part 1",
+      "title": "NIST SP 800-57 Part 1 Rev. 5: Recommendation for Key Management: Part 1 – General",
+      "url": "https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final",
+      "year": 2020
+    },
+    "nygard-2011-documenting-architecture-decisions": {
+      "citation": "Nygard, M. \"Documenting Architecture Decisions\". Cognitect blog, 2011.",
+      "kind": "article",
+      "title": "Documenting Architecture Decisions",
+      "year": 2011
+    },
+    "nygard-2018-release-it-design": {
+      "citation": "Nygard, M. T. *Release It! Design and Deploy Production-Ready Software*. Pragmatic Bookshelf, 2nd edition, 2018.",
+      "kind": "book",
+      "title": "Release It! Design and Deploy Production-Ready Software",
+      "year": 2018
+    },
+    "opentelemetry-specification": {
+      "aliases": [
+        "OpenTelemetry"
+      ],
+      "citation": "OpenTelemetry Authors. *OpenTelemetry Specification*. Cloud Native Computing Foundation.",
+      "kind": "standard",
+      "label": "OpenTelemetry Authors",
+      "title": "OpenTelemetry Specification",
+      "url": "https://opentelemetry.io/docs/specs/otel/"
+    },
+    "rfc-1918": {
+      "citation": "Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.",
+      "kind": "standard",
+      "label": "RFC 1918",
+      "title": "Address Allocation for Private Internets",
+      "url": "https://www.rfc-editor.org/rfc/rfc1918",
+      "year": 1918
+    },
+    "rfc-4786": {
+      "citation": "Abley, J. and Lindqvist, K. *RFC 4786: Operation of Anycast Services*. IETF, December 2006.",
+      "kind": "standard",
+      "label": "RFC 4786",
+      "title": "RFC 4786: Operation of Anycast Services",
+      "url": "https://www.rfc-editor.org/rfc/rfc4786",
+      "year": 2006
+    },
+    "rfc-6598": {
+      "citation": "Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.",
+      "kind": "standard",
+      "label": "RFC 6598",
+      "title": "IANA-Reserved IPv4 Prefix for Shared Address Space",
+      "url": "https://www.rfc-editor.org/rfc/rfc6598",
+      "year": 2012
+    },
+    "rfc-7348": {
+      "citation": "Mahalingam, M. et al. *Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks*. RFC 7348, IETF, August 2014.",
+      "kind": "standard",
+      "label": "RFC 7348",
+      "title": "Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks",
+      "url": "https://www.rfc-editor.org/rfc/rfc7348",
+      "year": 2014
+    },
+    "rfc-7432": {
+      "citation": "Sajassi, A. et al. *BGP MPLS-Based Ethernet VPN*. RFC 7432, IETF, February 2015.",
+      "kind": "standard",
+      "label": "RFC 7432",
+      "title": "BGP MPLS-Based Ethernet VPN",
+      "url": "https://www.rfc-editor.org/rfc/rfc7432",
+      "year": 2015
+    },
+    "rfc-8200": {
+      "citation": "Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.",
+      "kind": "standard",
+      "label": "RFC 8200",
+      "title": "Internet Protocol, Version 6 (IPv6) Specification",
+      "url": "https://www.rfc-editor.org/rfc/rfc8200",
+      "year": 2017
+    },
+    "rfc-8365": {
+      "citation": "Sajassi, A. et al. *A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)*. RFC 8365, IETF, March 2018.",
+      "kind": "standard",
+      "label": "RFC 8365",
+      "title": "A Network Virtualization Overlay Solution Using Ethernet VPN (EVPN)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8365",
+      "year": 2018
+    },
+    "rfc-9110": {
+      "citation": "Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9110: HTTP Semantics*. IETF, June 2022.",
+      "kind": "standard",
+      "label": "RFC 9110",
+      "title": "RFC 9110: HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "year": 2022
+    },
+    "rfc-9111": {
+      "citation": "Fielding, R., Nottingham, M. and Reschke, J. (eds.). *RFC 9111: HTTP Caching*. IETF, June 2022.",
+      "kind": "standard",
+      "label": "RFC 9111",
+      "title": "RFC 9111: HTTP Caching",
+      "url": "https://www.rfc-editor.org/rfc/rfc9111",
+      "year": 2022
+    },
+    "rosenthal-2020-chaos-engineering-system": {
+      "citation": "Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O'Reilly Media, 2020.",
+      "kind": "book",
+      "title": "Chaos Engineering: System Resiliency in Practice",
+      "year": 2020
+    },
+    "spiffe": {
+      "citation": "SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.",
+      "kind": "web",
+      "label": "SPIFFE",
+      "title": "Secure Production Identity Framework for Everyone (SPIFFE)",
+      "url": "https://spiffe.io/docs/latest/spiffe-about/overview/",
+      "year": 2026
+    },
+    "storment-2023-cloud-finops": {
+      "aliases": [
+        "Cloud FinOps"
+      ],
+      "citation": "Storment, J.R. and Fuller, M. *Cloud FinOps*. O'Reilly Media, 2nd edition, 2023.",
+      "kind": "book",
+      "title": "Cloud FinOps",
+      "year": 2023
+    }
+  },
+  "terms": {
+    "agent-sandbox": {
+      "areas": [
+        "ai",
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "An isolated environment where an agent runs code or commands without access to systems outside the allowed scope.",
+      "source": "book:CNA:8.4.1",
+      "term": "Agent sandbox"
+    },
+    "anycast": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "A routing method in which the same address is announced from many locations, so that each user reaches the nearest one.",
+      "source": "book:CNA:13.2.1",
+      "term": "Anycast"
+    },
+    "architecture-decision-record": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A document of one significant decision: its context, the options considered, the choice and its consequences (ADR).",
+      "source": "book:CNA:22.3.1",
+      "term": "Architecture decision record"
+    },
+    "architecture-fitness-function": {
+      "areas": [
+        "architecture",
+        "cloud-infrastructure"
+      ],
+      "definition": "An automated check that measures how well a system meets a chosen architectural characteristic, with a threshold, an owner and a mode.",
+      "source": "book:CNA:4.4.1",
+      "term": "Architecture fitness function"
+    },
+    "autoscaling": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The automatic adjustment of the number or size of instances according to load.",
+      "source": "book:CNA:17.2.1",
+      "term": "Autoscaling"
+    },
+    "availability-zone": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A separate data centre or group of data centres within a cloud region, with independent power, cooling and network.",
+      "source": "book:ECS:19.2.1",
+      "term": "Zone"
+    },
+    "blast-radius": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The share of users, services or data affected when a component fails.",
+      "source": "book:CNA:15.1.4",
+      "term": "Blast radius"
+    },
+    "cloud-region": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A geographic area where a cloud provider runs a set of zones, with its own services and control systems.",
+      "source": "book:ECS:19.2.2",
+      "term": "Region"
+    },
+    "content-delivery-network": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A distributed set of edge caches that serve content to users from locations close to them (CDN).",
+      "source": "book:CNA:13.3.1",
+      "term": "Content delivery network"
+    },
+    "cut-over": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The moment and procedure by which an application switches from its old place to its new one.",
+      "source": "book:ECS:9.2.4",
+      "term": "Cut-over"
+    },
+    "data-gravity": {
+      "areas": [
+        "data",
+        "cloud-infrastructure"
+      ],
+      "definition": "The tendency of large datasets to attract the applications and services that use them, because moving the data is slow and costly.",
+      "source": "book:CNA:7.4.5",
+      "term": "Data gravity"
+    },
+    "data-transfer-charge": {
+      "areas": [
+        "cloud-infrastructure",
+        "networking"
+      ],
+      "definition": "A fee for moving data between zones, regions, providers or the internet.",
+      "source": "book:CNA:18.3.1",
+      "term": "Data transfer charge"
+    },
+    "decommissioning": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The planned removal of infrastructure, including its data, addresses, rules, records and contracts.",
+      "source": "book:CNA:23.2.1",
+      "term": "Decommissioning"
+    },
+    "development-container": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A container image that packages the tools for working on a repository, so that engineers and pipelines use the same versions.",
+      "source": "book:INE:1.3.3",
+      "term": "Development container"
+    },
+    "diagrams-as-code": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "Diagrams described in text files that tools render, kept in version control.",
+      "source": "book:CNA:22.2.1",
+      "term": "Diagrams as code"
+    },
+    "east-west-traffic": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "The traffic between services, workloads and data stores inside an environment, as opposed to traffic entering or leaving it.",
+      "source": "book:CNA:14.1.1",
+      "term": "East-west traffic"
+    },
+    "ebpf": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A technology that runs sandboxed programs inside the operating system kernel, triggered by events such as network packets.",
+      "source": "book:CNA:14.3.1",
+      "term": "eBPF"
+    },
+    "envelope-encryption": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "The encryption of data with a data key, which is itself encrypted with a master key held in a key service.",
+      "source": "book:CNA:19.4.3",
+      "term": "Envelope encryption"
+    },
+    "error-budget": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The amount of unavailability an availability target allows in a period, used to balance reliability and change.",
+      "source": "book:CNA:15.5.5",
+      "term": "Error budget"
+    },
+    "failure-domain": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "A set of components that can fail together because they share a cause, such as power, software or an operator.",
+      "source": "book:CNA:15.1.1",
+      "term": "Failure domain"
+    },
+    "fleet-management": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Managing many clusters or sites as one estate, with shared configuration, policies and staged upgrades.",
+      "source": "book:CNA:6.2.2",
+      "term": "Fleet management"
+    },
+    "gateway": {
+      "areas": [
+        "architecture",
+        "ai",
+        "cloud-infrastructure"
+      ],
+      "definition": "The shared service through which uses reach models, with identity, limits, protection, records and fallback.",
+      "example": {
+        "source": "book:AIG:16.2.1",
+        "text": "The gateway knows the use that is calling and therefore its tier, its data class and its budget."
+      },
+      "not_confused_with": [
+        "guardrail"
+      ],
+      "note": "The gateway does not know whether an answer is correct for the business.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:16.2.1",
+      "term": "Gateway"
+    },
+    "gateway-api": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A Kubernetes API for describing traffic entry and routing, with separate resources for the infrastructure, the gateway and the routes.",
+      "source": "book:CNA:12.3.2",
+      "term": "Gateway API"
+    },
+    "headroom": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Spare capacity kept above the expected peak to absorb forecast errors, failures and sudden spikes.",
+      "source": "book:CNA:2.2.4",
+      "term": "Headroom"
+    },
+    "hub-and-spoke": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A network model that connects many spoke networks, one per account or solution, to a central hub that provides transit and shared services.",
+      "source": "book:CNA:10.2.1",
+      "term": "Hub and spoke"
+    },
+    "immutable-copy": {
+      "areas": [
+        "security",
+        "data"
+      ],
+      "definition": "A backup that cannot be changed or deleted for a retention period, even by administrators.",
+      "source": "book:ECS:19.3.2",
+      "term": "Immutable copy"
+    },
+    "immutable-infrastructure": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The practice of replacing servers and containers with new ones built from updated images instead of changing them in place.",
+      "source": "book:INE:1.4.5",
+      "term": "Immutable infrastructure"
+    },
+    "infrastructure-as-code": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The practice of defining infrastructure in machine-readable files that tools apply to create and change it.",
+      "source": "book:INE:1.4.1",
+      "term": "Infrastructure as code"
+    },
+    "infrastructure-engineering": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The discipline of building, running and changing compute, storage, networks and platforms through repeatable, tested methods.",
+      "source": "book:INE:1.1.1",
+      "term": "Infrastructure engineering"
+    },
+    "isolated-recovery-environment": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "A separate domain, with its own identity and network, where clean copies are kept and services can be rebuilt after an attack.",
+      "source": "book:ECS:19.3.3",
+      "term": "Isolated recovery environment"
+    },
+    "latency-budget": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The division of an end-to-end latency target among the components of a request path, each with a share its owner can test.",
+      "source": "book:CNA:2.3.2",
+      "term": "Latency budget"
+    },
+    "least-privilege": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "The principle that each identity has only the permissions needed for its tasks, for as long as it needs them.",
+      "source": "book:CNA:19.2.1",
+      "term": "Least privilege"
+    },
+    "load-balancer": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A component that receives traffic on one address and distributes it across several backend instances.",
+      "source": "book:CNA:12.1.1",
+      "term": "Load balancer"
+    },
+    "microvm": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.",
+      "source": "book:CNA:5.4.1",
+      "term": "MicroVM"
+    },
+    "multi-cloud": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The use of more than one cloud provider; in its active form, the same workload runs on several providers at once.",
+      "source": "book:ECS:3.3.4",
+      "term": "Multi-cloud"
+    },
+    "network-policy": {
+      "areas": [
+        "networking",
+        "security"
+      ],
+      "definition": "A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.",
+      "source": "book:CNA:14.5.1",
+      "term": "Network policy"
+    },
+    "private-dns": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "Name resolution for workloads, devices and services inside the enterprise's networks.",
+      "source": "book:ECS:13.3.2",
+      "term": "Private DNS"
+    },
+    "private-endpoint": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "A private address through which workloads reach a provider's platform service, such as a database, storage or AI model.",
+      "source": "book:ECS:12.3.4",
+      "term": "Private endpoint"
+    },
+    "rate-limiting": {
+      "areas": [
+        "networking",
+        "architecture"
+      ],
+      "definition": "The restriction of the number of requests a client, consumer or source can make in a period.",
+      "source": "book:CNA:12.5.1",
+      "term": "Rate limiting"
+    },
+    "recovery-time-objective": {
+      "areas": [
+        "cloud-infrastructure",
+        "data"
+      ],
+      "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
+      "source": "book:CNA:2.1.3",
+      "term": "Recovery time objective"
+    },
+    "reference-architecture": {
+      "areas": [
+        "architecture"
+      ],
+      "definition": "A reusable description of building blocks, responsibilities and connections for a class of solutions.",
+      "example": {
+        "source": "book:AIG:15.1.1",
+        "text": "A description of each block with purpose, owner and available products."
+      },
+      "not_confused_with": [
+        "pattern",
+        "transition-architecture"
+      ],
+      "note": "A template for a class of systems, not the design of one system.",
+      "reviewed": "2026-12-28",
+      "source": "book:AIG:15.1.1",
+      "term": "Reference architecture"
+    },
+    "rehost": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Moving an application to new infrastructure without changing it.",
+      "source": "book:ECS:9.1.3",
+      "term": "Rehost"
+    },
+    "replatform": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Moving an application while changing some parts to use cloud services, such as a managed database.",
+      "source": "book:ECS:9.1.4",
+      "term": "Replatform"
+    },
+    "replication-lag": {
+      "areas": [
+        "data",
+        "cloud-infrastructure"
+      ],
+      "definition": "The delay between a write in the primary and its appearance in a replica.",
+      "source": "book:CNA:16.4.2",
+      "term": "Replication lag"
+    },
+    "rightsizing": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "The adjustment of the size and type of resources to match their measured use.",
+      "source": "book:CNA:18.4.1",
+      "term": "Rightsizing"
+    },
+    "runbook": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "A documented procedure for an operational task or failure, with steps, decisions and commands.",
+      "source": "book:CNA:22.4.1",
+      "term": "Runbook"
+    },
+    "service-mesh": {
+      "areas": [
+        "networking",
+        "cloud-infrastructure"
+      ],
+      "definition": "An infrastructure layer that handles service-to-service communication: identity, encryption, routing, retries and telemetry.",
+      "source": "book:CNA:14.2.1",
+      "term": "Service mesh"
+    },
+    "service-quota": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "An adjustable limit that a cloud provider sets per account or region, such as compute cores or accelerators, raised on request.",
+      "source": "book:CNA:3.4.2",
+      "term": "Service quota"
+    },
+    "shared-responsibility-model": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "The division of tasks between a cloud provider and its customer for each service, from facilities and platform to data, identity and configuration.",
+      "source": "book:CNA:3.3.1",
+      "term": "Shared responsibility model"
+    },
+    "software-carbon-intensity": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The emissions of software expressed per unit of work, such as per order or per request (SCI).",
+      "source": "book:CNA:23.3.2",
+      "term": "Software carbon intensity"
+    },
+    "solution-infrastructure-design": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The set of decisions on where a solution runs, how its parts connect and how it meets its quality targets.",
+      "source": "book:CNA:1.1.1",
+      "term": "Solution infrastructure design"
+    },
+    "spine-leaf": {
+      "areas": [
+        "networking"
+      ],
+      "definition": "A network topology in which every leaf switch connects to every spine switch, giving equal paths between any two servers.",
+      "source": "book:CNA:10.4.1",
+      "term": "Spine-leaf"
+    },
+    "telemetry-pipeline": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "The components that collect metrics, logs and traces from sources, process them and send them to stores.",
+      "source": "book:CNA:17.5.1",
+      "term": "Telemetry pipeline"
+    },
+    "toil": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Manual, repetitive, automatable work that grows with the size of the estate and adds no lasting value.",
+      "source": "book:INE:1.1.4",
+      "term": "Toil"
+    },
+    "unit-cost": {
+      "areas": [
+        "cloud-infrastructure",
+        "governance-compliance"
+      ],
+      "definition": "Cost divided by a business measure, such as an order, a store or an employee.",
+      "source": "book:ECS:23.2.2",
+      "term": "Unit cost"
+    },
+    "warm-standby": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "A recovery topology that runs a smaller, working copy of a solution in the recovery region, scaled up at failover.",
+      "source": "book:CNA:16.2.3",
+      "term": "Warm standby"
+    },
+    "web-application-firewall": {
+      "areas": [
+        "networking",
+        "security"
+      ],
+      "definition": "A component that inspects HTTP requests and blocks those that match attack patterns or violate rules (WAF).",
+      "source": "book:CNA:13.4.1",
+      "term": "Web application firewall"
+    },
+    "well-architected-framework": {
+      "areas": [
+        "cloud-infrastructure",
+        "architecture"
+      ],
+      "definition": "A provider's structured guide of design principles, questions and practices for building good cloud solutions, organized in pillars.",
+      "source": "book:CNA:4.2.1",
+      "term": "Well-architected framework"
+    },
+    "workload-identity": {
+      "areas": [
+        "security",
+        "cloud-infrastructure"
+      ],
+      "definition": "An identity given to an application or automation so that it can authenticate to services without stored secrets.",
+      "source": "book:ECS:16.3.4",
+      "term": "Workload identity"
+    },
+    "zero-touch-provisioning": {
+      "areas": [
+        "cloud-infrastructure",
+        "networking"
+      ],
+      "definition": "Automatic configuration of a new or replacement device when it is plugged in, without skilled staff on site.",
+      "source": "book:ECS:8.3.4",
+      "term": "Zero-touch provisioning"
+    },
+    "zero-trust-network-access": {
+      "areas": [
+        "networking",
+        "security"
+      ],
+      "definition": "Access granted to specific applications, not to networks, after the user's identity and device are verified.",
+      "source": "book:ECS:11.4.3",
+      "term": "Zero trust network access"
+    }
+  }
+}

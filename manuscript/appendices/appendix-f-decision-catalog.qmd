@@ -1,0 +1,286 @@
+# Appendix F — Decision Catalog
+
+This catalog lists the recurring decisions from the Decision & Trade-off callouts of each chapter, with the options that the chapter compares. It is a starting point for a decision record. Find the decision, then read the options and their consequences in the cited section. Record the choice with its reasons, the source of its numbers and the event that would reopen it.
+
+**Using the catalog.** Go through one part of the book per design review. Mark the decisions that the solution has already taken by default, because a template or a console chose for it. These are the interesting ones.
+
+**Which decisions are hard to reverse.** Most choices here can be changed within weeks. A few cannot. They concern the address ranges of networks and clusters, the database engine and its replication, and the recovery topology. They also concern the entry points that partners and customers depend on. Spend the time on these.
+
+**Which decisions expire.** Choices of services and products are valid for a year or two. Decisions on topology, tiers, identity models and data placement are valid for several years. Write the expiry into the record.
+
+
+## F.1 Chapter 1: Cloud and Network Architecture Foundations
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide who owns the infrastructure design of a solution. | A named cloud and network architect; The solution architect; The platform team | 1.1 |
+| Decide how many infrastructure views a solution design needs. | Placement, network and traffic only; All six views; Views on request | 1.2 |
+| Decide how a solution should handle a landing zone feature it needs but lacks. | Request the feature from the platform team; Time-boxed exception with own build; Adapt the design to the zone | 1.3 |
+| Decide where infrastructure decision records live. | With the infrastructure code; In a shared architecture repository; Both, with links | 1.4 |
+| Decide how much prototyping a solution design should include. | None beyond reference designs; Targeted spikes on the top risks; Full pilot of the design | 1.5 |
+
+: Decisions from Chapter 1
+
+## F.2 Chapter 2: Infrastructure Requirements
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to set the availability target of a new service. | From the business impact of downtime; From the service level promised to customers; From the platform's standard tiers | 2.1 |
+| Decide how much headroom to keep in a solution's capacity. | Enough to lose one zone at peak; A fixed margin above peak; Elastic scaling with quota headroom only | 2.2 |
+| Decide at which percentile to state latency targets. | 95th percentile; 99th percentile; Average with a maximum | 2.3 |
+| Decide how to meet a strict data residency requirement. | Provider regions in the allowed area; Sovereign or national offering; Customer-held keys with standard regions | 2.4 |
+| Decide how often to run failover tests for an important service. | Before go-live and yearly; Quarterly; Continuously, with automated fault injection | 2.5 |
+
+: Decisions from Chapter 2
+
+## F.3 Chapter 3: Cloud Service Models and Building Blocks
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the default service model for new components. | Managed services first; Containers on a managed platform; IaaS | 3.1 |
+| Decide how many zones a production service should use. | Three zones; Two zones; One zone with fast rebuild | 3.2 |
+| Decide who owns customer-side tasks for shared managed services. | The platform team for all consumers; Each solution team; Split by task in a matrix | 3.3 |
+| Decide how to handle a fixed limit that the expected load will exceed. | Partition across instances or accounts; Choose another service; Reduce usage by design | 3.4 |
+| Decide the level of abstraction for a stateful component. | Managed service; Self-run on Kubernetes; Self-run on virtual machines | 3.5 |
+
+: Decisions from Chapter 3
+
+## F.4 Chapter 4: Reference Architectures and Well-Architected Reviews
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how many enterprise reference designs to maintain. | Four to six covering common solution types; One per platform; Many, one per technology | 4.1 |
+| Decide which framework to use for solution reviews. | The hosting provider's framework plus enterprise questions; A neutral question set built by the enterprise; The provider's framework only | 4.2 |
+| Decide who facilitates well-architected reviews. | A central architecture team; Peer architects from other solutions; The provider's or a partner's architects | 4.3 |
+| Decide when a fitness function should block changes. | Only for critical security and resilience rules; For every rule with high confidence; Never; report only | 4.4 |
+| Decide how to handle high-risk findings that compete with feature work. | Fix before new features; Reserved capacity share each period; Formal risk acceptance with expiry | 4.5 |
+
+: Decisions from Chapter 4
+
+## F.5 Chapter 5: Choosing Compute
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide when a component should run on virtual machines. | When software needs a full operating system or server licences; As a transition step before containers; Never for new components | 5.1 |
+| Decide where a new containerized service should run. | Serverless containers; Managed container service; Shared managed Kubernetes platform | 5.2 |
+| Decide whether a task should run as a function. | Function; Serverless container; Long-running service | 5.3 |
+| Decide how to isolate code that the enterprise did not write or review. | Sandboxed container runtime; MicroVM per task; Managed sandbox service | 5.4 |
+| Decide the default compute option for new services. | Containers on the shared Kubernetes platform; Serverless containers; Choose per service with the method | 5.5 |
+
+: Decisions from Chapter 5
+
+## F.6 Chapter 6: Kubernetes Platform Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how the control plane of cloud clusters should be run. | Provider-managed control plane; Self-run control plane; Provider-managed control plane and nodes | 6.1 |
+| Decide how often to upgrade production clusters. | Every minor release, staged; Every second minor release; Only when support ends | 6.2 |
+| Decide how to separate workloads that handle sensitive data. | Dedicated node pool in a shared cluster; Dedicated cluster; Virtual cluster on shared nodes | 6.3 |
+| Decide the Kubernetes option for cloud clusters. | Provider-managed service; Distribution on cloud machines; Provider service for most, distribution where needed | 6.4 |
+| Decide whether a small team should use Kubernetes. | Shared platform run by a platform team; Serverless or managed containers; Own cluster | 6.5 |
+
+: Decisions from Chapter 6
+
+## F.7 Chapter 7: Storage and Stateful Workloads
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where a self-run stateful component keeps its data on Kubernetes. | Provider zonal volumes with application replication; Regional replicated volumes; Storage product on the cluster | 7.1 |
+| Decide how to run a standard relational database for a new solution. | Managed service; Operator on the shared Kubernetes platform; Self-run on virtual machines | 7.2 |
+| Decide how to store large media files for a web shop. | Object storage behind a content delivery network; Managed file share; Database blobs | 7.3 |
+| Decide how to serve readers far from the primary database. | Read replica near the readers; Cache near the readers; Readers call the primary | 7.4 |
+| Decide how failover of a regional database is triggered. | Manual decision with automated steps; Fully automatic; Automatic with a human confirmation step | 7.5 |
+
+: Decisions from Chapter 7
+
+## F.8 Chapter 8: Infrastructure for AI: Accelerators and Agent Sandboxes
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how to secure accelerator capacity for a seasonal peak. | Reservation or capacity block for the peak weeks; On-demand with a fallback route to another region or model; Commitment over one to three years | 8.1 |
+| Decide whether to self-serve a model. | Managed model service; Self-served open-weight model; Both behind a gateway | 8.2 |
+| Decide where the enterprise's agents run. | Managed agent runtime of the primary provider; The enterprise's AI platform; Both, by risk and need | 8.3 |
+| Decide the isolation level for an agent that runs generated code. | Sandboxed container runtime on the platform; MicroVM per session, on the platform or managed; Separate account and network | 8.4 |
+| Decide how to cover the base load of an interactive AI service. | Provisioned throughput or reservation; On-demand only; Self-served on reserved accelerators | 8.5 |
+
+: Decisions from Chapter 8
+
+## F.9 Chapter 9: Hybrid and Edge Solutions
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how a site function should behave during network loss. | Run locally and synchronize later; Read from a local cache; Pause and queue requests | 9.1 |
+| Decide how many edge nodes a site needs. | One node, with fast replacement; Two nodes; Three or more nodes | 9.2 |
+| Decide how long a site function should work offline. | Longer than the longest expected outage; As long as business limits allow; Short, then pause | 9.3 |
+| Decide where a vision model for sites should run. | At the site, on edge accelerators; Centrally, with video streamed; Centrally on sampled frames | 9.4 |
+| Decide how quickly fleet changes reach all sites. | Rings over days with health checks; Rings over hours; All sites at once | 9.5 |
+
+: Decisions from Chapter 9
+
+## F.10 Chapter 10: Virtual and Data Centre Network Design
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how Kubernetes pods get addresses in a cloud network. | Routable addresses from the virtual network; Non-routed secondary or overlay ranges; IPv6 for pods | 10.1 |
+| Decide where traffic between spokes is inspected. | Central firewall in the hub; Security rules at the spokes only; Both, by zone | 10.2 |
+| Decide how a solution gets a public entry point. | Through the enterprise's delivery and protection service; Public load balancer in an approved subnet; No public entry; access through private links | 10.3 |
+| Decide the network design for a small colocation footprint. | Small spine-leaf with EVPN and VXLAN; Collapsed pair of switches; Provider-managed colocation network | 10.4 |
+| Decide how to provide addresses for many Kubernetes pods. | Non-routed ranges reused per cluster; IPv6 for pods; Large routable ranges per cluster | 10.5 |
+
+: Decisions from Chapter 10
+
+## F.11 Chapter 11: Connectivity Patterns
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how two high-traffic networks in the same region should connect. | Through the transit hub; Direct peering, recorded and reviewed; Merge into one network | 11.1 |
+| Decide where to place private endpoints for a widely used managed service. | Shared endpoint in the hub; Dedicated endpoint per solution; Both, by sensitivity | 11.2 |
+| Decide how a partner should reach a solution. | APIs through the gateway; Private service exposure; Site-to-site VPN | 11.3 |
+| Decide how remote administrators reach production systems. | Privileged access management with just-in-time elevation; Zero trust access to a bastion service; User VPN with strong authentication | 11.4 |
+| Decide how a solution's critical traffic between cloud and colocation is protected against link failure. | Two diverse dedicated links; Dedicated link plus VPN backup; Single dedicated link | 11.5 |
+
+: Decisions from Chapter 11
+
+## F.12 Chapter 12: Load Balancing and Traffic Management
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where TLS ends for a web service. | At the layer 7 balancer, re-encrypted to backends; At the layer 7 balancer, plain to backends in a private network; At the backend, layer 4 passthrough | 12.1 |
+| Decide how users reach a solution running in two regions. | Anycast global balancer; DNS steering with health checks; Single region with manual DNS failover | 12.2 |
+| Decide how a cluster receives external HTTP traffic. | Gateway API implementation behind a cloud balancer; Ingress controller; Cloud balancer directly to services | 12.3 |
+| Decide which component handles authentication of external API consumers. | API gateway; Cluster gateway with identity policies; Each service | 12.4 |
+| Decide how a service protects itself from more traffic than it can serve. | Rate limits per consumer and load shedding by priority; Queue requests that can wait; Scale without limits | 12.5 |
+
+: Decisions from Chapter 12
+
+## F.13 Chapter 13: DNS, CDN and Edge Delivery
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where internal name resolution for a hybrid estate is anchored. | Central resolvers in each cloud hub with forwarding to colocation; Resolvers in colocation, forwarding to the cloud; Both, with conditional forwarding per zone | 13.1 |
+| Decide how a multi-country web shop is addressed. | One domain with country paths; Country domains; Subdomains per country | 13.2 |
+| Decide how long catalogue pages are cached at the edge. | Minutes, with purge on price changes; Seconds, with stale-while-revalidate; Not cached | 13.3 |
+| Decide where the web application firewall runs. | At the edge provider; At the regional balancer; Both | 13.4 |
+| Decide where image resizing happens. | At the edge, cached; At upload, fixed sizes in storage; In a regional service | 13.5 |
+
+: Decisions from Chapter 13
+
+## F.14 Chapter 14: Service-to-Service Networking
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how traffic between services is encrypted. | Platform-provided mutual TLS (mesh or network layer); TLS in each application; Network encryption between nodes only | 14.1 |
+| Decide whether a solution adopts a service mesh. | Adopt, sidecarless, encryption and identity first; Adopt, sidecar model with full features; Do not adopt; network policies and application TLS | 14.2 |
+| Decide what provides encryption and identity between services in a cluster. | eBPF plugin with mesh features; Full service mesh; Application TLS | 14.3 |
+| Decide how two clusters' services call each other. | Through gateways with exported services; Mesh federation with shared identity; Events through an integration platform | 14.4 |
+| Decide how strictly egress from clusters is controlled. | Allow lists per namespace by DNS name; Central egress gateway with logging; Open egress with monitoring | 14.5 |
+
+: Decisions from Chapter 14
+
+## F.15 Chapter 15: Availability and Multi-Zone Design
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide which failure domains a tier 2 solution must survive. | Zone failure with short impact; Zone failure without impact; Instance failure only, recovery from backup | 15.1 |
+| Decide how much spare capacity a tier 1 service keeps for the loss of a zone. | Enough for full peak load in surviving zones; Enough for normal load; degraded mode at peak; Rely on autoscaling | 15.2 |
+| Decide how a solution handles a shared platform service being unavailable. | Keep running with cached data and no changes; Fail over to a second instance of the shared service; Accept the outage | 15.3 |
+| Decide where zone failure tests run. | Staging regularly, production in planned windows; Staging only; Not tested | 15.4 |
+| Decide how a path that misses its availability target is fixed. | Add redundancy or fallbacks for the weakest dependencies; Lower the target with the business; Accept the gap and monitor | 15.5 |
+
+: Decisions from Chapter 15
+
+## F.16 Chapter 16: Disaster Recovery and Multi-Region Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the recovery objective for a tier 1 solution in a regional failure. | Hours, with warm standby; Minutes, with active-active; A day, from backups | 16.1 |
+| Decide the topology for a tier 1 checkout service. | Warm standby; Active-active; Pilot light | 16.2 |
+| Decide where immutable copies of a tier 1 solution are kept. | Separate organization with compliance-mode locks; Separate account in the same organization; Same account with locks | 16.3 |
+| Decide how a tier 1 database replicates to its recovery region. | Asynchronous with lag monitoring; Synchronous across regions; Backups only | 16.4 |
+| Decide how often a tier 1 solution tests regional failover. | Twice a year, including failback; Yearly; Only on major changes | 16.5 |
+
+: Decisions from Chapter 16
+
+## F.17 Chapter 17: Performance, Capacity and Observability
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how capacity for a known yearly peak is planned. | Load model from last year, growth and promotions, tested at peak plus headroom; Last year's peak plus a margin; Autoscaling without planning | 17.1 |
+| Decide how a web service scales during a promotion. | Scale in advance, autoscale above the raised minimum; Autoscale on requests with high headroom; Fixed capacity at expected peak | 17.2 |
+| Decide how a solution's high-volume calls to an external provider leave the network. | Pooled connections through NAT with enough addresses; Private connectivity to the provider; Direct public addresses per instance | 17.3 |
+| Decide what alerts wake an on-call engineer. | Breaches of user-facing targets and imminent limits; Every resource threshold; Only outages reported by users | 17.4 |
+| Decide where a multi-region solution's telemetry is stored. | In each region, with central views; In one region; In an external platform | 17.5 |
+
+: Decisions from Chapter 17
+
+## F.18 Chapter 18: Cost-Aware Infrastructure Design
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how non-production environments are run. | Smaller, stopped outside working hours; Created per test, removed after; Production-sized, always on | 18.1 |
+| Decide how shared cluster costs are allocated to solutions. | By namespace resource requests; By share of nodes or traffic, estimated; Not allocated, platform budget | 18.2 |
+| Decide how services prefer zones for internal calls. | Topology-aware routing with balanced instances per zone; Even spreading across zones; Single zone for chatty components | 18.3 |
+| Decide how much of a solution's baseline is covered by commitments. | 70 % to 80 % of the stable baseline; Close to 100 %; None | 18.4 |
+| Decide what happens when a change raises a solution's cost above a threshold. | Approval by the solution architect; Warning only; Block until budget is raised | 18.5 |
+
+: Decisions from Chapter 18
+
+## F.19 Chapter 19: Identity, Access and Security by Design
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how a cluster workload accesses a managed database. | Workload identity with database identity integration; Secret from a secrets manager, rotated automatically; Password in configuration | 19.1 |
+| Decide how engineers get production write access. | Through the pipeline only; elevation for incidents; Standing operator roles with logging; Shared administrator account | 19.2 |
+| Decide how an administrative interface is reached. | Zero trust access with elevation; Bastion service in a private network; Public address with allow list | 19.3 |
+| Decide who holds the master keys for tier 1 data. | Customer-managed keys in the provider's key service; External keys outside the provider; Provider-managed keys | 19.4 |
+| Decide how a remediation agent changes production. | Designed actions with approval above a threshold; Designed actions, all automatic; General permissions with logging | 19.5 |
+
+: Decisions from Chapter 19
+
+## F.20 Chapter 20: Migrating Workloads
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide the migration pattern for a database behind a rehosted application. | Replatform to a managed engine; Rehost on virtual machines; Refactor into the data platform | 20.1 |
+| Decide when a cutover is rolled back. | Predefined criteria, decided before the point of no return; Judgement of the cutover lead; No rollback, fix forward | 20.2 |
+| Decide how a 1 TB tier 1 database is migrated. | Continuous replication with a short switch; Copy and switch over a long window; Dual writes from the application | 20.3 |
+| Decide what happens to the old system after cutover. | Read-only for a set period, then stopped; Kept writable with reverse replication; Switched off at once | 20.4 |
+| Decide who makes the go or no-go decision for a tier 1 cutover. | Migration lead with business and operations owners; Migration lead alone; Programme board | 20.5 |
+
+: Decisions from Chapter 20
+
+## F.21 Chapter 21: Multi-Cloud and Portable Solutions
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide where a solution runs when the enterprise has a primary and a second provider. | Primary provider with a tested exit plan; Second provider; Both, active | 21.1 |
+| Decide how a tier 1 solution's database is made portable. | Open-source engine as a managed service; Provider's proprietary engine with export tested; Self-run engine on Kubernetes | 21.2 |
+| Decide how much of a solution's Kubernetes configuration is provider-neutral. | Workloads neutral, integrations in provider modules; Provider-specific throughout; Neutral including self-run storage and balancers | 21.3 |
+| Decide how a workload in a second provider gets its data. | Aggregated or incremental data, transferred on schedule; Full copy kept in sync; Remote queries across providers | 21.4 |
+| Decide which solutions are made portable. | Solutions in important business services' critical paths; All solutions; None, contracts only | 21.5 |
+
+: Decisions from Chapter 21
+
+## F.22 Chapter 22: Documenting Infrastructure Architecture
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide which notation the enterprise uses for infrastructure views. | A standard model with deployment diagrams and a shared legend; Provider icon sets; Free-form per team | 22.1 |
+| Decide the source for the network view of a solution. | Generated from accounts and inventories, with intent compared; Generated from infrastructure code; Hand-drawn, reviewed quarterly | 22.2 |
+| Decide where infrastructure decision records are kept. | In the solution's repository, next to the code; In a central architecture repository; In a wiki | 22.3 |
+| Decide how runbooks are maintained. | Owned per team, tested in drills, updated after use; Reviewed yearly on paper; Written once | 22.4 |
+| Decide what happens when a design document passes its review date. | Warning in the pipeline and owner notified; Block changes until reviewed; Nothing | 22.5 |
+
+: Decisions from Chapter 22
+
+## F.23 Chapter 23: Evolving Cloud Solutions
+
+| Decision | Options compared | Section |
+| :--- | :--- | :--- |
+| Decide how a solution keeps its cluster versions current. | Scheduled upgrades every release cycle, tested in staging; Upgrades when support ends; Provider automatic upgrades | 23.1 |
+| Decide how long a retired system's backups are kept after removal. | According to data retention rules, then deleted; Indefinitely, just in case; Deleted at removal | 23.2 |
+| Decide how a flexible batch workload chooses where to run. | The permitted region with lowest carbon intensity; The region of its data; Cheapest region | 23.3 |
+| Decide when a new provider service may be used in production. | After a trial with criteria met and a module published; When generally available, at the team's discretion; At once, including previews | 23.4 |
+| Decide how often tier 1 solutions are reviewed. | Yearly, plus triggered reviews; Every two years, plus triggered reviews; Only when triggered | 23.5 |
+
+: Decisions from Chapter 23

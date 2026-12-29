@@ -1,0 +1,70 @@
+{
+  "books": {
+    "DA": {
+      "edition": "1.0.1",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-data-architecture/",
+      "slug": "data-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-data-architecture/releases/download/v1.0.1/book-source.zip",
+      "source_sha256": "63b3312b1a8a7bc50d47ea42154b96236745c620e2b7d117aedd73e4cb32206c",
+      "tag": "v1.0.1"
+    },
+    "SA": {
+      "edition": "6.13.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
+      "slug": "solutions-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.13.2/book-source.zip",
+      "source_sha256": "72cf24705a423d68c8e1214a455a250dac135c798c6041f8f2307254efaf39b9",
+      "tag": "v6.13.2"
+    },
+    "SEC": {
+      "edition": "1.13.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
+      "slug": "security-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.13.2/book-source.zip",
+      "source_sha256": "f7bbf62c8b7ddb255e6e98f9e3b7a4d55b1a0d63d08da3775f38f0034a0185f9",
+      "tag": "v1.13.2"
+    },
+    "SSD": {
+      "edition": "1.13.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
+      "slug": "secure-software-delivery-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.2/book-source.zip",
+      "source_sha256": "6737e31e9b5c57e9253d63e7a449751df47bf7fa803982a1038841c009e933e8",
+      "tag": "v1.13.2"
+    }
+  },
+  "companions": [],
+  "schema_version": "1.1",
+  "targets": {
+    "DA:18": {
+      "number": "18",
+      "title": "18. Backup, Restore and Disaster Recovery",
+      "url": "https://cesarcastrocuba.github.io/handbook-data-architecture/manuscript/chapters/ch18-backup-restore-disaster-recovery.html#sec-backup-restore-disaster-recovery"
+    },
+    "SA:12": {
+      "number": "12",
+      "title": "12. Infrastructure and Cloud Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_ch_12"
+    },
+    "SA:14": {
+      "number": "14",
+      "title": "14. Observability, Reliability and SRE",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_ch_14"
+    },
+    "SEC:11": {
+      "number": "11",
+      "title": "11. Network Security Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch11-network-security-architecture.html#sec-network-security-architecture"
+    },
+    "SEC:12": {
+      "number": "12",
+      "title": "12. Cloud Security Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-security-architecture/manuscript/chapters/ch12-cloud-security-architecture.html#sec-cloud-security-architecture"
+    },
+    "SSD:16": {
+      "number": "16",
+      "title": "16. Infrastructure as Code Security",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch16-infrastructure-as-code-security.html#sec-iac-security"
+    }
+  }
+}

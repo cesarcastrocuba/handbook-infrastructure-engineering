@@ -1,0 +1,149 @@
+# Introduction {.unnumbered}
+
+## Purpose
+
+This handbook is a practitioner reference for designing the infrastructure of one solution: where its code runs, where its data lives, how its parts connect and how it survives failures, peaks and attacks. Enterprise strategy decides providers, placement rules, landing zones and network standards. Every solution then has to turn those rules into a design that works on its busiest day and in its worst hour.
+
+The decisions in this book are solution decisions. Virtual machines, containers, serverless or Kubernetes? Which storage for which data, and how is it replicated? How do services reach managed services without the internet? How does traffic move between regions without overloading the receiving side? Which resource lives in only one zone? What does one order cost in infrastructure? Which permissions does an agent get in a production account? This book gives each of these decisions a method, a vocabulary and a worked example.
+
+## Objectives
+
+The handbook aims to help cloud, network and solution architects:
+
+::: {.rc2-list-group}
+1. Turn business needs into measurable infrastructure requirements and check designs against reference architectures.
+2. Choose compute, Kubernetes platforms, storage and infrastructure for AI and agents for each workload.
+3. Design networks inside clouds and data centres, connectivity, traffic management, edge delivery and service-to-service networking.
+4. Design for availability, recovery, performance, cost and security, and prove each with tests and measures.
+5. Migrate workloads, keep them portable where it pays, document them and evolve them over time.
+:::
+
+## Scope
+
+**In scope.** Infrastructure requirements and reference architectures. Compute models, Kubernetes platform architecture, storage and stateful workloads, accelerators and agent sandboxes, hybrid and edge solutions. Virtual and data centre networks, peering and transit, private endpoints, VPNs and zero trust access, load balancing, global traffic, the Gateway API, API gateways, DNS, CDN and edge protection, service mesh and network policies. Availability, disaster recovery and rebuilding after attacks, capacity and observability, cost, identity and access. Migration, multi-cloud and portability, documentation and evolution.
+
+**Out of scope.** Provider selection, contracts, landing zone design, enterprise network strategy and resilience tiers, which the *Enterprise Cloud Strategy Handbook* covers. Infrastructure code, cluster operations and network engineering, which the *Infrastructure Engineering Handbook* covers. Security controls in depth, which the *Security Architecture Handbook* describes, with {SEC:11} on network security and {SEC:12} on cloud security. Data stores and their recovery in depth, which the *Data Architecture Handbook* covers, with {DA:18} on backup and disaster recovery. Internal developer platforms, daily operations and day-to-day cost management belong to a later series on platforms. Product manuals are also excluded, since they age faster than a book.
+
+## Cloud and Network Architecture and the Five Series
+
+This handbook is the second book of the cloud and infrastructure series. The architecture trilogy decides what an organization builds. The security trilogy protects it. The AI trilogy covers software that contains models or is written with them. The data trilogy covers the data that all of them depend on. This series covers the ground they all run on, with the same descent from the enterprise through the solution to the code.
+
+|  | Enterprise cloud strategy | Cloud and network architecture (this book) | Infrastructure engineering |
+| :--- | :--- | :--- | :--- |
+| Question | From whom, where and under which rules does the enterprise run its technology? | Which compute, storage and networks meet one solution's needs? | How are servers, clusters and networks built and run as code? |
+| Time horizon | Years | Months to years | Days to months |
+| Typical artifacts | Strategy, placement policy, provider contracts, landing zone design, exit plans | Solution infrastructure designs, network designs, recovery designs | Modules, pipelines, cluster configuration, runbooks |
+| Primary readers | Cloud strategists, enterprise architects, infrastructure and network leaders | Cloud, network and solution architects | Platform, cloud, systems and network engineers |
+
+: The three books of the cloud and infrastructure series
+
+The books meet at seams. The *Enterprise Cloud Strategy Handbook* sets the providers, the placement rules, the landing zone design, the network standards and the resilience tiers. This book applies them to each solution. The *Infrastructure Engineering Handbook* builds them in code. Appendix C lists the seams.
+
+The series also goes deeper than the earlier books. The *Solutions Architecture Handbook* gives the subject one chapter, {SA:12} on infrastructure and cloud architecture. This book treats each of its topics in a chapter of its own and links back to it.
+
+## Audience and Prerequisites
+
+The primary readers are cloud architects, network architects and solution architects who design the infrastructure of systems. Platform engineers, security architects and site reliability engineers use the parts on compute, networks and quality attributes. Finance partners use the chapter on cost; resilience leads the chapters on availability and recovery.
+
+| Profile | What they use the handbook for | Start with |
+| :--- | :--- | :--- |
+| Cloud architect | Compute, storage and quality attributes of solutions | The role; Chapters 1–5 |
+| Network architect | Networks, connectivity, traffic and edge | Chapters 10–14 |
+| Solution architect | Requirements, reference designs and reviews | Chapters 1, 2, 4 and 22 |
+| Platform engineer | Kubernetes, storage, service networking | Chapters 6, 7 and 14 |
+| AI platform owner | Accelerators, model serving, agent sandboxes | Chapter 8 |
+| Site reliability engineer | Availability, recovery, capacity, observability | Chapters 15–17 |
+| Security architect | Exposure, identity, keys, agent permissions | Chapters 11, 13 and 19 |
+| FinOps or finance partner | Cost drivers, unit costs, transfer charges | Chapter 18 |
+| Migration lead | Patterns, cutover, data movement | Chapter 20 |
+
+: The handbook as a reference for each role and reader
+
+Readers should have worked with at least one cloud provider and know the basics of networks and Kubernetes. No vendor, provider or industry is assumed. Special terms are explained where they first appear and listed in the glossary (Appendix H).
+
+## Structure of the Handbook
+
+The chapters are grouped in five parts, each answering one question.
+
+| Part | Chapters | Question |
+| :--- | :--- | :--- |
+| I — Foundations | 1–4 | What does a cloud and network architect decide, from what, and with which references? |
+| II — Compute and Storage | 5–9 | Where does code run and where does state live? |
+| III — Network Design | 10–14 | How are networks inside clouds and data centres designed? |
+| IV — Quality Attributes | 15–19 | How do the design choices meet availability, recovery, performance, cost and security? |
+| V — Delivery and Transition | 20–23 | How do solutions move, stay portable, get documented and evolve? |
+
+: Parts of the handbook
+
+- **The Cloud and Network Architect Role** describes what the role decides and with whom.
+- **Part I (Chapters 1–4)** covers foundations, infrastructure requirements, service models and building blocks, and reference architectures with well-architected reviews.
+- **Part II (Chapters 5–9)** covers compute, Kubernetes platforms, storage, infrastructure for AI and agent sandboxes, and hybrid and edge solutions.
+- **Part III (Chapters 10–14)** covers virtual and data centre networks, connectivity patterns, load balancing and traffic, DNS, CDN and edge delivery, and service-to-service networking.
+- **Part IV (Chapters 15–19)** covers availability, disaster recovery, performance and observability, cost, and identity and security by design.
+- **Part V (Chapters 20–23)** covers migration, multi-cloud and portability, documentation and the evolution of solutions.
+- **Conclusions** draw the principles together. **Appendices A–D** provide the worked cases with the canonical facts, artifact templates, reference models and a review checklist. **Appendices E–H** provide patterns and anti-patterns, a decision catalog, the standards cited and the glossary. **References** list the sources.
+
+Every chapter follows the same anatomy. It opens with when to use it and a key takeaway. Its sections are made of units that say what a concept is, what it is for, what it includes and why it is needed. Each section adds an example, a common pitfall and a decision table. A worked example with a failure, a review checklist, a chapter review and further reading close the chapter.
+
+## How to Use This Handbook
+
+Rows follow the reading sequence of the handbook.
+
+| If you need to… | Start with |
+| :--- | :--- |
+| Start the infrastructure design of a new solution | Chapter 1 |
+| Turn "highly available and fast" into testable targets | Chapter 2 |
+| Decide between managed services and running software yourself | Chapter 3 |
+| Prepare or run a well-architected review | Chapter 4 |
+| Choose between virtual machines, containers, serverless and Kubernetes | Chapter 5 |
+| Decide how many clusters to run and who shares them | Chapter 6 |
+| Choose storage or move a database to a managed service | Chapter 7 |
+| Host models or isolate code written by agents | Chapter 8 |
+| Design a store or factory system that works offline | Chapter 9 |
+| Plan address ranges and networks for clusters in two regions | Chapter 10 |
+| Reach managed services and models privately | Chapter 11 |
+| Move traffic between regions or adopt the Gateway API | Chapter 12 |
+| Speed up pages in many countries or protect the origin | Chapter 13 |
+| Encrypt service-to-service traffic or introduce a mesh | Chapter 14 |
+| Find single points of failure in a multi-zone design | Chapter 15 |
+| Plan recovery from a region failure or ransomware | Chapter 16 |
+| Plan capacity for a peak or fix slow responses | Chapter 17 |
+| Explain or cut transfer charges | Chapter 18 |
+| Give an agent permissions in a cloud account | Chapter 19 |
+| Plan a cutover with little downtime | Chapter 20 |
+| Prove that a workload could run on another provider | Chapter 21 |
+| Generate network diagrams from the accounts | Chapter 22 |
+| Retire old infrastructure safely | Chapter 23 |
+| Review a solution's infrastructure design | Appendix D |
+
+: Reading routes by need
+
+## Conventions
+
+**Normative language.** *Must* marks a condition without which the stated claim does not hold. *Should* marks a recommended default that may be overridden with a recorded reason. *May* marks an option.
+
+**Service, platform and product.** A service is something a provider runs for the customer, such as a managed database. A platform is a shared environment that several solutions use, such as a Kubernetes cluster. A product is software or hardware the enterprise buys and runs. Account means the provider's unit of isolation and billing, which some providers call a subscription or a project.
+
+**Figures.** Boxes are components, networks, sites or steps. Solid arrows show the main flow or dependency. Dashed arrows show a secondary path: in worked examples, the failure path and its fix; elsewhere, an occasional flow named by its label. The blue box marks the subject of the figure or the chosen design. Figures are sized so that their text prints at 8 points or more.
+
+**Terms.** Zone means an availability zone within a cloud region. A solution is a system that serves a business purpose, such as the order platform; it may span several accounts and clusters.
+
+**Numbers.** All figures of the reference scenario are illustrative. Prices, limits and capacities depend on providers and contracts and must be checked in each case. Orders of magnitude are given as orientation.
+
+**Products.** The teaching text stays neutral and names categories, criteria and standards. Products and services appear only in tables marked "Market examples (as of December 2026)". They are listed alphabetically, with open-source software where it exists. They are examples, not recommendations, and each is listed in the shared library. Licences and offers change, so the provider's current documentation always decides.
+
+**Cross-references.** References such as "Section 6.2" point within this handbook. References to books of the other series name the book and link to the exact chapter or section in its published edition. References to the sibling books of this series name the book, the chapter and its title; they become keyed links once all three books are listed in the library.
+
+**Sources.** Each chapter lists its further reading. The References bring all sources together.
+
+## Reference Scenario
+
+All handbooks of the five series use the same organization. It is a fictitious, mid-size omnichannel retailer, described in the *Enterprise Architecture Handbook*. For this book, the following assumptions matter:
+
+- The retailer sells through about 220 stores of its own and an acquired chain, plus franchise stores, a web shop, a mobile app and a marketplace, in nine countries of Europe. It handles about 38,000 online orders on a normal day and about 190,000 on Black Friday.
+- Its primary public cloud runs in two EU regions with three zones each. A European provider holds daily exports for the exit plan. Two colocation hubs connect stores, warehouses and clouds. The owned primary data centre closes in month 30.
+- The order platform, built in year 1, is the main solution of the book: managed Kubernetes in three zones, a managed relational database with a standby in another zone and a replica in the second region, a CDN with web protection and a global entry.
+- Its tier 1 services must recover in the second region within 4 hours. Stores must sell offline when the wide-area network fails. Online ordering has a 99.9 % monthly target.
+- A cyber recovery vault in a separate cloud organization, described in the *Security Architecture Handbook*, holds immutable copies. An AI platform with a model gateway, described in the *Enterprise AI Governance Handbook*, serves the retailer's AI use cases and agents.
+
+Each chapter develops one step in this environment and shows at least one failure. The failures are not decoration. Most of the rules in this book were derived from one. Appendix A assembles the examples into cases and lists the canonical facts.

@@ -1,0 +1,72 @@
+# Appendix C — Reference Models and Viewpoints
+
+This appendix collects the models that the chapters use, in compact form. Each model is a way of looking at a solution's infrastructure that has proved useful in decisions. None is a standard. Adapt the names to the enterprise, but keep the distinctions, because each distinction prevents a known mistake.
+
+## C.1 A Metamodel for Solution Infrastructure
+
+| Element | Definition | Related to |
+| :--- | :--- | :--- |
+| Solution | A system that serves a business purpose | Components, requirements, owner |
+| Component | A deployable part of a solution | Platform, data store, network |
+| Platform | A shared runtime, such as a cluster or a serverless service | Components, guardrails |
+| Data store | A database, volume, bucket, queue or index | Replication, backup, keys |
+| Network | A virtual network, subnet, segment or fabric | Ranges, routes, policies |
+| Entry point | A designed place where traffic enters | Protection, owner |
+| Identity | A person group, workload or agent | Roles, actions |
+| Failure domain | A set of things that fail together | Redundancy, tests |
+| Decision record | The reasons behind a design choice | All elements |
+
+: Metamodel for solution infrastructure
+
+## C.2 Compute Models
+
+| Model | Fits best | Main risk | Chapter |
+| :--- | :--- | :--- | :--- |
+| Virtual machines | Licences, special software, steady load | Patching, low utilization | 5 |
+| Kubernetes | Many services, shared platform, portability | Operating effort | 5, 6 |
+| Serverless containers | Small web services, variable load | Limits, cold starts | 5 |
+| Functions | Events and glue at low volume | Cost at high steady load | 5 |
+| Sandboxes and microVMs | Untrusted or agent-generated code | Integration effort | 5, 8 |
+| Edge nodes | Work that must continue offline | Fleet management | 9 |
+
+: Compute models and their fit
+
+## C.3 Recovery Topologies
+
+| Topology | Recovery time | Cost | Chapter |
+| :--- | :--- | :--- | :--- |
+| Backup and restore | Hours to a day | Lowest | 16 |
+| Pilot light | A few hours | Low | 16 |
+| Warm standby | Under one or two hours | Moderate | 16 |
+| Active-active | Minutes or none | Highest | 12, 16 |
+| Rebuild from vault | About a day | Low when idle | 16 |
+
+: Recovery topologies
+
+## C.4 The Traffic Path
+
+| Layer | Job | Chapter |
+| :--- | :--- | :--- |
+| DNS | Finds the entry | 13 |
+| Edge: CDN, web firewall, DDoS | Caches, filters, absorbs | 13 |
+| Global entry | Chooses the region | 12 |
+| Regional balancer | Spreads across zones | 12 |
+| API gateway | Manages consumers | 12 |
+| Cluster gateway | Routes to services | 12 |
+| Mesh or network policies | Secures service-to-service calls | 14 |
+
+: Layers of the traffic path
+
+## C.5 Seams with the Sibling Books
+
+| Topic | Enterprise Cloud Strategy Handbook | This book | Infrastructure Engineering Handbook |
+| :--- | :--- | :--- | :--- |
+| Providers and placement | Chooses providers, sets placement rules | Applies them per component | Builds accounts and resources |
+| Landing zones | Designs the hierarchy and guardrails | Designs within them, asks for exceptions | Builds them as code |
+| Networks | Sets hubs, interconnects, addressing standards | Designs the solution's networks and paths | Configures and monitors them |
+| Kubernetes | Sets the platform direction | Designs clusters and their use | Builds and operates clusters |
+| Resilience | Sets tiers and the vault | Designs and tests recovery per solution | Automates backups and rebuilds |
+| Cost | Commitments and showback | Unit costs and cost drivers | Tagging and cost checks in pipelines |
+| Security | Organization identity and guardrails | Roles, exposure, keys and agent actions | Secrets, hardening and policy as code |
+
+: Where the three books of the series meet
