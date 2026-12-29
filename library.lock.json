@@ -1,5 +1,5 @@
 {
-  "commit": "96d774774a0287dee71da8e747a2d9829b46cf26",
+  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -1301,6 +1301,9 @@
       "url": "https://vector.dev/"
     },
     "veeam-kasten": {
+      "aliases": [
+        "Kasten"
+      ],
       "category": "kubernetes-backup",
       "licence": "proprietary; free edition with limits",
       "name": "Veeam Kasten",
@@ -2176,6 +2179,7 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "The largest acceptable loss of data, measured in time.",
         "DG": "A recovery point objective is the maximum amount of data, measured in time, that may be lost when a data set is recovered."
       },
       "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
@@ -2188,6 +2192,7 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "The longest acceptable time to restore service.",
         "DG": "A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident."
       },
       "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
@@ -2208,6 +2213,7 @@
         "cloud-infrastructure"
       ],
       "book_definitions": {
+        "DE": "An identity given to a running job instead of a stored secret.",
         "SA": "The identity of a service, job or agent, authenticated without a human.",
         "SEC": "An identity issued by a platform to a running workload, used instead of static secrets.",
         "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."
