@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; i [label="Inventory with\nlast-used data"]; c [label="Classify by\nholder"]; r [label="Replacement path\nper class"]; d [class="focal", label="Disable, wait\ntwo weeks"]; x [label="Delete"]; i -> c; c -> r; r -> d; d -> x;
+}

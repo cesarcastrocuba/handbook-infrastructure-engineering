@@ -25,6 +25,7 @@ chapters:
   - chapters/ch19-diagnosing-infrastructure.qmd
   - chapters/ch20-ai-assisted-infrastructure-engineering.qmd
   - chapters/ch21-infrastructure-for-self-hosted-models-and-agents.qmd
+  - chapters/ch22-identity-secrets-and-hardening-in-practice.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

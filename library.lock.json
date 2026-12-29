@@ -1,5 +1,5 @@
 {
-  "commit": "63916d575e7e126b6cdcb63ac93009ca05dd8d23",
+  "commit": "57b6aefb5e6c995af8668c4d1d787cbc461a47b6",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -778,6 +778,13 @@
       "name": "KServe",
       "status": "active",
       "url": "https://kserve.github.io/website/"
+    },
+    "kube-bench": {
+      "category": "configuration-scanning",
+      "licence": "Apache-2.0",
+      "name": "kube-bench",
+      "status": "active",
+      "url": "https://github.com/aquasecurity/kube-bench"
     },
     "kubectl": {
       "category": "kubernetes-clients",
