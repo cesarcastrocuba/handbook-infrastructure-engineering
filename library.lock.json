@@ -121,6 +121,13 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/"
     },
+    "azure-policy": {
+      "category": "cloud-governance-rules",
+      "licence": "proprietary service",
+      "name": "Azure Policy",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/governance/policy/"
+    },
     "azure-resource-graph": {
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
@@ -170,12 +177,26 @@
       "status": "active",
       "url": "https://www.chainguard.dev/containers"
     },
+    "checkov": {
+      "category": "infrastructure-security-scanners",
+      "licence": "Apache-2.0",
+      "name": "Checkov",
+      "status": "active",
+      "url": "https://www.checkov.io/"
+    },
     "chef": {
       "category": "configuration-management",
       "licence": "Apache-2.0 and commercial",
       "name": "Chef",
       "status": "active",
       "url": "https://www.chef.io/"
+    },
+    "cloud-custodian": {
+      "category": "open-source-policy-engines-for-guardrails",
+      "licence": "Apache-2.0",
+      "name": "Cloud Custodian",
+      "status": "active",
+      "url": "https://cloudcustodian.io/"
     },
     "cloud-hypervisor": {
       "category": "microvm",
@@ -197,6 +218,13 @@
       "name": "Coder",
       "status": "active",
       "url": "https://coder.com/"
+    },
+    "conftest": {
+      "category": "policy-engines",
+      "licence": "Apache-2.0",
+      "name": "Conftest",
+      "status": "active",
+      "url": "https://www.conftest.dev/"
     },
     "crossplane": {
       "category": "infrastructure-code",
@@ -380,6 +408,13 @@
       "status": "active",
       "url": "https://katacontainers.io/"
     },
+    "kics": {
+      "category": "infrastructure-security-scanners",
+      "licence": "Apache-2.0",
+      "name": "KICS",
+      "status": "active",
+      "url": "https://kics.io/"
+    },
     "kubectl": {
       "category": "kubernetes-clients",
       "licence": "Apache-2.0",
@@ -393,6 +428,13 @@
       "name": "KubeVirt",
       "status": "active",
       "url": "https://kubevirt.io/"
+    },
+    "kyverno": {
+      "category": "kubernetes-admission-policies",
+      "licence": "Apache-2.0",
+      "name": "Kyverno",
+      "status": "active",
+      "url": "https://kyverno.io/"
     },
     "lens": {
       "category": "kubernetes-clients",
@@ -435,6 +477,20 @@
       "name": "OCI Landing Zones",
       "status": "active",
       "url": "https://github.com/oci-landing-zones"
+    },
+    "opa-gatekeeper": {
+      "category": "kubernetes-admission-policies",
+      "licence": "Apache-2.0",
+      "name": "OPA Gatekeeper",
+      "status": "active",
+      "url": "https://open-policy-agent.github.io/gatekeeper/"
+    },
+    "open-policy-agent": {
+      "category": "open-source-policy-engines-for-guardrails",
+      "licence": "Apache-2.0",
+      "name": "Open Policy Agent",
+      "status": "active",
+      "url": "https://www.openpolicyagent.org/"
     },
     "openbao": {
       "category": "secrets",
@@ -568,6 +624,20 @@
       "name": "Terramate",
       "status": "active",
       "url": "https://terramate.io/"
+    },
+    "terratest": {
+      "category": "infrastructure-test-frameworks",
+      "licence": "Apache-2.0",
+      "name": "Terratest",
+      "status": "active",
+      "url": "https://terratest.gruntwork.io/"
+    },
+    "tflint": {
+      "category": "infrastructure-linters",
+      "licence": "MPL-2.0",
+      "name": "TFLint",
+      "status": "active",
+      "url": "https://github.com/terraform-linters/tflint"
     },
     "trivy": {
       "category": "image-scanners",
@@ -1268,6 +1338,14 @@
       "source": "book:CNA:19.4.3",
       "term": "Envelope encryption"
     },
+    "ephemeral-environment": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "A short-lived environment created from code for one test or change and destroyed afterwards.",
+      "source": "book:INE:8.4.2",
+      "term": "Ephemeral environment"
+    },
     "error-budget": {
       "areas": [
         "cloud-infrastructure",
@@ -1509,6 +1587,15 @@
       "definition": "A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.",
       "source": "book:CNA:14.5.1",
       "term": "Network policy"
+    },
+    "policy-as-code": {
+      "areas": [
+        "cloud-infrastructure",
+        "security"
+      ],
+      "definition": "Guardrails written as versioned code, tested and deployed through pipelines.",
+      "source": "book:ECS:16.4.4",
+      "term": "Policy as code"
     },
     "private-dns": {
       "areas": [

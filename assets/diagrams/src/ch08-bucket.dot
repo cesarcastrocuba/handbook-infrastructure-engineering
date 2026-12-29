@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; r [label="Rule: no public\nstorage outside\npublic unit"]; p [class="focal", label="Plan policy"]; o [label="Organization\npolicy"]; d [label="Hourly detective\nrule"]; x [label="Module default\nchanged to public"]; s [label="Stopped at plan"]; r -> p; r -> o; r -> d; x -> p [style=dashed]; p -> s [style=dashed];
+}

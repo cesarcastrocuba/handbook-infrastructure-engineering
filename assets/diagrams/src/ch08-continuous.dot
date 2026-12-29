@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; e [label="Live estate"]; d [label="Nightly plans:\ndrift"]; c [class="focal", label="Compliance rules:\nposture"]; s [label="Synthetic checks:\nbehaviour"]; o [label="Owners'\nalerts and\nbacklog"]; e -> d; e -> c; e -> s; d -> o; c -> o; s -> o;
+}

@@ -11,6 +11,7 @@ chapters:
   - chapters/ch05-infrastructure-as-code-foundations.qmd
   - chapters/ch06-modules-environments-and-repositories.qmd
   - chapters/ch07-configuration-management-and-image-pipelines.qmd
+  - chapters/ch08-testing-infrastructure-code.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

@@ -39,6 +39,14 @@
       "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.13.2/book-source.zip",
       "source_sha256": "6737e31e9b5c57e9253d63e7a449751df47bf7fa803982a1038841c009e933e8",
       "tag": "v1.13.2"
+    },
+    "SW": {
+      "edition": "1.10.3",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
+      "slug": "software-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.10.3/book-source.zip",
+      "source_sha256": "60b6c91ac04f4f8acbdac432143339f9da0d8541ce01f66780deae7cbd531194",
+      "tag": "v1.10.3"
     }
   },
   "companions": [],
@@ -94,10 +102,20 @@
       "title": "16. Infrastructure as Code Security",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch16-infrastructure-as-code-security.html#sec-iac-security"
     },
+    "SSD:17": {
+      "number": "17",
+      "title": "17. Policy as Code and Guardrails",
+      "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch17-policy-as-code-and-guardrails.html#sec-policy-as-code"
+    },
     "SSD:18": {
       "number": "18",
       "title": "18. Container and Kubernetes Delivery Security",
       "url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/manuscript/chapters/ch18-container-and-kubernetes-delivery-security.html#sec-container-kubernetes-security"
+    },
+    "SW:16": {
+      "number": "16",
+      "title": "16. Testable Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch16-testable-architecture.html#sec-testable-architecture"
     }
   }
 }
