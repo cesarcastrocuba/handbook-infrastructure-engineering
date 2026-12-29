@@ -206,8 +206,8 @@ hyperconverged cluster with a different hypervisor. The move, planned for month 
 
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
-| Virtual machine platforms | [Microsoft Hyper-V]{product=microsoft-hyper-v}, [Nutanix AHV]{product=nutanix-ahv}, [Proxmox VE]{product=proxmox-ve}, [VMware vSphere]{product=vmware-vsphere}, [XCP-ng]{product=xcp-ng} | Licence model, storage and ecosystem |
-| Virtual machines on Kubernetes | [KubeVirt]{product=kubevirt}, [OpenShift Virtualization]{product=openshift-virtualization} | Integration with clusters, migration tools and support |
+| Virtual machine platforms | [Microsoft Hyper-V]{product=microsoft-hyper-v}, [Nutanix AHV]{product=nutanix-ahv}, [Proxmox Virtual Environment]{product=proxmox-ve}, [VMware vSphere]{product=vmware-vsphere}, [XCP-ng]{product=xcp-ng} | Licence model, storage and ecosystem |
+| Virtual machines on Kubernetes | [KubeVirt]{product=kubevirt}, [Red Hat OpenShift Virtualization]{product=openshift-virtualization} | Integration with clusters, migration tools and support |
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -244,8 +244,8 @@ model, built to start very fast and run one workload.
 
 **What it includes.** A minimal virtual machine monitor on KVM. Few virtual devices, such as block,
 network and a console. Start times measured in hundreds of milliseconds. Small memory overhead. Use
-for functions, sandboxes and multi-tenant services. [Firecracker]{source=agache-2020-firecracker} is
-a well-documented example.
+for functions, sandboxes and multi-tenant services. Firecracker is a well-documented example
+([Agache et al.]{source=agache-2020-firecracker}).
 
 **Why it is needed.** Containers share the host kernel, so a kernel flaw can cross between them.
 MicroVMs put a hypervisor boundary between workloads.
