@@ -77,6 +77,11 @@
       "title": "15. Deployment and Operations",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_ch_15"
     },
+    "SA:17": {
+      "number": "17",
+      "title": "17. Platform Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch17-platform-architecture.html#sec_ch_17"
+    },
     "SEC:11": {
       "number": "11",
       "title": "11. Network Security Architecture",

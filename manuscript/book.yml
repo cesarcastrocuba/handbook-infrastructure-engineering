@@ -16,6 +16,7 @@ chapters:
   - chapters/ch10-kubernetes-internals.qmd
   - chapters/ch11-workloads-scheduling-and-autoscaling.qmd
   - chapters/ch12-storage-backup-and-restore-on-kubernetes.qmd
+  - chapters/ch13-extending-and-operating-clusters.qmd
 back:
   - back-matter/conclusions.qmd
 appendices:

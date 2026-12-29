@@ -1,5 +1,5 @@
 {
-  "commit": "0c6fd70637be1cac722c2ee6cd487d376cac98ad",
+  "commit": "de57df015ad8c31a531cb0baf99d3841f2b11d8a",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-ecr": {
@@ -79,6 +79,13 @@
       "status": "active",
       "url": "https://aws.amazon.com/controltower/"
     },
+    "aws-controllers-for-kubernetes": {
+      "category": "cloud-resources-from-kubernetes",
+      "licence": "Apache-2.0",
+      "name": "AWS Controllers for Kubernetes",
+      "status": "active",
+      "url": "https://aws-controllers-k8s.github.io/community/"
+    },
     "aws-ec2-image-builder": {
       "category": "machine-image-builders",
       "licence": "proprietary service",
@@ -135,6 +142,13 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/key-vault/"
     },
+    "azure-kubernetes-fleet-manager": {
+      "category": "kubernetes-fleet",
+      "licence": "proprietary service",
+      "name": "Azure Kubernetes Fleet Manager",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/kubernetes-fleet/"
+    },
     "azure-kubernetes-service": {
       "category": "managed-kubernetes",
       "licence": "proprietary service",
@@ -162,6 +176,13 @@
       "name": "Azure Resource Graph",
       "status": "active",
       "url": "https://learn.microsoft.com/azure/governance/resource-graph/"
+    },
+    "azure-service-operator": {
+      "category": "cloud-resources-from-kubernetes",
+      "licence": "MIT",
+      "name": "Azure Service Operator",
+      "status": "active",
+      "url": "https://azure.github.io/azure-service-operator/"
     },
     "azure-vm-image-builder": {
       "category": "machine-image-builders",
@@ -197,6 +218,13 @@
       "name": "BuildKit",
       "status": "active",
       "url": "https://github.com/moby/buildkit"
+    },
+    "cert-manager": {
+      "category": "certificate-management",
+      "licence": "Apache-2.0",
+      "name": "cert-manager",
+      "status": "active",
+      "url": "https://cert-manager.io/"
     },
     "chainguard-containers": {
       "category": "hardened-and-minimal-container-images",
@@ -253,6 +281,13 @@
       "name": "Coder",
       "status": "active",
       "url": "https://coder.com/"
+    },
+    "config-connector": {
+      "category": "cloud-resources-from-kubernetes",
+      "licence": "Apache-2.0",
+      "name": "Config Connector",
+      "status": "active",
+      "url": "https://cloud.google.com/config-connector/docs/overview"
     },
     "conftest": {
       "category": "policy-engines",
@@ -330,6 +365,20 @@
       "name": "E2B",
       "status": "active",
       "url": "https://e2b.dev/"
+    },
+    "external-secrets-operator": {
+      "category": "secrets-management",
+      "licence": "Apache-2.0",
+      "name": "External Secrets Operator",
+      "status": "active",
+      "url": "https://external-secrets.io/"
+    },
+    "externaldns": {
+      "category": "kubernetes-dns",
+      "licence": "Apache-2.0",
+      "name": "ExternalDNS",
+      "status": "active",
+      "url": "https://github.com/kubernetes-sigs/external-dns"
     },
     "fedora-coreos": {
       "category": "container-optimized-hosts",
@@ -463,6 +512,13 @@
       "name": "HCP Terraform",
       "status": "active",
       "url": "https://www.hashicorp.com/products/terraform"
+    },
+    "k3s": {
+      "category": "lightweight-kubernetes-for-the-edge",
+      "licence": "Apache-2.0",
+      "name": "K3s",
+      "status": "active",
+      "url": "https://k3s.io/"
     },
     "k9s": {
       "category": "kubernetes-clients",
@@ -715,6 +771,13 @@
       "name": "Salt",
       "status": "active",
       "url": "https://saltproject.io/"
+    },
+    "secrets-store-csi-driver": {
+      "category": "secrets-management",
+      "licence": "Apache-2.0",
+      "name": "Secrets Store CSI Driver",
+      "status": "active",
+      "url": "https://secrets-store-csi-driver.sigs.k8s.io/"
     },
     "sles": {
       "category": "enterprise-linux-distributions",
@@ -1740,6 +1803,14 @@
       "definition": "A separate domain, with its own identity and network, where clean copies are kept and services can be rebuilt after an attack.",
       "source": "book:ECS:19.3.3",
       "term": "Isolated recovery environment"
+    },
+    "kubernetes-operator": {
+      "areas": [
+        "cloud-infrastructure"
+      ],
+      "definition": "Controller that manages an application or service through custom resources, encoding operational knowledge in code.",
+      "source": "book:INE:13.1.2",
+      "term": "Kubernetes operator"
     },
     "landing-zone": {
       "areas": [

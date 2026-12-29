@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; d [label="Custom resource\ndefinition"]; r [label="Custom resources\n(desired state)"]; o [class="focal", label="Operator\ncontroller"]; k [label="Kubernetes objects\nand external\nsystems"]; s [label="Status written\nback"]; d -> r; r -> o; o -> k; o -> s;
+}
