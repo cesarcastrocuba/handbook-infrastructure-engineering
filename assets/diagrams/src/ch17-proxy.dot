@@ -1,0 +1,3 @@
+digraph G { rankdir=LR;
+ rankdir=TB; c [label="Clients"]; p [class="focal", label="Reverse proxy or\nload balancer"]; h [label="Health checks"]; r [label="Routing rules:\nhost and path"]; s1 [label="Service A pods"]; s2 [label="Service B pods"]; c -> p; p -> r; r -> s1; r -> s2; h -> s1; h -> s2;
+}

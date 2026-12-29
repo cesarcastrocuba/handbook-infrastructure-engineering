@@ -1,5 +1,5 @@
 {
-  "commit": "ef16e75410e20f37e68e6884fe121b2313a96315",
+  "commit": "7f473db6c249c879f827ad9ad4e50d3cede0868e",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-ecr": {
@@ -15,6 +15,13 @@
       "name": "Amazon EKS",
       "status": "active",
       "url": "https://aws.amazon.com/eks/"
+    },
+    "amazon-route-53": {
+      "category": "dns",
+      "licence": "proprietary service",
+      "name": "Amazon Route 53",
+      "status": "active",
+      "url": "https://aws.amazon.com/route53/"
     },
     "ansible": {
       "category": "fleet-gitops-and-configuration",
@@ -142,6 +149,13 @@
       "status": "active",
       "url": "https://learn.microsoft.com/azure/container-registry/"
     },
+    "azure-dns": {
+      "category": "dns",
+      "licence": "proprietary service",
+      "name": "Azure DNS",
+      "status": "active",
+      "url": "https://learn.microsoft.com/azure/dns/"
+    },
     "azure-key-vault": {
       "category": "key-management",
       "licence": "proprietary service",
@@ -205,6 +219,13 @@
       "status": "active",
       "url": "https://www.batfish.org/"
     },
+    "bind9": {
+      "category": "dns-servers",
+      "licence": "MPL-2.0",
+      "name": "BIND 9",
+      "status": "active",
+      "url": "https://www.isc.org/bind/"
+    },
     "bootc": {
       "category": "bootable-container-tooling",
       "licence": "Apache-2.0 or MIT",
@@ -246,6 +267,13 @@
       "name": "cert-manager",
       "status": "active",
       "url": "https://cert-manager.io/"
+    },
+    "certbot": {
+      "category": "certificate-management",
+      "licence": "Apache-2.0",
+      "name": "Certbot",
+      "status": "active",
+      "url": "https://certbot.eff.org/"
     },
     "chainguard-containers": {
       "category": "hardened-and-minimal-container-images",
@@ -338,6 +366,13 @@
       "status": "active",
       "url": "https://containerlab.dev/"
     },
+    "coredns": {
+      "category": "dns-servers",
+      "licence": "Apache-2.0",
+      "name": "CoreDNS",
+      "status": "active",
+      "url": "https://coredns.io/"
+    },
     "cri-o": {
       "category": "container-runtimes",
       "licence": "Apache-2.0",
@@ -400,6 +435,13 @@
       "name": "E2B",
       "status": "active",
       "url": "https://e2b.dev/"
+    },
+    "envoy": {
+      "category": "proxies",
+      "licence": "Apache-2.0",
+      "name": "Envoy",
+      "status": "active",
+      "url": "https://www.envoyproxy.io/"
     },
     "external-secrets-operator": {
       "category": "secrets-management",
@@ -485,6 +527,13 @@
       "status": "active",
       "url": "https://cloud.google.com/cli"
     },
+    "google-cloud-dns": {
+      "category": "dns",
+      "licence": "proprietary service",
+      "name": "Cloud DNS",
+      "status": "active",
+      "url": "https://cloud.google.com/dns"
+    },
     "google-cloud-foundation-fabric": {
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "Apache-2.0",
@@ -526,6 +575,13 @@
       "name": "gVisor",
       "status": "active",
       "url": "https://gvisor.dev/"
+    },
+    "haproxy": {
+      "category": "proxies",
+      "licence": "GPL-2.0",
+      "name": "HAProxy",
+      "status": "active",
+      "url": "https://www.haproxy.org/"
     },
     "harbor": {
       "category": "container-registries",
@@ -681,6 +737,13 @@
       "status": "active",
       "url": "https://github.com/netbox-community/netbox"
     },
+    "nginx": {
+      "category": "proxies",
+      "licence": "BSD-2-Clause",
+      "name": "NGINX",
+      "status": "active",
+      "url": "https://nginx.org/"
+    },
     "nornir": {
       "category": "network-automation",
       "licence": "Apache-2.0",
@@ -786,6 +849,13 @@
       "status": "active",
       "url": "https://portworx.com/"
     },
+    "powerdns": {
+      "category": "dns-servers",
+      "licence": "GPL-2.0",
+      "name": "PowerDNS",
+      "status": "active",
+      "url": "https://www.powerdns.com/"
+    },
     "proxmox-ve": {
       "category": "open-source-virtualization",
       "licence": "AGPL-3.0",
@@ -870,6 +940,20 @@
       "status": "active",
       "url": "https://spacelift.io/"
     },
+    "step-ca": {
+      "category": "certificate-authorities",
+      "licence": "Apache-2.0",
+      "name": "step-ca",
+      "status": "active",
+      "url": "https://smallstep.com/docs/step-ca/"
+    },
+    "strongswan": {
+      "category": "vpn",
+      "licence": "GPL-2.0",
+      "name": "strongSwan",
+      "status": "active",
+      "url": "https://www.strongswan.org/"
+    },
     "syft": {
       "category": "image-scanners",
       "licence": "Apache-2.0",
@@ -933,6 +1017,13 @@
       "status": "active",
       "url": "https://github.com/terraform-linters/tflint"
     },
+    "traefik": {
+      "category": "gateway-api",
+      "licence": "MIT",
+      "name": "Traefik Proxy",
+      "status": "active",
+      "url": "https://doc.traefik.io/traefik/"
+    },
     "trivy": {
       "category": "image-scanners",
       "licence": "Apache-2.0",
@@ -954,6 +1045,13 @@
       "status": "active",
       "url": "https://ubuntu.com/"
     },
+    "unbound": {
+      "category": "dns-servers",
+      "licence": "BSD-3-Clause",
+      "name": "Unbound",
+      "status": "active",
+      "url": "https://nlnetlabs.nl/projects/unbound/about/"
+    },
     "veeam-kasten": {
       "category": "kubernetes-backup",
       "licence": "proprietary; free edition with limits",
@@ -974,6 +1072,13 @@
       "name": "VMware vSphere",
       "status": "active",
       "url": "https://www.vmware.com/products/cloud-infrastructure/vsphere"
+    },
+    "wireguard": {
+      "category": "vpn",
+      "licence": "GPL-2.0",
+      "name": "WireGuard",
+      "status": "active",
+      "url": "https://www.wireguard.com/"
     },
     "wolfi": {
       "category": "open-source-minimal-images",
@@ -1038,6 +1143,14 @@
       "kind": "framework",
       "title": "The C4 Model for Visualising Software Architecture"
     },
+    "cabforum-sc081": {
+      "citation": "CA/Browser Forum. *Ballot SC-081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods*. April 2025.",
+      "kind": "guideline",
+      "label": "CA/Browser Forum ballot SC-081",
+      "title": "Ballot SC-081v3: Introduce Schedule of Reducing Validity and Data Reuse Periods",
+      "url": "https://cabforum.org/2025/04/11/ballot-sc081v3-introduce-schedule-of-reducing-validity-and-data-reuse-periods/",
+      "year": 2025
+    },
     "cis-benchmarks": {
       "citation": "Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.",
       "kind": "guideline",
@@ -1059,6 +1172,14 @@
       "kind": "web",
       "title": "CNCF Platforms White Paper",
       "year": 2023
+    },
+    "donenfeld-2017-wireguard": {
+      "citation": "Donenfeld, J. A. \"WireGuard: Next Generation Kernel Network Tunnel\". *Network and Distributed System Security Symposium (NDSS)*, 2017.",
+      "kind": "article",
+      "label": "Donenfeld (2017)",
+      "title": "Network and Distributed System Security Symposium (NDSS)",
+      "url": "https://www.wireguard.com/papers/wireguard.pdf",
+      "year": 2017
     },
     "dora-research-program": {
       "citation": "DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.",
@@ -1361,6 +1482,14 @@
       "title": "OpenTelemetry Specification",
       "url": "https://opentelemetry.io/docs/specs/otel/"
     },
+    "rfc-1034": {
+      "citation": "Mockapetris, P. *Domain Names - Concepts and Facilities*. RFC 1034. IETF, 1987.",
+      "kind": "standard",
+      "label": "RFC 1034",
+      "title": "Domain Names - Concepts and Facilities",
+      "url": "https://www.rfc-editor.org/rfc/rfc1034",
+      "year": 1987
+    },
     "rfc-1191": {
       "citation": "Mogul, J. and Deering, S. *Path MTU Discovery*. RFC 1191. IETF, 1990.",
       "kind": "standard",
@@ -1384,6 +1513,14 @@
       "title": "A Border Gateway Protocol 4 (BGP-4)",
       "url": "https://www.rfc-editor.org/rfc/rfc4271",
       "year": 2006
+    },
+    "rfc-4301": {
+      "citation": "Kent, S. and Seo, K. *Security Architecture for the Internet Protocol*. RFC 4301. IETF, 2005.",
+      "kind": "standard",
+      "label": "RFC 4301",
+      "title": "Security Architecture for the Internet Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc4301",
+      "year": 2005
     },
     "rfc-4786": {
       "citation": "Abley, J. and Lindqvist, K. *RFC 4786: Operation of Anycast Services*. IETF, December 2006.",
@@ -1416,6 +1553,14 @@
       "title": "IANA-Reserved IPv4 Prefix for Shared Address Space",
       "url": "https://www.rfc-editor.org/rfc/rfc6598",
       "year": 2012
+    },
+    "rfc-7296": {
+      "citation": "Kaufman, C., Hoffman, P., Nir, Y., Eronen, P. and Kivinen, T. *Internet Key Exchange Protocol Version 2 (IKEv2)*. RFC 7296. IETF, 2014.",
+      "kind": "standard",
+      "label": "RFC 7296",
+      "title": "Internet Key Exchange Protocol Version 2 (IKEv2)",
+      "url": "https://www.rfc-editor.org/rfc/rfc7296",
+      "year": 2014
     },
     "rfc-7348": {
       "citation": "Mahalingam, M. et al. *Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks*. RFC 7348, IETF, August 2014.",
@@ -1489,6 +1634,14 @@
       "url": "https://www.rfc-editor.org/rfc/rfc8446",
       "year": 2018
     },
+    "rfc-8555": {
+      "citation": "Barnes, R., Hoffman-Andrews, J., McCarney, D. and Kasten, J. *Automatic Certificate Management Environment (ACME)*. RFC 8555. IETF, 2019.",
+      "kind": "standard",
+      "label": "RFC 8555",
+      "title": "Automatic Certificate Management Environment (ACME)",
+      "url": "https://www.rfc-editor.org/rfc/rfc8555",
+      "year": 2019
+    },
     "rfc-9000": {
       "citation": "Iyengar, J. and Thomson, M. (eds.). *QUIC: A UDP-Based Multiplexed and Secure Transport*. RFC 9000. IETF, 2021.",
       "kind": "standard",
@@ -1520,6 +1673,14 @@
       "title": "Transmission Control Protocol (TCP)",
       "url": "https://www.rfc-editor.org/rfc/rfc9293",
       "year": 2022
+    },
+    "rfc-9364": {
+      "citation": "Hoffman, P. *DNS Security Extensions (DNSSEC)*. RFC 9364 (BCP 237). IETF, 2023.",
+      "kind": "standard",
+      "label": "RFC 9364",
+      "title": "DNS Security Extensions (DNSSEC)",
+      "url": "https://www.rfc-editor.org/rfc/rfc9364",
+      "year": 2023
     },
     "rosenthal-2020-chaos-engineering-system": {
       "citation": "Rosenthal, C. and Jones, N. *Chaos Engineering: System Resiliency in Practice*. O'Reilly Media, 2020.",
@@ -1577,6 +1738,15 @@
       "definition": "The creation of new cloud accounts from a request through an automated pipeline, with guardrails inherited.",
       "source": "book:ECS:16.5.1",
       "term": "Account vending"
+    },
+    "acme": {
+      "areas": [
+        "security",
+        "networking"
+      ],
+      "definition": "Automatic Certificate Management Environment: protocol that automates issuing and renewing certificates by proving control of names.",
+      "source": "book:INE:17.4.2",
+      "term": "ACME"
     },
     "agent-sandbox": {
       "areas": [
