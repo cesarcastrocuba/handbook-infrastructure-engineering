@@ -6,7 +6,7 @@
 | Subtitle | Code, Clusters and Networks |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.0.3 |
+| Version | 1.0.4 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.0.4 | December 2026 | Corrections from the review of 30 December 2026: signed-image admission wording aligned with the *Cloud and Network Architecture Handbook*, and security and storage practice added (untrusted plans, legacy and stolen tokens, built-in admission, known-exploited targets, reclaim defaults); DORA measures completed and Figure 1.6 caption and scenario wording clarified. |
 | 1.0.3 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. |
 | 1.0.2 | December 2026 | Corrections from the review of 29 December 2026: scenario facts aligned with the sister books (weekly server image rebuilds, the 12 pilot stores, accounts, vending times, store network dates, signed-image admission) and current practice added (DORA rework rate, volume group snapshots, etcd backup, known-exploited patch targets, Kubernetes hardening guides); figures 1.5, 12.1, 12.6, 22.3, 22.5 and 22.6 corrected. |
 | 1.0.1 | December 2026 | Corrections from the worked cases: clusters upgraded three times a year (Chapter 10); the vault copies of manifests kept the production registry until month 27 (Chapter 9); the segment size fix reached the stores on the new wide-area network first (Chapter 14); the cloud foundation team ran the agent pilot (Chapter 20). Sections developed as worked cases link to them. |
