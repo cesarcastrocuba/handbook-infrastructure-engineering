@@ -43,8 +43,9 @@ claim is a pod's request for such storage.
 **What it includes.** Size and access modes. Binding of claims to volumes. Reclaim policies that
 keep or delete data. Volume expansion. Zone placement of block volumes.
 
-**Why it is needed.** A reclaim policy of delete removes data when a claim is deleted. For important
-data, keep volumes after claims go.
+**Why it is needed.** A reclaim policy of delete removes data when a claim is deleted. Dynamically
+provisioned volumes inherit the storage class's policy, and most classes default to delete. For
+important data, keep volumes after claims go.
 
 ### 12.1.2 Storage Classes
 
@@ -203,7 +204,7 @@ be rebuilt, and test the rebuild.
 **Example.** The order database stayed on a managed service. The shared clusters ran a message
 broker with three replicas. Product search never ran in them: it used 12 virtual machines until
 month 20, then a managed search service. Its index was rebuilt in recovery, as
-Chapter 16 of the *Cloud and Network Architecture Handbook* records.
+Chapters 3 and 16 of the *Cloud and Network Architecture Handbook* record.
 
 **Market examples (as of December 2026).**
 
@@ -537,9 +538,9 @@ started workloads before the storage driver was ready.
 
 ![Figure 12.6 — The regional restore after fixes; dashed: the early workload start. Key replication and snapshot copies closed the other two gaps](../../assets/diagrams/rendered/ch12-regional.png){#fig-12-6 width="49%"}
 
-**Failure scenario.** Had the region failed that month, two namespaces would have been unreadable
-for hours. One was the store replenishment service, so stores would have ordered stock by hand for
-most of a day.
+**Failure scenario.** Had the region failed that month, two namespaces could not have been decrypted
+until the primary region returned. One was the store replenishment service, so stores would have
+ordered stock by hand until then.
 
 **Outcome.** Keys for cluster secrets were replicated to the second region. Every storage class
 gained cross-region snapshot copies. The restore pipeline waited for add-on readiness before

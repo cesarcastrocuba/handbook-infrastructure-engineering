@@ -267,7 +267,7 @@ pipelines. Pinned tool versions. Rebuilds when tools change. Support in common e
 environments.
 
 **Why it is needed.** "It works on my laptop" disappears when the laptop runs the same container as
-the pipeline. New engineers start in hours, not days.
+the pipeline. New engineers start in a day, not a week or more.
 
 ### 1.3.4 Access to the Estate
 
@@ -495,8 +495,9 @@ teams deliver reliably and improve.
 
 **Purpose.** They guide where to invest effort.
 
-**What it includes.** Lead time for standard requests. Change failure rate, deployment rework rate
-and failed deployment recovery time, as [DORA]{source=dora-research-program} defines them. Share of
+**What it includes.** Lead time for standard requests. Change lead time, deployment frequency,
+change failure rate, deployment rework rate and failed deployment recovery time, as
+[DORA]{source=dora-research-program} defines them. Share of
 resources from code. Toil share. Drift findings. Satisfaction of delivery teams.
 
 **Why it is needed.** Counting tickets closed rewards busy work. Lead time, failure rate and toil
@@ -547,13 +548,13 @@ service levels. Engineers measured toil for two weeks before choosing automation
 a development container. Toil was capped at half of each engineer's time. The first automation
 targets were account vending, certificate renewal and image rebuilds.
 
-![Figure 1.6 — The retailer's infrastructure teams in year 1, with the three largest sources of toil they automated first](../../assets/diagrams/rendered/ch01-org.png){#fig-1-6 width="100%"}
+![Figure 1.6 — The retailer's infrastructure teams in year 1, with the first three automation targets](../../assets/diagrams/rendered/ch01-org.png){#fig-1-6 width="100%"}
 
 **Failure scenario.** The new teams agreed on ownership but not on on-call. In month 7, the managed
-service provider applied a store network change for the network team. It broke the store edge
-clusters' access to the registry. The store and edge team was paged but could not see or roll back
-the change. The outage lasted 2 hours 10 minutes in the 12 pilot stores, which sold through offline
-tills.
+service provider that operated the store routers applied a change for the network team. It broke
+the store edge clusters' access to the registry. The store and edge team was paged but could not see
+or roll back the change. The outage lasted 2 hours 10 minutes in the 12 pilot stores, which sold
+through offline tills.
 
 **Outcome.** The teams wrote a responsibility table for every shared product and gave the edge team
 read access to network changes. Network changes affecting stores required a review by the edge team.
