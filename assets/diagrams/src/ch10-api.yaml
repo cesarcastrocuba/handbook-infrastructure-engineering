@@ -1,0 +1,9 @@
+type: steps
+title: A request through the API server
+alt: A request is authenticated, authorized through roles, passed through admission controllers that mutate or validate, stored in etcd, and streamed to watchers; one shared production cluster held about 210,000 objects in year 2, more than half of them events and old replica sets.
+items:
+  - {label: Authenticate, text: "users and workloads"}
+  - {label: Authorize, text: "roles"}
+  - {label: Admission, text: "mutate, validate"}
+  - {label: etcd write, text: "210,000 objects, half events", highlight: true}
+  - {label: Watchers, text: "notified"}

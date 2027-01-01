@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Requests:\nreserved for\nscheduling"]; l [label="Limits:\nmaximum use"]; g [label="Guaranteed:\nrequests = limits"]; b [class="focal", label="Burstable:\nrequests < limits"]; e [label="Best effort:\nnone set"]; r -> g; l -> g; r -> b; l -> b; r -> e [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ g [class="titled", label="Guaranteed\nrequests equal limits"];
+ b [class="focal titled", label="Burstable\nrequests below limits"];
+ e [class="titled", label="Best effort\nneither set"];
+ v [class="titled", label="Eviction order\nbest effort first, guaranteed last"];
+ e -> v; b -> v; g -> v;
+ {rank=same; g; b; e}
 }

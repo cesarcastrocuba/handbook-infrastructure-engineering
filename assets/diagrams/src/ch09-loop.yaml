@@ -1,0 +1,8 @@
+type: cycle
+title: A reconciliation loop
+alt: An agent pulls the desired state from Git, observes the actual state, acts to create, change or delete, and reports synced or out-of-sync status; within a month of adopting GitOps the retailer's agents reverted about 40 hand changes made during incidents.
+items:
+  - {label: Desired state in Git, text: "versioned, immutable"}
+  - {label: Observe, text: "actual state"}
+  - {label: Act, text: "about 40 hand changes reverted", highlight: true}
+  - {label: Report, text: "synced, out of sync"}

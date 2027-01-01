@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; w [class="focal", label="Workload\nresources"]; d [label="Deployment:\nstateless replicas"]; s [label="StatefulSet:\nstable identity\nand storage"]; a [label="DaemonSet:\none pod per node"]; j [label="Job and CronJob:\nrun to completion"]; w -> d; w -> s; w -> a; w -> j;
+digraph G {
+ rankdir=LR;
+ w [class="titled", label="About 180 services\nshared clusters, year 2"];
+ d [class="focal titled", label="Deployments\nstateless replicas;\nabout 90 %"];
+ j [class="titled", label="Jobs and CronJobs\nrun to completion"];
+ s [class="titled", label="StatefulSets, a few\nstable identity and storage"];
+ a [class="titled", label="DaemonSets\nplatform, one pod per node"];
+ w -> d; w -> j; w -> s; w -> a;
 }

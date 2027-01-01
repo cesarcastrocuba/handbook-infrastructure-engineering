@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; m [label="Signals: CPU,\nrequests per second,\nqueue depth"]; a [label="Metrics API\nor adapter"]; h [class="focal", label="Horizontal pod\nautoscaler"]; e [label="Event-driven\nscaler"]; d [label="Replicas\nchanged"]; m -> a; a -> h; m -> e; h -> d; e -> d;
+digraph G {
+ rankdir=LR;
+ w [class="titled", label="Web pods\nrequests per second"];
+ q [class="titled", label="Workers\nqueue depth"];
+ h [class="focal titled", label="Pod autoscalers\nminimum, maximum,\nstabilization windows"];
+ d [class="titled", label="Replicas changed\nminimums raised before\nknown peaks"];
+ w -> h; q -> h; h -> d;
 }

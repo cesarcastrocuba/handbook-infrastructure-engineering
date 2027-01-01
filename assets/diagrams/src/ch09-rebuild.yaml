@@ -1,0 +1,8 @@
+type: steps
+title: Rebuilding an environment from code
+alt: Accounts and networks, then clusters, a bootstrapped GitOps agent, add-ons and workloads synced from Git, data restored from backups and verification; the first full rebuild of a test environment took about two days and stopped at 14 manual steps, including a DNS delegation and a hand-made certificate.
+items:
+  - {label: Accounts and network, text: "from code"}
+  - {label: Cluster and agent, text: "bootstrap"}
+  - {label: Add-ons and workloads, text: "synced from Git"}
+  - {label: Restore and verify, text: "first rebuild: two days, 14 manual steps", highlight: true}

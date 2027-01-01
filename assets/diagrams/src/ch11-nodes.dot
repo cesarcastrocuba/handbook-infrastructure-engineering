@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Pending pods"]; a [class="focal", label="Node autoscaler"]; q [label="Provider\ncapacity and\nquotas"]; n [label="New nodes\njoin"]; i [label="Idle nodes\ndrained and\nremoved"]; p -> a; a -> q; q -> n; a -> i;
+digraph G {
+ rankdir=TB;
+ p [class="titled", label="Pending pods\nplaceholders preempted"];
+ a [class="focal titled", label="Node autoscaler\nnew node in about\nseven minutes"];
+ q [class="titled", label="Quotas and capacity\nraised weeks ahead"];
+ h [class="titled", label="Headroom\nplaceholders: 10 %,\n25 % for December"];
+ i [class="titled", label="Idle nodes\ndrained, removed"];
+ h -> p; p -> a; a -> q [style=dashed]; a -> i [style=dashed];
 }
