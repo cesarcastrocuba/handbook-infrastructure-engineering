@@ -413,9 +413,9 @@ Decide how to divide infrastructure code into stacks.
 ## 5.5 Principles of Good Infrastructure Code {#sec-principles}
 
 Infrastructure code lasts years and is read under pressure. This section sets out principles that
-keep it safe. Figure 5.5 pairs each principle of good code with what it protects.
+keep it safe. Figure 5.5 pairs each principle of good code with the practice that carries it.
 
-![Figure 5.5 — Principles of good infrastructure code and what each protects](../../assets/diagrams/rendered/ch05-principles.png){#fig-5-5 width="100%"}
+![Figure 5.5 — Principles of good infrastructure code and the practice that carries each](../../assets/diagrams/rendered/ch05-principles.png){#fig-5-5 width="100%"}
 
 ### 5.5.1 Explicit over Clever
 

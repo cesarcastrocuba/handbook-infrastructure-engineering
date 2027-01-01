@@ -307,7 +307,8 @@ restores. Reports per workload. Owners for each backup.
 on every failure.
 
 **Example.** From year 2, the retailer's backup tool copied cluster objects and volume snapshots
-daily to the backup vault in a separate cloud organization. Copies were immutable for 35 days.
+daily to the backup vault in a separate cloud organization, in the primary region. Copies were
+immutable for 35 days. Until month 25, copies to the second region left out the zonal fast class.
 
 | Category | Examples | What differs |
 | :--- | :--- | :--- |

@@ -7,7 +7,7 @@ digraph G {
  t [class="titled", label="Third-party\ntools: 42"];
  d [class="focal titled", label="Replaced keys\ndisabled, two weeks,\nthen deleted"];
  m [class="titled", label="5 workload\nkeys await\nserver migration"];
- s [class="titled", label="36 kept in the\nsecrets manager,\n90-day rotation;\n6 removed"];
+ s [class="titled", label="36 kept\nsecrets manager, 90-day\nrotation; 6 removed"];
  i -> e; i -> p; i -> w; i -> t;
  e -> d; p -> d; w -> d [label="74"]; w -> m; t -> s;
  {rank=same; e; p; w; t} {rank=same; d; m; s}

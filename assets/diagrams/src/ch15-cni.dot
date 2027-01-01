@@ -1,6 +1,6 @@
 digraph G {
  rankdir=LR;
- k [class="titled", label="Kubelet and runtime\ncreate the pod sandbox"];
+ k [class="titled", label="Kubelet asks the runtime (CRI)\nto create the pod sandbox;\nthe runtime calls CNI"];
  c [class="focal titled", label="CNI plugin\nadd, delete, check"];
  a [class="titled", label="Address management\nrange per node from\nthe cluster's /16"];
  i [class="titled", label="Interface, routes,\npolicy and encryption"];

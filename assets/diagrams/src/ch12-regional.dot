@@ -1,6 +1,6 @@
 digraph G {
  rankdir=TB; newrank=true;
- subgraph cluster_prep { label="Prepared before the drill"; style="rounded,dashed";
+ subgraph cluster_prep { label="Fixed before the second drill (month 25)"; style="rounded,dashed";
   k [class="titled", label="Keys for cluster secrets\nreplicated to the\nsecond region"];
   s [class="titled", label="Snapshots of every class\ncopied across regions"];
  }

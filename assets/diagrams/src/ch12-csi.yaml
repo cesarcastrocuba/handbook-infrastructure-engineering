@@ -1,8 +1,8 @@
 type: steps
 title: From a claim to a disk
-alt: A pod's persistent volume claim names a storage class, whose CSI driver provisions a volume in the pod's zone and takes snapshots; the retailer's shared clusters offered zonal standard, zonal fast and regional replicated classes.
+alt: A pod's persistent volume claim names a storage class, whose CSI driver provisions a zonal or regional volume and takes snapshots that are copied away from it; the retailer's shared clusters offered zonal standard, zonal fast and regional replicated classes.
 items:
   - {label: Claim, text: "size and access mode"}
   - {label: Storage class, text: "zonal standard, zonal fast, regional replicated", highlight: true}
   - {label: CSI driver, text: "provision, attach, mount"}
-  - {label: Volume and snapshots, text: "in the pod's zone"}
+  - {label: Volume and snapshots, text: "zonal or regional; snapshots copied away"}

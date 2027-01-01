@@ -306,9 +306,9 @@ Decide where node packet handling runs.
 ## 15.4 Container Network Interfaces {#sec-cni}
 
 Kubernetes leaves pod networking to plugins. This section describes the container network interface
-and how plugins differ. Figure 15.4 shows the kubelet calling the CNI plugin for each new pod.
+and how plugins differ. Figure 15.4 shows the container runtime calling the CNI plugin when the kubelet asks it, through CRI, to create each pod sandbox.
 
-![Figure 15.4 — The kubelet asks the CNI plugin to wire each new pod into the network](../../assets/diagrams/rendered/ch15-cni.png){#fig-15-4 width="100%"}
+![Figure 15.4 — The runtime, asked by the kubelet to create a pod sandbox, calls the CNI plugin to wire the pod into the network](../../assets/diagrams/rendered/ch15-cni.png){#fig-15-4 width="100%"}
 
 ### 15.4.1 The Container Network Interface
 

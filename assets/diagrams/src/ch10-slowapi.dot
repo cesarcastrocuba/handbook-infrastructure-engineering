@@ -1,3 +1,3 @@
 digraph G {
- rankdir=TB; s [label="Symptoms: slow\nsyncs and commands"]; m [label="API latency by\nverb and resource"]; a [class="focal", label="Audit log:\nheavy lists from\none tool"]; f [label="Fairness rules:\nown low-priority level"]; w [label="Tool reconfigured\nto use watches"]; r [label="Review of new\ncontrollers"]; s -> m; m -> a; a -> f; a -> w; f -> r;
+ rankdir=TB; s [label="Symptoms: slow\nsyncs and commands"]; m [label="API latency by\nverb and resource"]; a [class="focal", label="Audit log:\nheavy lists from\none tool"]; f [label="Fairness rules:\nown low-priority level"]; z [class="titled", label="Tool scaled to zero\nlatency normal in 10 min"]; w [label="Tool reconfigured\nto use watches"]; r [label="Review of new\ncontrollers"]; s -> m; m -> a; a -> z; z -> f; z -> w; a -> r;
 }
