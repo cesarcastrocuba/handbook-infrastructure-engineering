@@ -1,0 +1,9 @@
+type: bands
+title: Layers of an image for a GPU workload
+alt: The host image carries the kernel GPU driver, the base image the user-space runtime, the framework layer the serving or batch framework, and the application image sits on top; model files come from the model registry at start and are cached on nodes, outside the image; the retailer used two framework images, one for serving and one for batch work.
+across: "Model files from the registry at start; cached on nodes"
+items:
+  - {label: Application image, text: "rebuilt like other images", highlight: true}
+  - {label: Framework layer, text: "two images: serving, batch"}
+  - {label: Base image, text: "user-space GPU runtime"}
+  - {label: Host image, text: "kernel GPU driver"}

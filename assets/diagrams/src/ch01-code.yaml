@@ -1,0 +1,8 @@
+type: cycle
+title: The working-as-code loop
+alt: A change in a branch gets a pull request with the plan attached and review by another engineer, merges to the protected main branch, is applied by the pipeline, the only writer to production from year 2, and drift and monitoring feed the next change.
+items:
+  - {label: Branch and pull request, text: "plan attached"}
+  - {label: Review, text: "by another engineer"}
+  - {label: Pipeline applies, text: "only writer to production from year 2", highlight: true}
+  - {label: Drift and monitoring, text: "back into code"}

@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; h [label="Host image with\nGPU driver"]; b [label="Base image\nwith CUDA or\nROCm runtime"]; f [label="Framework layer:\nPyTorch, serving\nengine"]; a [class="focal", label="Application\nimage"]; m [label="Model files from\nmodel registry\nat start"]; h -> b; b -> f; f -> a; m -> a [style=dashed];
-}
