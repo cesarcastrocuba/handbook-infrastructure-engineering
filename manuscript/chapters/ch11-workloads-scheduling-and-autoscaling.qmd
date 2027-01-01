@@ -461,13 +461,13 @@ Add delays and protect critical pods.
 **Example.** The retailer's shared clusters added nodes in about seven minutes from the scaling
 decision. Placeholder pods held about 10 % headroom in production, raised to 25 % for December.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Node autoscalers | [Cluster Autoscaler]{product=kubernetes-cluster-autoscaler}, [Karpenter]{product=karpenter} | Pool model, instance selection and consolidation |
 | Event-driven pod scaling | [KEDA]{product=keda} | Event sources supported and scaling to zero |
 | Vertical pod sizing | [Vertical Pod Autoscaler]{product=kubernetes-vertical-pod-autoscaler} | Modes and integration with horizontal scaling |
+
+: Market examples of node and pod autoscalers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -506,6 +506,8 @@ running normally.
 | 08:40–09:15 | Autoscaler reports missing metric; latency rises to 2.1 s | 24 |
 | 09:15 | Engineer switches autoscaler to CPU metric | 24 to 52 in 6 minutes |
 | 09:30 | Latency back below 800 ms | 52 |
+
+: Timeline of the sale morning
 
 **Decisions.** The incident review traced the freeze to two settings. The metrics adapter ran with
 one replica and no disruption budget. The autoscaler had only the custom metric, so when it failed

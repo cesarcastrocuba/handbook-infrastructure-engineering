@@ -104,12 +104,12 @@ correctness problem. Watch both.
 tainted and labelled by type, as the *Cloud and Network Architecture Handbook*, Chapter 8
 (Infrastructure for AI: Accelerators and Agent Sandboxes), describes.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Accelerator operators | [NVIDIA GPU Operator]{product=nvidia-gpu-operator} | Accelerators supported and components managed |
 | Batch queues for accelerators | [Kueue]{product=kueue} | Quotas, fair sharing and preemption |
+
+: Market examples of accelerator operators and batch queues (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -205,12 +205,12 @@ for everyone. Set limits from tests.
 *Enterprise Cloud Strategy Handbook*, Chapter 22 (AI and Accelerated Infrastructure Strategy),
 records the design. Self-hosted models were added to the same gateway in year 3.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Serving engines | [vLLM]{product=vllm}, [SGLang]{product=sglang} | Model support, performance features and APIs |
 | Serving platforms on Kubernetes | [KServe]{product=kserve}, [llm-d]{product=llm-d} | Routing, scaling and model management |
+
+: Market examples of model serving engines and platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -303,11 +303,11 @@ Incident procedures.
 **Example.** The retailer's store operations agent ran scripts in a microVM per session from year 3.
 The analysis agent ran in a sandboxed runtime on the AI cluster.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Sandboxed runtimes | [gVisor]{product=gvisor}, [Kata Containers]{product=kata-containers}, [Firecracker]{product=firecracker} | Isolation model, performance and integration |
+
+: Market examples of sandboxed runtimes for agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -523,6 +523,8 @@ still pulled them from the public hub.
 | Translation quality score (sampled review) | 4.3 of 5 | 4.2 of 5 |
 | Time for a new replica to serve | Not applicable | 25 min, then 3 min after caching |
 | Requests sent to fallback | Not applicable | About 2 % |
+
+: Catalogue model and self-hosted model compared
 
 **Decisions.** The team kept the catalogue model as fallback through the gateway. It scaled serving
 on queue length and ran large batches at night on spot capacity with checkpoints.

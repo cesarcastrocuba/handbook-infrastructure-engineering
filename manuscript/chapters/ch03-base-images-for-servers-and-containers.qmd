@@ -103,12 +103,12 @@ runtime stage keeps only what runs.
 **Example.** In year 1, the retailer found 41 different container base images in its registries.
 Many came from public registries without owners. The target was six owned base images.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Hardened and minimal container images | [Chainguard Containers]{product=chainguard-containers}, [Docker Hardened Images]{product=docker-hardened-images}, [Red Hat Hardened Images]{product=red-hat-hardened-images} | Coverage, rebuild speed, licence and support |
 | Open-source minimal images | [Distroless]{product=distroless}, [Wolfi]{product=wolfi} | Languages covered, build tooling and support |
+
+: Market examples of hardened and minimal container images (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -208,11 +208,11 @@ and edge devices gives results quickly.
 Updates went to an inactive slot and rolled back automatically if the store node failed its health
 check.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Container-optimized and image-based hosts | [Bottlerocket]{product=bottlerocket}, [Fedora CoreOS]{product=fedora-coreos}, [Flatcar Container Linux]{product=flatcar-container-linux}, [Talos Linux]{product=talos-linux} | Management model, update method and support |
+
+: Market examples of container-optimized and image-based hosts (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -405,13 +405,13 @@ limit or remove images. Mirrors keep the estate independent.
 pipelines. Bills of materials let the security team list affected images within an hour when a
 critical library flaw appeared.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Image build tools | [BuildKit]{product=buildkit}, [Buildah]{product=buildah}, [Packer]{product=packer} | Targets (containers, machine images), rootless builds |
 | Image scanners and SBOM tools | [Grype]{product=grype}, [Syft]{product=syft}, [Trivy]{product=trivy} | Data sources, formats and coverage |
 | Container registries | [Amazon ECR]{product=amazon-ecr}, [Azure Container Registry]{product=azure-container-registry}, [Google Artifact Registry]{product=google-artifact-registry}, [Harbor]{product=harbor} | Replication, signatures and scanning |
+
+: Market examples of image build, scanning and registry tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -545,6 +545,8 @@ them.
 | Node.js runtime | Web front ends | Distroless |
 | .NET runtime | Store back-office services | Slim |
 | GPU framework | AI serving and batch | Framework image |
+
+: The retailer's container base images
 
 **Decisions.** Clusters admitted only signed images from the internal registry, at first in audit
 mode for two months. Running image age became a team measure, with 14 days as the limit in

@@ -375,13 +375,13 @@ tokens expire before most leaks are found.
 **Example.** The retailer's engineers used the provider command line through single sign-on profiles
 from year 1. Read-only roles were the default; write roles required elevation for one hour.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud command lines | [AWS CLI]{product=aws-cli}, [Azure CLI]{product=azure-cli}, [Google Cloud CLI]{product=google-cloud-cli}, [OCI CLI]{product=oci-cli} | Services covered, output and query syntax |
 | Resource query services | [AWS Config]{product=aws-config}, [Azure Resource Graph]{product=azure-resource-graph}, [Google Cloud Asset Inventory]{product=google-cloud-asset-inventory} | Query language, history and coverage |
 | Linux distributions for servers | [Debian]{product=debian}, [Red Hat Enterprise Linux]{product=rhel}, [SUSE Linux Enterprise Server]{product=sles}, [Ubuntu]{product=ubuntu} | Support periods, certification and subscription |
+
+: Market examples of command lines, resource queries and server distributions (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -481,12 +481,12 @@ twice a year.
 2,300 public keys in authorized key files on Linux servers. About 310 belonged to former staff or
 contractors.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Provider managed sessions | [AWS Systems Manager Session Manager]{product=aws-systems-manager-session-manager}, [Azure Bastion]{product=azure-bastion}, [Google Cloud Identity-Aware Proxy]{product=google-cloud-iap} | Supported systems, recording and port forwarding |
 | Access platforms across estates | [HashiCorp Boundary]{product=hashicorp-boundary}, [Teleport]{product=teleport} | Protocols, certificate handling and licence |
+
+: Market examples of managed session and access platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -525,6 +525,8 @@ gateway.
 | Data centre | About 830 Linux and about 360 Windows | SSH certificates, 8-hour lifetime; gateway for Windows | From management network only |
 | Stores | 260 | SSH certificates through the store management service | From management network only |
 | Colocation | About 40 in year 1, in a cluster sized for 140 | SSH certificates | From management network only |
+
+: The retailer's server access methods after the change
 
 **Decisions.** Authorized key files were emptied by configuration management after each server group
 moved. Sessions were recorded and kept for one year. Break-glass access used the provider's serial

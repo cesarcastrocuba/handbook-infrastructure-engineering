@@ -298,14 +298,14 @@ repository keeps them and shows which deserve to become real tools.
 **Example.** In year 2, the retailer gave every infrastructure repository a development container.
 Setup time for a new engineer fell from about eight days to one day.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure code tools | [OpenTofu]{product=opentofu}, [Pulumi]{product=pulumi}, [Terraform]{product=terraform} | Licence, languages and state handling |
 | Configuration management | [Ansible]{product=ansible}, [Chef]{product=chef}, [Puppet]{product=puppet}, [Salt]{product=salt} | Agent or agentless model and language |
 | Development containers | [Coder]{product=coder}, [Dev Containers]{product=dev-containers}, [GitHub Codespaces]{product=github-codespaces} | Local or hosted, editor support |
 | Kubernetes clients and tools | [k9s]{product=k9s}, [kubectl]{product=kubectl}, [Lens]{product=lens} | Interface, licence and plugins |
+
+: Market examples of infrastructure engineering tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -543,6 +543,8 @@ service levels. Engineers measured toil for two weeks before choosing automation
 | Store and edge | 10 | Store servers and edge clusters | Store server patching |
 | Observability and tooling | 6 | Pipelines, monitoring, diagnostics | Certificate renewals |
 | Server operations | 6 | Data centre servers until exit | Patching and restores |
+
+: The retailer's infrastructure teams in year 1
 
 **Decisions.** Production changes went only through pipelines from year 2. Every repository received
 a development container. Toil was capped at half of each engineer's time. The first automation

@@ -198,13 +198,13 @@ anyone with write access.
 dedicated clusters. Store edge clusters received configuration through a fleet tool from the same
 repositories.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Cluster GitOps agents | [Argo CD]{product=argo-cd}, [Flux]{product=flux} | Interface, multi-cluster model and extensions |
 | Infrastructure code run controllers | [Atlantis]{product=atlantis}, [HCP Terraform]{product=hcp-terraform}, [Spacelift]{product=spacelift} | Hosting, policies, supported tools and licence |
 | Fleet distribution | Rancher [Fleet]{product=rancher-fleet}, [Open Cluster Management]{product=open-cluster-management} | Scale, targeting and edge support |
+
+: Market examples of GitOps agents and run controllers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -514,6 +514,8 @@ first, then two or three each month. The bootstrap became a pipeline stored in t
 | 3 | 16 | 5 hours | 4 | Secrets bootstrap from the vault |
 | 4 | 17 | 3 hours | 2 | Node pools pre-sized for restore |
 | 5 | 18 | 2 hours | 0 | None |
+
+: The retailer's rebuild drills
 
 **Decisions.** The rebuild used only code, images and backups from the vault. Test data came from a
 masked copy refreshed weekly. The rebuild ran on the first Monday of each month and its duration was

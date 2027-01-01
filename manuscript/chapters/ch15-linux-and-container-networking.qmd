@@ -379,11 +379,11 @@ any upgrade.
 The *Cloud and Network Architecture Handbook*, Chapter 10 (Virtual and Data Centre Network Design),
 records why.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Network plugins | [Cilium]{product=cilium}, [Calico]{product=calico}, [Antrea]{product=antrea}, [Flannel]{product=flannel} | Data plane, policy model, encryption and observability |
+
+: Market examples of network plugins (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -512,6 +512,8 @@ plugin's migration mode to run both plugins side by side.
 | Netfilter rules per node | About 31,000 | About 600 (host firewall) |
 | Flow visibility | None | All pods, with verdicts |
 | Network plugin and kube-proxy components | 2 | 1 |
+
+: The retailer's network plugin change before and after
 
 **Decisions.** The team kept the host firewall in nftables and moved pod traffic to eBPF. It
 migrated the second region first, then the primary region, one node pool per night.

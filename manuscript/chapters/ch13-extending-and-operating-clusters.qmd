@@ -194,11 +194,11 @@ Set deletion policies before production use.
 **Example.** The retailer kept cloud databases and networks in infrastructure code pipelines. In
 year 3 it allowed one controller for queues and buckets in development accounts only.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud resources from Kubernetes | [Crossplane]{product=crossplane}, [AWS Controllers for Kubernetes]{product=aws-controllers-for-kubernetes}, [Azure Service Operator]{product=azure-service-operator}, [Config Connector]{product=config-connector} | Providers covered, composition and maturity |
+
+: Market examples of tools that manage cloud resources from Kubernetes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -294,12 +294,12 @@ upgrade.
 **Example.** The retailer's standard set for regional clusters had 16 add-ons in year 2, pinned in
 one Git folder per cluster version. Store clusters ran a reduced set of 7.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Certificates and DNS | [cert-manager]{product=cert-manager}, [ExternalDNS]{product=externaldns} | Issuers and DNS providers supported |
 | Secrets from external stores | [External Secrets Operator]{product=external-secrets-operator}, [Secrets Store CSI Driver]{product=secrets-store-csi-driver} | Sync or mount, stores supported |
+
+: Market examples of certificate, DNS and secret add-ons (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -481,12 +481,12 @@ in the 12 largest stores. One fleet tool applied the same repository to them in
 store rings: the lab, the 12 pilot stores, then waves by country. The *Enterprise Cloud Strategy
 Handbook*, Chapter 8 (Edge, Stores and Workplace Infrastructure), uses the same rings.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Fleet management | Rancher [Fleet]{product=rancher-fleet}, [Open Cluster Management]{product=open-cluster-management}, [Azure Kubernetes Fleet Manager]{product=azure-kubernetes-fleet-manager} | Scope, targeting and edge support |
 | Lightweight distributions | [K3s]{product=k3s} | Footprint and packaging |
+
+: Market examples of fleet management and lightweight distributions (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -525,6 +525,8 @@ waves by country, starting with the two smallest.
 | 2 Production, second region, and data | 2 | Week 4 | Healthy after 48 h |
 | 3 Production, primary region, and AI | 2 | Week 5 | Healthy after 48 h |
 | 4 Stores, five waves | 220 | Weeks 6–10 | 3 stores failed; recovered by rebuild |
+
+: The retailer's upgrade rings
 
 **Decisions.** Ring 1 found six services with one replica or strict disruption budgets. Their teams
 fixed them before production. In the stores, the team kept the previous node image on each device so

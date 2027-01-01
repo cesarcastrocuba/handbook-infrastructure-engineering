@@ -202,12 +202,12 @@ backup, monitoring and automation, take most of the effort.
 hyperconverged cluster with a different hypervisor. The move, planned for month 4, happened in month
 7 after the backup tool was replaced.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Virtual machine platforms | [Microsoft Hyper-V]{product=microsoft-hyper-v}, [Nutanix AHV]{product=nutanix-ahv}, [Proxmox Virtual Environment]{product=proxmox-ve}, [VMware vSphere]{product=vmware-vsphere}, [XCP-ng]{product=xcp-ng} | Licence model, storage and ecosystem |
 | Virtual machines on Kubernetes | [KubeVirt]{product=kubevirt}, [Red Hat OpenShift Virtualization]{product=openshift-virtualization} | Integration with clusters, migration tools and support |
+
+: Market examples of virtual machine platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -306,12 +306,12 @@ usually fit better on ordinary nodes.
 **Example.** The retailer's AI platform used a sandboxed container runtime for its analysis agent
 from year 2. The store operations agent pilot in year 3 ran scripts in a microVM per session.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | MicroVM monitors | [Cloud Hypervisor]{product=cloud-hypervisor}, [Firecracker]{product=firecracker} | Device support, snapshots and ecosystem |
 | Sandboxed container runtimes | [gVisor]{product=gvisor}, [Kata Containers]{product=kata-containers} | Isolation method, compatibility and performance |
+
+: Market examples of microVM monitors and sandboxed runtimes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -414,12 +414,12 @@ requests. The agents needed to run builds and tests on internal code with intern
 The *AI Software Engineering Handbook*, Chapter 19 (The Developer Platform for Agents) ({AIE:19}),
 describes the platform.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Managed code sandboxes | [Daytona]{product=daytona}, [E2B]{product=e2b}, [Modal Sandboxes]{product=modal-sandboxes} | Isolation method, start time, regions and pricing |
 | Local and developer sandboxes | [Docker Sandboxes]{product=docker-sandboxes} | Scope (laptop or server), isolation and agent support |
+
+: Market examples of code sandboxes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -551,6 +551,8 @@ database service.
 | Network | Default deny; proxy allow list of three internal services |
 | Identity | Token scoped to one repository, valid for the task only |
 | Capacity | Up to 150 concurrent sandboxes on six hosts |
+
+: Controls of the retailer's agent sandbox
 
 **Decisions.** Results and logs went to object storage before destruction. Hosts ran only the
 sandbox service, in their own account. Every sandbox connection was logged. The agent could only

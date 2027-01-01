@@ -369,13 +369,13 @@ from the source of truth.
 **Example.** The retailer's debug image, described in Chapter 15, carried the command-line tools
 named here. Store routers could run captures remotely through the SD-WAN controller.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Packet tools | [tcpdump]{product=tcpdump}, [Wireshark]{product=wireshark} | Interface and analysis depth |
 | Path and throughput tools | [mtr]{product=mtr}, [iperf3]{product=iperf3} | Measurements and protocols |
 | Network monitoring platforms | [Zabbix]{product=zabbix}, [LibreNMS]{product=librenms}, [Prometheus]{product=prometheus} | Collection model, discovery and scale |
+
+: Market examples of network diagnosis and monitoring tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -501,6 +501,8 @@ one store, weekdays, 12:00 to 12:20. Link metrics at one-minute resolution showe
 | 12:02 | 100 % | Camera system upload, about 180 Mbit/s | 6 % |
 | 12:18 | 100 % | Camera system upload | 4 % |
 | 12:24 | 40 % | Normal mix | 0 % |
+
+: Timeline of the payment loss at noon
 
 **Decisions.** A new camera system, installed by the facilities team in month 28, uploaded
 recordings to its cloud service at noon. The store's quality-of-service policy classified payment

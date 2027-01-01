@@ -106,11 +106,11 @@ down; people benefit too.
 service, as Chapter 4 described. Infrastructure repositories gained agent instruction files in year
 3.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Coding agents | [Claude Code]{product=claude-code}, [GitHub Copilot coding agent]{product=github-copilot-coding-agent}, [OpenAI Codex]{product=openai-codex}, [Gemini CLI]{product=gemini-cli} | Where they run, models and integrations |
+
+: Market examples of coding agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -288,11 +288,11 @@ tool server.
 **Example.** In year 3 the retailer approved three tool servers for agents: one for module and plan
 lookup, one for read-only cloud inventory and one for read-only cluster state.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure tool servers | [Terraform MCP Server]{product=terraform-mcp-server}, [AWS MCP Servers]{product=aws-mcp-servers}, [Azure MCP Server]{product=azure-mcp-server} | Scope, write operations and authentication |
+
+: Market examples of infrastructure tool servers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -503,6 +503,8 @@ second reviewer.
 | Blocked by agent-specific policies | 23 |
 | Incidents caused by agent changes | 1 (no data loss) |
 | Age of oldest pending provider upgrade | From 14 weeks to 2 weeks |
+
+: The agent's first six months in numbers
 
 **Decisions.** The team kept agents away from network exposure and identity changes. It added a
 policy forbidding changes to deletion protection after the incident below.

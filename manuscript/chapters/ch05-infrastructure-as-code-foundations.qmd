@@ -291,13 +291,13 @@ with documented exceptions keeps the estate coherent.
 **Example.** The retailer chose one multi-provider declarative tool as its default in year 1.
 Provider-native templates remained for two older accounts until they were rebuilt.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Multi-provider tools | [OpenTofu]{product=opentofu}, [Pulumi]{product=pulumi}, [Terraform]{product=terraform} | Language, licence and state handling |
 | Provider-native tools | [AWS CloudFormation]{product=aws-cloudformation}, [AWS CDK]{product=aws-cdk}, [Azure Bicep]{product=azure-bicep} | Provider covered, language and features |
 | Kubernetes-based control planes | [Crossplane]{product=crossplane} | Provider coverage and composition model |
+
+: Market examples of infrastructure code tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -516,6 +516,8 @@ was cleaned before merging, and a plan with no changes was the acceptance test.
 | Production solutions | 12 | About 3,400 | Import for data stores, rebuild for compute | 14 |
 | Non-production | 14 | About 2,600 | Rebuild from modules | 8 |
 | Sandbox and legacy | 2 | About 300 | Delete or document | 2 |
+
+: Batches of the retailer's move from click operations to code
 
 **Decisions.** After each batch, console write access was removed for that account. Nightly plans
 reported drift to owners. Emergency console changes required a follow-up pull request within two

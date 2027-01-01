@@ -102,11 +102,11 @@ only with the skills to operate it.
 fast and regional replicated. The *Cloud and Network Architecture Handbook*, Chapter 7 (Storage and
 Stateful Workloads), describes them.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Software-defined storage for clusters | [Rook]{product=rook}, [Longhorn]{product=longhorn}, [OpenEBS]{product=openebs}, [Portworx]{product=portworx} | Architecture, replication and support |
+
+: Market examples of software-defined storage for clusters (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -206,11 +206,11 @@ broker with three replicas. Product search never ran in them: it used 12 virtual
 month 20, then a managed search service. Its index was rebuilt in recovery, as
 Chapters 3 and 16 of the *Cloud and Network Architecture Handbook* record.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Database operators | [CloudNativePG]{product=cloudnativepg}, [Percona Operators]{product=percona-operators} | Engines supported, backup methods and licences |
+
+: Market examples of database operators (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -309,11 +309,11 @@ on every failure.
 **Example.** From year 2, the retailer's backup tool copied cluster objects and volume snapshots
 daily to the backup vault in a separate cloud organization. Copies were immutable for 35 days.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Kubernetes backup and restore | [Velero]{product=velero}, [Veeam Kasten]{product=veeam-kasten} | Scope, policies, integrations and licences |
+
+: Market examples of Kubernetes backup and restore tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -530,6 +530,8 @@ ran each service's checks.
 | Volumes and objects restored | 1 h 30 min | 3 h 20 min | 1 h 15 min |
 | Checks and fixes | 30 min | 1 h 05 min | 25 min |
 | Total | 3 h | 7 h 10 min | 2 h 40 min |
+
+: Steps of the retailer's regional restore drills
 
 **Decisions.** The first drill took 7 h 10 min. Three gaps explained most of it. Secrets in two
 namespaces were encrypted with a key held only in the primary region. Snapshots from the zonal fast

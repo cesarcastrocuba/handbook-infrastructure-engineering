@@ -502,6 +502,8 @@ ICMP messages came back to the sender.
 | Path MTU | About 1,430 bytes | About 1,400 bytes |
 | Store tunnel MSS setting | 1,390 bytes | 1,390 bytes (too large) |
 
+: The two store paths that the MTU fault involved
+
 **Decisions.** The store tunnels clamped TCP to a segment size that fit the fibre path but not the
 backup path. The hub firewall dropped ICMP "fragmentation needed" messages under a policy from year
 0. Neither the hub tunnel gateway nor the servers behind it lowered their path MTU. Senders never

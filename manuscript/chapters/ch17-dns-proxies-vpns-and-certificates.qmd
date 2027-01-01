@@ -101,12 +101,12 @@ public records.
 created per environment by pipeline, as the *Cloud and Network Architecture Handbook*, Chapter 13
 (DNS, CDN and Edge Delivery), describes.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | DNS servers | [BIND 9]{product=bind9}, [CoreDNS]{product=coredns}, [Unbound]{product=unbound}, [PowerDNS]{product=powerdns} | Roles, features and extension model |
 | Cloud DNS | [Amazon Route 53]{product=amazon-route-53}, [Azure DNS]{product=azure-dns}, Google [Cloud DNS]{product=google-cloud-dns} | Routing policies and hybrid resolution |
+
+: Market examples of DNS servers and cloud DNS (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -200,11 +200,11 @@ headers only from known proxies.
 **Example.** The retailer's shared clusters moved from an ingress controller to the Gateway API in
 year 2. The platform team owned the gateways; eight service teams owned their routes.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Reverse proxies and load balancers | [Envoy]{product=envoy}, [HAProxy]{product=haproxy}, [NGINX]{product=nginx}, [Traefik Proxy]{product=traefik} | Configuration model, dynamic updates and features |
+
+: Market examples of reverse proxies and load balancers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -299,11 +299,11 @@ with brokered, recorded access, as Chapter 2 describes.
 network hubs. By month 24 the hubs sat in two colocation sites. VPN tunnels to the cloud backed up
 the interconnects.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | VPN software | [strongSwan]{product=strongswan}, [WireGuard]{product=wireguard} | Protocol, configuration and platform support |
+
+: Market examples of VPN software (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -400,11 +400,11 @@ Probe what clients actually see.
 One delayed the first regional failover test, as the *Enterprise Cloud Strategy Handbook*, Chapter
 19 (Infrastructure Resilience Strategy), records.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Certificate automation | [cert-manager]{product=cert-manager}, [Certbot]{product=certbot} | Platform, issuers and integrations |
+
+: Market examples of certificate automation tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -502,11 +502,11 @@ hardware.
 authorities per environment. Internal certificates lasted 90 days, and the mesh issued its own
 workload certificates for 24 hours.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Internal certificate authorities | [step-ca]{product=step-ca}, [HashiCorp Vault]{product=hashicorp-vault}, [OpenBao]{product=openbao} | Protocols, integrations and licences |
+
+: Market examples of internal certificate authorities (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -545,6 +545,8 @@ automation were listed for replacement.
 | Renewed by hand | About 35 % | About 4 % (appliances) |
 | Average lifetime, internal | About 1 year | 90 days |
 | Expiry incidents in the past year | 2 | 0 |
+
+: The retailer's certificates in month 14 and month 30
 
 **Decisions.** Each certificate received an owner in the inventory. Expiry probes ran from both EU
 regions. Renewal tests included a reload check for every proxy type.

@@ -103,12 +103,12 @@ truth. Use it at build time there, not at run time.
 against about 830 Linux servers in the data centre. Weekly runs failed on about 4 % of servers,
 often unnoticed for weeks.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Configuration management | [Ansible]{product=ansible}, [Chef]{product=chef}, [Puppet]{product=puppet}, [Salt]{product=salt} | Agent model, language and scale |
 | First-boot configuration | [cloud-init]{product=cloud-init} | Platforms and data sources supported |
+
+: Market examples of configuration management and first-boot tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -299,12 +299,12 @@ of images grows again.
 colocation hypervisor and the store image repository. Images moved from test to production channels
 after one week without problems.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Machine image builders | [AWS EC2 Image Builder]{product=aws-ec2-image-builder}, [Azure VM Image Builder]{product=azure-vm-image-builder}, [Packer]{product=packer} | Platforms targeted, definition format and licence |
 | Bootable container tooling | [bootc]{product=bootc} | Distributions supported and update model |
+
+: Market examples of machine image builders (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -524,6 +524,8 @@ image builder.
 | Windows Server golden image | Builder | Builder in the same pipeline | Weekly |
 | Store edge image | Supplier tool | Bootable container | Weekly |
 | Container bases (6) | Separate pipeline | Same pipeline | Weekly |
+
+: The retailer's image methods in year 1 and year 2
 
 **Decisions.** Images moved through test, candidate and production channels. Boot tests ran on the
 cloud, the colocation hypervisor and a store test node before promotion. Package repositories were

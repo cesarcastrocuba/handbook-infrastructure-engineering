@@ -104,12 +104,12 @@ Require a reason and an expiry for each.
 every infrastructure pull request. The scanner's first run on existing code reported about 2,400
 findings.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure linters | [TFLint]{product=tflint} | Providers covered and rule sets |
 | Infrastructure security scanners | [Checkov]{product=checkov}, [KICS]{product=kics}, [Trivy]{product=trivy} | Languages covered, rule sets and custom rules |
+
+: Market examples of infrastructure linters and security scanners (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -206,13 +206,13 @@ shadow it, then enforce it.
 **Example.** By year 2 the retailer ran about 90 plan policies in its pipelines. It also had 21
 organization policies and about 30 cluster admission policies.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | General policy engines | [Conftest]{product=conftest}, [Open Policy Agent]{product=open-policy-agent} | Language, inputs supported and integrations |
 | Kubernetes admission policies | [Kyverno]{product=kyverno}, [OPA Gatekeeper]{product=opa-gatekeeper} | Policy language, mutation and reports |
 | Cloud governance rules | [AWS Config]{product=aws-config}, [Azure Policy]{product=azure-policy}, [Cloud Custodian]{product=cloud-custodian} | Providers covered and remediation |
+
+: Market examples of policy engines and governance rules (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -401,11 +401,11 @@ teach teams to ignore failures.
 **Example.** The retailer's foundation modules ran integration tests in a test account on every pull
 request. Full suites ran nightly and cost about EUR 900 a month.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure test frameworks | [Terratest]{product=terratest}; test commands of [OpenTofu]{product=opentofu} and [Terraform]{product=terraform} | Language, real or mocked resources, and licence |
+
+: Market examples of infrastructure test frameworks (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -532,6 +532,8 @@ any public bucket every hour.
 | Organization policy | Block public access outside the public content unit | Audit | Deny |
 | Detective rule | Report public buckets hourly | Report | Report and page |
 | Exception | Public content unit with reviewed buckets | Listed | Listed, reviewed quarterly |
+
+: The retailer's guardrail layers against public buckets
 
 **Decisions.** Product images moved to a bucket in the public content unit behind the content
 delivery network. The two export buckets were made private and their contents reviewed by the

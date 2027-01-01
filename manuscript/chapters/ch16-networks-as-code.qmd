@@ -194,11 +194,11 @@ makes installation a matter of plugging in.
 service provider. From year 2 the retailer drove the controller's API from its own repository. The
 *Enterprise Cloud Strategy Handbook*, Chapter 11 (Wide-Area Networking), describes the service.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Device automation | [Ansible]{product=ansible}, [Nornir]{product=nornir}, [NAPALM]{product=napalm} | Style, language and device support |
+
+: Market examples of device automation tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -293,11 +293,11 @@ device. By the end of year 2, 98 % of store devices matched their recorded inten
 Cloud Strategy Handbook*, Chapter 13 (Addressing, Naming and Network Standards), describes the
 programme.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Network source of truth | [NetBox]{product=netbox}, [Nautobot]{product=nautobot} | Data model, plugins and automation features |
+
+: Market examples of network sources of truth (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -483,12 +483,12 @@ behaviour, not just success messages.
 **Example.** From year 2 the retailer's network pipeline rendered configurations, ran model analysis
 and tested store templates in a virtual lab. Store changes went out in waves.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Network model analysis | [Batfish]{product=batfish} | Vendors parsed and questions supported |
 | Virtual network labs | [Containerlab]{product=containerlab} | Device images and topologies supported |
+
+: Market examples of network model analysis and virtual labs (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -526,6 +526,8 @@ controller API in waves.
 | Changes needing a second attempt | About 8 % | About 2 % |
 | Changes per month | About 60 (month 14) | About 90 |
 | Stores matching intended configuration | Not measured | About 99 % |
+
+: Store network changes in year 1 and year 3
 
 **Decisions.** The provider kept operating the platform and its controller. The retailer owned
 intent, templates and the pipeline. Changes in the controller's interface raised alerts and had to

@@ -195,12 +195,12 @@ and the library loses its purpose.
 **Example.** By year 3 about 70 of the retailer's 600 modules were used by more than five teams.
 Each of those had an owner, tests and automated update requests.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Module wrappers and orchestration | [Terragrunt]{product=terragrunt}, [Terramate]{product=terramate} | Stack orchestration, code generation and licence |
 | Module documentation | [terraform-docs]{product=terraform-docs} | Output formats and supported tools |
+
+: Market examples of module orchestration and documentation tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -383,12 +383,12 @@ store, where supported. Encryption of state. Access to state limited to pipeline
 **Example.** In year 1 the retailer's secret scan found 46 credentials in infrastructure
 repositories. All were rotated within a week; 31 were replaced by references to the secrets manager.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Secrets managers | [AWS Secrets Manager]{product=aws-secrets-manager}, [Azure Key Vault]{product=azure-key-vault}, Google Cloud [Secret Manager]{product=google-secret-manager}, [HashiCorp Vault]{product=hashicorp-vault}, [OpenBao]{product=openbao} | Scope, rotation features and licence |
 | Encrypted files and secret scanning | [Gitleaks]{product=gitleaks}, [SOPS]{product=sops}, [TruffleHog]{product=trufflehog} | Encryption backends, detectors and licence |
+
+: Market examples of secrets managers and secret scanning (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -486,12 +486,12 @@ like production releases.
 **Example.** The retailer's landing zone code held 21 preventive policies in year 1, applied to
 units for production, non-production, sandbox, payment-related and shared accounts.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Landing zone accelerators | [AWS Control Tower]{product=aws-control-tower}, [Azure Landing Zones]{product=azure-landing-zones}, [Google Cloud Foundation Fabric]{product=google-cloud-foundation-fabric}, [OCI Landing Zones]{product=oci-landing-zones} | Provider covered, tooling and customization |
 | Account vending tools | [AWS Control Tower Account Factory for Terraform]{product=aws-account-factory-for-terraform} | Request model and tool support |
+
+: Market examples of landing zone accelerators and account vending tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -530,6 +530,8 @@ foundation team triggered the pipeline.
 | Data class | Personal data | Allowed regions, logging level |
 | Network | Spoke, /23 | Address allocation and hub attachment |
 | Budget | EUR 4,000 a month | Budget alerts |
+
+: Fields of the retailer's account request
 
 **Decisions.** The pipeline created the account, applied the baseline, allocated addresses from the
 address management system and attached the network. It registered the account in the inventory and

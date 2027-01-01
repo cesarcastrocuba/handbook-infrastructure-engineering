@@ -285,11 +285,11 @@ missing data.
 Network Architecture Handbook*, Chapter 17 (Performance, Capacity and Observability), records it.
 The collector configuration lived in the fleet repository.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Telemetry collectors | [OpenTelemetry Collector]{product=opentelemetry-collector}, [Fluent Bit]{product=fluent-bit}, [Vector]{product=vector} | Signals, processing and footprint |
+
+: Market examples of telemetry collectors (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -382,13 +382,13 @@ accept them.
 and trace platform in year 2. Collectors fed both, so a later change of log platform needed no
 change on nodes.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Open-source stores | [Prometheus]{product=prometheus}, [Grafana Loki]{product=grafana-loki}, [Jaeger]{product=jaeger} | Signal, scale and query model |
 | Commercial platforms | [Datadog]{product=datadog}, [Dynatrace]{product=dynatrace}, [Grafana Cloud]{product=grafana-cloud} | Scope, pricing and automation |
 | Cloud provider services | [Amazon CloudWatch]{product=amazon-cloudwatch}, [Azure Monitor]{product=azure-monitor}, [Google Cloud Observability]{product=google-cloud-observability} | Integration and cost model |
+
+: Market examples of telemetry stores and platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -484,11 +484,11 @@ metrics, logs, events and the change timeline. It had no rights to change anythi
 gained six approved actions in production through an actions service. The *Cloud and Network
 Architecture Handbook*, Chapter 19 (Identity, Access and Security by Design), describes them.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | AI cluster diagnosis | [K8sGPT]{product=k8sgpt}, [HolmesGPT]{product=holmesgpt} | Data sources, models and integrations |
+
+: Market examples of AI cluster diagnosis tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -527,6 +527,8 @@ suggested raising pod memory limits.
 | 1 h | Only nodes on the new node image fail; old-image nodes stable | Comparison by image label |
 | 2 h | Kernel logs show memory held by a kernel module of the security agent | Kernel journal via collectors |
 | 3 h | Agent version changed in the new image; known issue with the new kernel | Change timeline, vendor notes |
+
+: The steps of the node reboot diagnosis
 
 **Decisions.** The engineer compared failing and stable nodes rather than following the first
 suggestion. Every failing node ran the new node image with a new kernel and a new security agent

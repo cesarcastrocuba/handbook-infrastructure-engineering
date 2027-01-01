@@ -189,11 +189,11 @@ is clear.
 **Example.** The retailer recorded its infrastructure tool choice as a decision in year 1. It
 reviewed the choice yearly, including licence terms and the health of alternatives.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure code tools | [Terraform]{product=terraform}, [OpenTofu]{product=opentofu}, [Pulumi]{product=pulumi} | Language, licence and governance |
+
+: Market examples of infrastructure code tools for upgrades (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -288,11 +288,11 @@ estate.
 year 1, and weekly for every dependency from year 2.
 Provider upgrades went to non-production stacks first and to production a week later.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Dependency update automation | [Renovate]{product=renovate}, [Dependabot]{product=dependabot} | Ecosystems supported, grouping and hosting |
+
+: Market examples of dependency update automation (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -469,11 +469,11 @@ items chosen. Results reported. Follow-up in the next review.
 **Example.** The retailer's platform team reviewed infrastructure code health quarterly from year 2.
 Drift fell from about 6 % of stacks a week to about 2 % by year 3, as Chapter 5 records.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure code linting and documentation | [TFLint]{product=tflint}, [terraform-docs]{product=terraform-docs} | Rules, plugins and output |
+
+: Market examples of infrastructure code linting and documentation tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -513,6 +513,8 @@ non-production, then production, by owner.
 | Applies paused | None planned; 1 team blocked for half a day |
 | Deprecated arguments removed | About 2,300 |
 | Old tool versions left in runners | 0 after week 14 |
+
+: The retailer's upgrade of its infrastructure code in numbers
 
 **Decisions.** The team made runner images the only place where the tool ran for applies. Root
 modules declared the exact allowed versions. Upgrading a stack was a pull request with a plan
