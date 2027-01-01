@@ -29,7 +29,7 @@ models, labs and policies before they reach production, and rolled out in waves.
 ## 16.1 Cloud Networks in Code {#sec-cloud-networks-code}
 
 Cloud networks are created through APIs. This section describes how they are kept in infrastructure
-code.
+code. Figure 16.1 illustrates this section.
 
 ![Figure 16.1 — Network modules in layers: shared hubs by the network team, spokes through the account vending pipeline](../../assets/diagrams/rendered/ch16-cloudnet.png){#fig-16-1 width="100%"}
 
@@ -120,7 +120,7 @@ Decide who changes cloud network rules.
 ## 16.2 Automating Network Devices {#sec-device-automation}
 
 Data centre, campus and store devices still need configuration. This section describes how they are
-automated.
+automated. Figure 16.2 illustrates this section.
 
 ![Figure 16.2 — Device automation: data and templates produce configurations, which are applied through APIs and checked](../../assets/diagrams/rendered/ch16-devauto.png){#fig-16-2 width="100%"}
 
@@ -222,6 +222,7 @@ Decide how store and branch devices are configured.
 ## 16.3 Network Source of Truth {#sec-source-of-truth}
 
 Automation needs data about what the network should be. This section describes the source of truth.
+Figure 16.3 illustrates this section.
 
 ![Figure 16.3 — The source of truth feeds automation, documentation and checks](../../assets/diagrams/rendered/ch16-sot.png){#fig-16-3 width="100%"}
 
@@ -321,7 +322,7 @@ Decide how changes to the source of truth are made.
 ## 16.4 Model-Driven Telemetry and Configuration {#sec-model-driven}
 
 Modern devices expose structured interfaces. This section describes data models, protocols and
-streaming telemetry.
+streaming telemetry. Figure 16.4 illustrates this section.
 
 ![Figure 16.4 — Model-driven management: data models define structure; protocols carry configuration and streamed telemetry](../../assets/diagrams/rendered/ch16-yang.png){#fig-16-4 width="100%"}
 
@@ -412,7 +413,7 @@ Decide how device state is collected.
 ## 16.5 Testing Network Changes {#sec-testing-network-changes}
 
 Network changes are tested like other code. This section describes models, labs and rollout in
-waves.
+waves. Figure 16.5 illustrates this section.
 
 ![Figure 16.5 — Testing a network change: data checks, model analysis, lab and waves](../../assets/diagrams/rendered/ch16-nettest.png){#fig-16-5 width="100%"}
 
@@ -531,7 +532,7 @@ controller API in waves.
 
 **Decisions.** The provider kept operating the platform and its controller. The retailer owned
 intent, templates and the pipeline. Changes in the controller's interface raised alerts and had to
-be written back within two days.
+be written back within two days. Figure 16.6 illustrates the example.
 
 ![Figure 16.6 — Store change flow after the move; dashed: the wave check that stopped a bad template](../../assets/diagrams/rendered/ch16-storepr.png){#fig-16-6 width="100%"}
 

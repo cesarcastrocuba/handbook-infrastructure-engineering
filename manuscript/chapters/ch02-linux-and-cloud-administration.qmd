@@ -29,7 +29,7 @@ credentials and recorded sessions, never through shared keys.
 ## 2.1 Linux for Infrastructure Engineers {#sec-linux}
 
 Linux underlies servers, containers, Kubernetes nodes and many network devices. This section
-describes the foundations engineers rely on.
+describes the foundations engineers rely on. Figure 2.1 illustrates this section.
 
 ![Figure 2.1 — Layers of a Linux system that engineers work with, from hardware to services](../../assets/diagrams/rendered/ch02-linux.png){#fig-2-1 width="100%"}
 
@@ -125,7 +125,7 @@ Decide how many Linux distributions the estate supports.
 ## 2.2 Processes, Services and Logs {#sec-processes-services-logs}
 
 Diagnosis starts with what runs on a system and what it says. This section covers processes,
-services and logs.
+services and logs. Figure 2.2 illustrates this section.
 
 ![Figure 2.2 — How a service is started, supervised and observed on a Linux host](../../assets/diagrams/rendered/ch02-services.png){#fig-2-2 width="100%"}
 
@@ -214,7 +214,7 @@ Decide where scheduled jobs run.
 ## 2.3 Storage and File Systems on Linux {#sec-storage}
 
 Storage problems are among the most common causes of outages. This section describes how Linux
-presents and manages storage.
+presents and manages storage. Figure 2.3 illustrates this section.
 
 ![Figure 2.3 — Linux storage stack from devices to mounted file systems](../../assets/diagrams/rendered/ch02-storage.png){#fig-2-3 width="100%"}
 
@@ -302,7 +302,7 @@ Decide how servers get more storage.
 ## 2.4 Cloud Command Lines and APIs {#sec-cloud-cli-api}
 
 Cloud providers expose every service through APIs. This section describes how engineers use command
-lines, APIs and software development kits.
+lines, APIs and software development kits. Figure 2.4 illustrates this section.
 
 ![Figure 2.4 — All cloud tools reach the provider through the same authenticated APIs](../../assets/diagrams/rendered/ch02-api.png){#fig-2-4 width="100%"}
 
@@ -405,7 +405,7 @@ Decide how engineers automate beyond infrastructure code.
 ## 2.5 Administrative Access: Bastions and Managed Sessions {#sec-admin-access}
 
 Administrators must reach servers for diagnosis and repair. This section describes how to give that
-access without shared keys.
+access without shared keys. Figure 2.5 illustrates this section.
 
 ![Figure 2.5 — Administrative access through identity and managed sessions instead of keys on servers](../../assets/diagrams/rendered/ch02-access.png){#fig-2-5 width="100%"}
 
@@ -530,7 +530,8 @@ gateway.
 
 **Decisions.** Authorized key files were emptied by configuration management after each server group
 moved. Sessions were recorded and kept for one year. Break-glass access used the provider's serial
-console and sealed credentials in the vault. The four bastions were retired in month 16.
+console and sealed credentials in the vault. The four bastions were retired in month 16. Figure 2.6
+illustrates the example.
 
 ![Figure 2.6 — The retailer's administrative access after the change: identity first, no keys on servers. Dashed: the break-glass path](../../assets/diagrams/rendered/ch02-sessions.png){#fig-2-6 width="100%"}
 

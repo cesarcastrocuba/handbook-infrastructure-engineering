@@ -28,7 +28,7 @@ needs correct inputs and spare room to work on busy days.
 ## 11.1 Workload Resources {#sec-workload-resources}
 
 Kubernetes offers several ways to run pods. This section describes the main workload resources and
-when each fits.
+when each fits. Figure 11.1 illustrates this section.
 
 ![Figure 11.1 — Workload resources by behaviour: long-running, stateful, per-node and run-to-completion](../../assets/diagrams/rendered/ch11-workloads.png){#fig-11-1 width="100%"}
 
@@ -118,7 +118,7 @@ Decide where stateful software runs.
 ## 11.2 Requests, Limits and Quality of Service {#sec-requests-limits}
 
 Requests and limits are the most important numbers in a pod specification. This section describes
-them and their effects.
+them and their effects. Figure 11.2 illustrates this section.
 
 ![Figure 11.2 — Requests decide placement, limits cap use; together they set the quality-of-service class](../../assets/diagrams/rendered/ch11-qos.png){#fig-11-2 width="100%"}
 
@@ -207,7 +207,8 @@ Decide how CPU limits are set.
 
 ## 11.3 Affinity, Taints and Topology {#sec-placement}
 
-Placement rules decide where pods may and should run. This section describes them.
+Placement rules decide where pods may and should run. This section describes them. Figure 11.3
+illustrates this section.
 
 ![Figure 11.3 — Spreading replicas across zones and nodes, and keeping special nodes for special workloads](../../assets/diagrams/rendered/ch11-spread.png){#fig-11-3 width="100%"}
 
@@ -299,7 +300,7 @@ Decide how replicas are spread across zones.
 ## 11.4 Pod Autoscaling {#sec-pod-autoscaling}
 
 Pod autoscalers change the number or size of pods as load changes. This section describes them and
-their inputs.
+their inputs. Figure 11.4 illustrates this section.
 
 ![Figure 11.4 — Pod autoscaling: signals feed autoscalers, which change replicas within limits](../../assets/diagrams/rendered/ch11-hpa.png){#fig-11-4 width="100%"}
 
@@ -389,7 +390,8 @@ Decide what signal drives a service's scaling.
 
 ## 11.5 Node Autoscaling {#sec-node-autoscaling}
 
-Pods need nodes. This section describes how clusters add and remove nodes.
+Pods need nodes. This section describes how clusters add and remove nodes. Figure 11.5 illustrates
+this section.
 
 ![Figure 11.5 — Node autoscaling: pending pods trigger new nodes; idle nodes are drained and removed](../../assets/diagrams/rendered/ch11-nodes.png){#fig-11-5 width="100%"}
 
@@ -511,7 +513,7 @@ running normally.
 
 **Decisions.** The incident review traced the freeze to two settings. The metrics adapter ran with
 one replica and no disruption budget. The autoscaler had only the custom metric, so when it failed
-the autoscaler kept the current count.
+the autoscaler kept the current count. Figure 11.6 illustrates the example.
 
 ![Figure 11.6 — The scaling path on the sale morning. Dashed: the single point that froze scaling](../../assets/diagrams/rendered/ch11-peak.png){#fig-11-6 width="100%"}
 

@@ -31,7 +31,7 @@ risks.
 ## 8.1 Static Analysis and Linting {#sec-static-analysis}
 
 The cheapest tests read code without running it. This section describes static analysis for
-infrastructure code.
+infrastructure code. Figure 8.1 illustrates this section.
 
 ![Figure 8.1 — Layers of infrastructure testing, from fast and cheap to slow and realistic](../../assets/diagrams/rendered/ch08-layers.png){#fig-8-1 width="100%"}
 
@@ -132,7 +132,7 @@ Decide how a new scanner is introduced.
 ## 8.2 Policy as Code {#sec-policy-as-code}
 
 Policies turn rules into checks that run automatically. This section describes how to write and run
-them for infrastructure.
+them for infrastructure. Figure 8.2 illustrates this section.
 
 ![Figure 8.2 — Policy as code at three points: on plans in pipelines, at the provider and in clusters](../../assets/diagrams/rendered/ch08-policy.png){#fig-8-2 width="100%"}
 
@@ -236,7 +236,7 @@ Decide where a rule is enforced.
 ## 8.3 Plan and Unit Tests {#sec-plan-unit-tests}
 
 Modules need tests before release. This section describes tests that run without creating real
-resources.
+resources. Figure 8.3 illustrates this section.
 
 ![Figure 8.3 — Plan and unit tests: example inputs produce plans that tests check, without creating resources](../../assets/diagrams/rendered/ch08-plantest.png){#fig-8-3 width="100%"}
 
@@ -329,7 +329,7 @@ Decide how much testing a module release needs.
 ## 8.4 Integration Tests in Ephemeral Environments {#sec-integration-tests}
 
 Some problems appear only with real resources. This section describes integration tests that create,
-check and destroy them.
+check and destroy them. Figure 8.4 illustrates this section.
 
 ![Figure 8.4 — An integration test run: create real resources in a test account, check them, destroy them](../../assets/diagrams/rendered/ch08-ephemeral.png){#fig-8-4 width="100%"}
 
@@ -429,7 +429,7 @@ Decide when integration tests run.
 ## 8.5 Tests for Drift and Compliance {#sec-drift-compliance}
 
 Testing continues after deployment. This section describes checks that keep running against the live
-estate.
+estate. Figure 8.5 illustrates this section.
 
 ![Figure 8.5 — Continuous checks on the live estate feeding owners and the backlog](../../assets/diagrams/rendered/ch08-continuous.png){#fig-8-5 width="100%"}
 
@@ -537,7 +537,8 @@ any public bucket every hour.
 
 **Decisions.** Product images moved to a bucket in the public content unit behind the content
 delivery network. The two export buckets were made private and their contents reviewed by the
-privacy team. Each layer had tests with allowed and denied examples.
+privacy team. Each layer had tests with allowed and denied examples. Figure 8.6 illustrates the
+example.
 
 ![Figure 8.6 — The rule in three layers at the retailer. Dashed: the attempt in month 10 and where it was stopped](../../assets/diagrams/rendered/ch08-bucket.png){#fig-8-6 width="100%"}
 

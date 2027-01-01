@@ -30,7 +30,7 @@ Reading those kernel objects is how cluster networks are diagnosed.
 ## 15.1 Network Namespaces and Virtual Interfaces {#sec-namespaces-interfaces}
 
 Containers get their own network stacks from Linux namespaces. This section describes namespaces and
-the virtual interfaces that connect them.
+the virtual interfaces that connect them. Figure 15.1 illustrates this section.
 
 ![Figure 15.1 — A pod's network namespace connected to the node through a virtual Ethernet pair](../../assets/diagrams/rendered/ch15-netns.png){#fig-15-1 width="100%"}
 
@@ -123,7 +123,7 @@ Decide how pod traffic crosses nodes.
 ## 15.2 Packet Filtering with nftables {#sec-nftables}
 
 Linux filters packets in the kernel. This section describes netfilter, nftables and connection
-tracking.
+tracking. Figure 15.2 illustrates this section.
 
 ![Figure 15.2 — Netfilter hooks on the path of a packet through a Linux host](../../assets/diagrams/rendered/ch15-nft.png){#fig-15-2 width="100%"}
 
@@ -215,7 +215,7 @@ Decide how host firewall rules are managed.
 ## 15.3 eBPF in the Network Path {#sec-ebpf-path}
 
 eBPF runs programs in the kernel at points where packets pass. This section describes where it hooks
-in and what it changes.
+in and what it changes. Figure 15.3 illustrates this section.
 
 ![Figure 15.3 — eBPF hook points on the packet path, from the network card to sockets](../../assets/diagrams/rendered/ch15-ebpfhooks.png){#fig-15-3 width="100%"}
 
@@ -306,7 +306,7 @@ Decide where node packet handling runs.
 ## 15.4 Container Network Interfaces {#sec-cni}
 
 Kubernetes leaves pod networking to plugins. This section describes the container network interface
-and how plugins differ.
+and how plugins differ. Figure 15.4 illustrates this section.
 
 ![Figure 15.4 — The kubelet asks the CNI plugin to wire each new pod into the network](../../assets/diagrams/rendered/ch15-cni.png){#fig-15-4 width="100%"}
 
@@ -406,7 +406,7 @@ Decide which network plugin new clusters use.
 ## 15.5 Kubernetes Services and Network Policies {#sec-services-policies}
 
 Services give pods stable addresses; policies control who may talk to whom. This section describes
-how both become kernel rules.
+how both become kernel rules. Figure 15.5 illustrates this section.
 
 ![Figure 15.5 — A Kubernetes service: a stable address that the data plane maps to ready pod endpoints](../../assets/diagrams/rendered/ch15-svc.png){#fig-15-5 width="100%"}
 
@@ -516,7 +516,8 @@ plugin's migration mode to run both plugins side by side.
 : The retailer's network plugin change before and after
 
 **Decisions.** The team kept the host firewall in nftables and moved pod traffic to eBPF. It
-migrated the second region first, then the primary region, one node pool per night.
+migrated the second region first, then the primary region, one node pool per night. Figure 15.6
+illustrates the example.
 
 ![Figure 15.6 — The migration path: sandbox, rebuild of non-production, node pools in production](../../assets/diagrams/rendered/ch15-ebpfmig.png){#fig-15-6 width="100%"}
 

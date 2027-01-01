@@ -29,7 +29,7 @@ too, so new accounts come from a reviewed request, not a ticket.
 ## 6.1 Repository Layouts {#sec-repository-layouts}
 
 Where code lives decides who can change it and how. This section describes common layouts and how to
-choose.
+choose. Figure 6.1 illustrates this section.
 
 ![Figure 6.1 — A common repository layout: module library, landing zone, and one repository per solution](../../assets/diagrams/rendered/ch06-repos.png){#fig-6-1 width="100%"}
 
@@ -121,7 +121,7 @@ Decide how infrastructure code is split across repositories.
 ## 6.2 Modules and Their Interfaces {#sec-module-interfaces}
 
 Modules are the main way to share infrastructure patterns. This section describes how to design and
-release them.
+release them. Figure 6.2 illustrates this section.
 
 ![Figure 6.2 — A module seen from outside: typed inputs and outputs, with policies and defaults inside](../../assets/diagrams/rendered/ch06-interface.png){#fig-6-2 width="100%"}
 
@@ -223,7 +223,7 @@ Decide how modules are referenced.
 ## 6.3 Environments and Promotion {#sec-environments}
 
 Changes should move through test environments before production. This section describes how
-environments are defined and how changes are promoted.
+environments are defined and how changes are promoted. Figure 6.3 illustrates this section.
 
 ![Figure 6.3 — Promotion of one change through environments that differ only in declared values](../../assets/diagrams/rendered/ch06-promote.png){#fig-6-3 width="100%"}
 
@@ -314,7 +314,7 @@ Decide how many environments a solution needs.
 ## 6.4 Secrets in Infrastructure Code {#sec-secrets}
 
 Infrastructure needs passwords, keys and certificates. This section describes how to keep them out
-of code and state.
+of code and state. Figure 6.4 illustrates this section.
 
 ![Figure 6.4 — Secrets referenced from code, fetched at run time by identity, never stored in repositories](../../assets/diagrams/rendered/ch06-secrets.png){#fig-6-4 width="100%"}
 
@@ -412,7 +412,7 @@ Decide how infrastructure code handles secrets.
 ## 6.5 The Landing Zone as Code {#sec-landing-zone-as-code}
 
 The landing zone is the foundation every account sits on. This section describes how to define it
-and vend accounts from code.
+and vend accounts from code. Figure 6.5 illustrates this section.
 
 ![Figure 6.5 — The landing zone as code: organization, policies, network and identity applied by pipeline, and accounts vended on request](../../assets/diagrams/rendered/ch06-lz.png){#fig-6-5 width="100%"}
 
@@ -536,7 +536,7 @@ foundation team triggered the pipeline.
 **Decisions.** The pipeline created the account, applied the baseline, allocated addresses from the
 address management system and attached the network. It registered the account in the inventory and
 created the solution repository from a template. Baselines were applied to all accounts weekly, not
-only new ones.
+only new ones. Figure 6.6 illustrates the example.
 
 ![Figure 6.6 — Account vending at the retailer: from a reviewed request to a ready account and repository. Dashed: the failure found in month 4](../../assets/diagrams/rendered/ch06-vend.png){#fig-6-6 width="100%"}
 
