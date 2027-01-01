@@ -439,8 +439,8 @@ workarounds and old patterns.
 **Purpose.** Naming it lets teams plan its repayment.
 
 **What it includes.** Hand-made resources. Old patterns. Copied code. Exceptions without expiry. A
-debt list with owners. The *Software Architecture Handbook*, Chapter 23 (Evolving Architecture and
-Technical Debt) ({SW:23}), treats debt in general.
+debt list with owners. The *Software Architecture Handbook*, {SW:23} (Evolving Architecture and
+Technical Debt), treats debt in general.
 
 **Why it is needed.** Debt that is never scheduled only grows. Reserve capacity for it.
 
@@ -562,9 +562,9 @@ during the move cut plan warnings by about 90 %.
 
 ## 23.8 Further Reading
 
-- *Secure Software Delivery Handbook*, Chapter 16 (Infrastructure as Code Security) ({SSD:16}):
+- *Secure Software Delivery Handbook*, {SSD:16} (Infrastructure as Code Security):
   security controls for infrastructure code.
-- *Software Architecture Handbook*, Chapter 23 (Evolving Architecture and Technical Debt) ({SW:23}):
+- *Software Architecture Handbook*, {SW:23} (Evolving Architecture and Technical Debt):
   evolution and debt.
 - [Kief Morris]{source=morris-infrastructure-as-code}, *Infrastructure as Code*: evolving
   infrastructure code.

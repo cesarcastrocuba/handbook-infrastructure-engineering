@@ -550,7 +550,7 @@ loss was added to every store. New store devices now needed a network review bef
 
 ## 18.8 Further Reading
 
-- *Detection and Incident Response Handbook*, Chapter 9 (Cloud and SaaS Detection) ({DIR:9}): cloud
+- *Detection and Incident Response Handbook*, {DIR:9} (Cloud and SaaS Detection): cloud
   telemetry for security.
 - *Cloud and Network Architecture Handbook*, Chapter 17 (Performance, Capacity and Observability):
   what to measure in infrastructure.

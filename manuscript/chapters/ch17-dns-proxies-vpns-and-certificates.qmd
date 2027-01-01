@@ -594,7 +594,7 @@ Multi-Region Architecture), gives its timings.
 
 ## 17.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): network
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture): network
   security controls including TLS and VPNs.
 - *Cloud and Network Architecture Handbook*, Chapter 13 (DNS, CDN and Edge Delivery): DNS and edge
   design.

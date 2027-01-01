@@ -87,8 +87,7 @@ of the estate and adds no lasting value.
 **What it includes.** Manual account creation, certificate renewal and patching. Restarts that
 follow the same steps each time. Requests copied between tickets and consoles. A budget for toil,
 such as half of each engineer's time at most. Automation work planned from the largest sources of
-toil. The *Solutions Architecture Handbook*, Chapter 14 (Observability, Reliability and SRE)
-({SA:14}), places toil in site reliability engineering.
+toil. The *Solutions Architecture Handbook*, {SA:14} (Observability, Reliability and SRE), places toil in site reliability engineering.
 
 **Why it is needed.** Toil hides inside busy weeks. Teams that measure it for two weeks usually find
 a few tasks that consume most of it.
@@ -596,9 +595,9 @@ resources came from code.
 
 ## 1.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   infrastructure in the solution architect's view.
-- *Secure Software Delivery Handbook*, Chapter 16 (Infrastructure as Code Security) ({SSD:16}):
+- *Secure Software Delivery Handbook*, {SSD:16} (Infrastructure as Code Security):
   securing infrastructure code and its pipelines.
 - [Kief Morris]{source=morris-infrastructure-as-code}, *Infrastructure as Code*: principles and
   patterns for infrastructure code.

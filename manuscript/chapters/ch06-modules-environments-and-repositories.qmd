@@ -580,9 +580,9 @@ accounts, all vended or rebuilt from the same code.
 
 ## 6.8 Further Reading
 
-- *Secure Software Delivery Handbook*, Chapter 16 (Infrastructure as Code Security) ({SSD:16}):
+- *Secure Software Delivery Handbook*, {SSD:16} (Infrastructure as Code Security):
   risks in infrastructure code, including secrets.
-- *Security Architecture Handbook*, Chapter 12 (Cloud Security Architecture) ({SEC:12}): landing
+- *Security Architecture Handbook*, {SEC:12} (Cloud Security Architecture): landing
   zones and guardrails from the security view.
 - *Enterprise Cloud Strategy Handbook*, Chapter 16 (Landing Zones, Identity and Guardrails): the
   enterprise design of the landing zone.

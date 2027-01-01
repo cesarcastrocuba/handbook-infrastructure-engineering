@@ -562,7 +562,7 @@ order platform's default-deny policies.
 
 - *Cloud and Network Architecture Handbook*, Chapter 14 (Service-to-Service Networking): mesh, eBPF
   and policy design.
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}):
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture):
   segmentation as a control.
 - [CNI specification]{source=cni-specification}: the plugin contract.
 - [ebpf.io]{source=ebpf-io}: an introduction to eBPF.

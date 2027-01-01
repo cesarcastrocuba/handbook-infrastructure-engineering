@@ -575,7 +575,7 @@ pipeline gained a disk space check and image clean-up before store upgrades. The
 
 - *Cloud and Network Architecture Handbook*, Chapter 6 (Kubernetes Platform Architecture): fleet
   design and store clusters.
-- *Solutions Architecture Handbook*, Chapter 17 (Platform Architecture) ({SA:17}): platforms for
+- *Solutions Architecture Handbook*, {SA:17} (Platform Architecture): platforms for
   delivery teams.
 - [Kubernetes documentation]{source=kubernetes-documentation}: custom resources and the operator
   pattern.

@@ -567,7 +567,7 @@ sets were cleaned, cutting objects to about 120,000.
 
 ## 10.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   Kubernetes in solution designs.
 - *Cloud and Network Architecture Handbook*, Chapter 6 (Kubernetes Platform Architecture): cluster
   topology and tenancy decisions.

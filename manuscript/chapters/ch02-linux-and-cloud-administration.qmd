@@ -575,7 +575,7 @@ because read-only tools answered most questions.
 
 ## 2.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}):
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security):
   hardening and controls for hosts and workloads.
 - [Filesystem Hierarchy Standard]{source=fhs-3-0}: the standard directory layout of Linux systems.
 - [systemd]{source=systemd-documentation}: unit files, the journal and service supervision.

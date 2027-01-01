@@ -574,9 +574,8 @@ builds went from about 40 minutes of configuration after start to about 4 minute
 
 ## 7.8 Further Reading
 
-- *Secure Software Delivery Handbook*, Chapter 18 (Container and Kubernetes Delivery Security)
-  ({SSD:18}): securing images in delivery.
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}):
+- *Secure Software Delivery Handbook*, {SSD:18} (Container and Kubernetes Delivery Security): securing images in delivery.
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security):
   hardening hosts and workloads.
 - [CIS Benchmarks]{source=cis-benchmarks}: consensus hardening guides for operating systems and
   platforms.

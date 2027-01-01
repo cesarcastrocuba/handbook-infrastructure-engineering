@@ -145,8 +145,8 @@ infrastructure in a machine-readable language and evaluating them automatically.
 
 **What it includes.** Rules in a policy language or general-purpose code. Inputs such as plans,
 resource definitions or admission requests. Decisions to allow, warn or deny. Tests for the policies
-themselves. Versions and owners. The *Secure Software Delivery Handbook*, Chapter 17 (Policy as Code
-and Guardrails) ({SSD:17}), covers policy design.
+themselves. Versions and owners. The *Secure Software Delivery Handbook*, {SSD:17} (Policy as Code
+and Guardrails), covers policy design.
 
 **Why it is needed.** Rules in documents are read once and forgotten. Rules as code are applied to
 every change.
@@ -583,9 +583,9 @@ stayed at zero from month 8 onwards.
 
 ## 8.8 Further Reading
 
-- *Secure Software Delivery Handbook*, Chapter 17 (Policy as Code and Guardrails) ({SSD:17}): policy
+- *Secure Software Delivery Handbook*, {SSD:17} (Policy as Code and Guardrails): policy
   design and guardrails.
-- *Software Architecture Handbook*, Chapter 16 (Testable Architecture) ({SW:16}): designing systems
+- *Software Architecture Handbook*, {SW:16} (Testable Architecture): designing systems
   that can be tested.
-- *Secure Software Delivery Handbook*, Chapter 16 (Infrastructure as Code Security) ({SSD:16}):
+- *Secure Software Delivery Handbook*, {SSD:16} (Infrastructure as Code Security):
   security tests for infrastructure code.

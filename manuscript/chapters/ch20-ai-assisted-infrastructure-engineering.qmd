@@ -55,8 +55,7 @@ an editor to complete pull requests.
 **Purpose.** They match autonomy to risk.
 
 **What it includes.** Inline suggestions. Changes in an engineer's session. Background agents that
-open pull requests. Scheduled agents for routine upgrades. The *AI Software Engineering Handbook*,
-Chapter 11 (From Assistance to Delegation) ({AIE:11}), describes the levels.
+open pull requests. Scheduled agents for routine upgrades. The *AI Software Engineering Handbook*, {AIE:11} (From Assistance to Delegation), describes the levels.
 
 **Why it is needed.** A background agent produces many pull requests. Review capacity, not agent
 capacity, becomes the limit.
@@ -69,8 +68,7 @@ correctly: modules, standards, conventions and current state.
 **Purpose.** Good context gives correct changes; poor context gives plausible errors.
 
 **What it includes.** Repository instructions. Module documentation. Naming and tagging standards.
-Read-only plans showing current state. Past changes as examples. The *AI Software Engineering
-Handbook*, Chapter 13 (Context Engineering for Codebases) ({AIE:13}), covers the practice.
+Read-only plans showing current state. Past changes as examples. The *AI Software Engineering Handbook*, {AIE:13} (Context Engineering for Codebases), covers the practice.
 
 **Why it is needed.** An agent that cannot see current state guesses. Give it read-only plans, not
 live credentials. Plans and state can contain secrets, so mask sensitive values before an agent
@@ -552,11 +550,11 @@ documentation as a fourth task type.
 
 ## 20.8 Further Reading
 
-- *AI Software Engineering Handbook*, Chapter 11 (From Assistance to Delegation) ({AIE:11}): levels
+- *AI Software Engineering Handbook*, {AIE:11} (From Assistance to Delegation): levels
   of delegation to agents.
-- *AI Software Engineering Handbook*, Chapter 13 (Context Engineering for Codebases) ({AIE:13}):
+- *AI Software Engineering Handbook*, {AIE:13} (Context Engineering for Codebases):
   context for coding agents.
-- *Secure Software Delivery Handbook*, Chapter 16 (Infrastructure as Code Security) ({SSD:16}):
+- *Secure Software Delivery Handbook*, {SSD:16} (Infrastructure as Code Security):
   security controls for infrastructure code.
 - [OWASP agentic threats guide]{source=owasp-foundation-2025-agentic-ai-threats}: threats and
   mitigations for agents.

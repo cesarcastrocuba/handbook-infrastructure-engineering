@@ -142,8 +142,7 @@ backup, failover and upgrades.
 **Purpose.** It sets the operational burden of stateful data.
 
 **What it includes.** Managed services with built-in backup and failover. Databases on Kubernetes
-with operators. Databases on virtual machines. Portability, cost and skills. The *Data Architecture
-Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}), covers data recovery
+with operators. Databases on virtual machines. Portability, cost and skills. The *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery), covers data recovery
 design.
 
 **Why it is needed.** Running a database in a cluster moves the provider's work to the team. Choose
@@ -585,7 +584,7 @@ three hours.
 
 ## 12.8 Further Reading
 
-- *Data Architecture Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}):
+- *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery):
   recovery design for data.
 - *Cloud and Network Architecture Handbook*, Chapter 16 (Disaster Recovery and Multi-Region
   Architecture): recovery objectives and the vault.

@@ -576,7 +576,7 @@ and its answers now listed which nodes differed. The primary region never receiv
 
 ## 19.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 14 (Observability, Reliability and SRE) ({SA:14}):
+- *Solutions Architecture Handbook*, {SA:14} (Observability, Reliability and SRE):
   observability and reliability in solution design.
 - *Cloud and Network Architecture Handbook*, Chapter 17 (Performance, Capacity and Observability):
   telemetry architecture.

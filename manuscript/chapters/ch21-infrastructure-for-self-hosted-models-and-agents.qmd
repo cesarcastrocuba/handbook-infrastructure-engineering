@@ -354,8 +354,8 @@ and served.
 **Purpose.** They decide whether a model may be used commercially and how.
 
 **What it includes.** Permissive licences. Licences with use restrictions. Attribution duties.
-Limits on user numbers. Review by legal teams. The *Enterprise AI Governance Handbook*, Chapter 18
-(Sourcing Models and Vendors) ({AIG:18}), covers sourcing.
+Limits on user numbers. Review by legal teams. The *Enterprise AI Governance Handbook*, {AIG:18}
+(Sourcing Models and Vendors), covers sourcing.
 
 **Why it is needed.** "Open" does not always mean free for any use. Review the licence before
 deployment.
@@ -573,9 +573,9 @@ the catalogue model. Online customer-facing models stayed on the catalogue servi
 
 - *Cloud and Network Architecture Handbook*, Chapter 8 (Infrastructure for AI: Accelerators and
   Agent Sandboxes): AI infrastructure design.
-- *AI Systems Architecture Handbook*, Chapter 4 (Model Selection and Sourcing) ({AIS:4}): choosing
+- *AI Systems Architecture Handbook*, {AIS:4} (Model Selection and Sourcing): choosing
   between hosted and self-hosted models.
-- *Enterprise AI Governance Handbook*, Chapter 18 (Sourcing Models and Vendors) ({AIG:18}): sourcing
+- *Enterprise AI Governance Handbook*, {AIG:18} (Sourcing Models and Vendors): sourcing
   and licences.
 - [Kubernetes documentation]{source=kubernetes-documentation}: device plugins, runtime classes and
   resource allocation.

@@ -382,8 +382,8 @@ built; a software bill of materials lists its components.
 
 **What it includes.** Build provenance following [SLSA]{source=slsa-spec}. Bills of materials in
 standard formats. Attachment to the image in the registry. Queries for affected images when a
-vulnerability appears. The *Secure Software Delivery Handbook*, Chapter 13 (Build Integrity and
-Provenance) ({SSD:13}), covers both in depth.
+vulnerability appears. The *Secure Software Delivery Handbook*, {SSD:13} (Build Integrity and
+Provenance), covers both in depth.
 
 **Why it is needed.** When a critical library flaw appears, the first question is where it runs.
 Bills of materials answer in minutes instead of days.
@@ -596,9 +596,8 @@ production was six days.
 
 ## 3.8 Further Reading
 
-- *Secure Software Delivery Handbook*, Chapter 18 (Container and Kubernetes Delivery Security)
-  ({SSD:18}): securing images and their delivery.
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}): host and
+- *Secure Software Delivery Handbook*, {SSD:18} (Container and Kubernetes Delivery Security): securing images and their delivery.
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security): host and
   workload hardening.
 - [OCI Image Format]{source=oci-image-spec}: the open specification for container images.
 - [SLSA]{source=slsa-spec}: levels for build integrity and provenance.

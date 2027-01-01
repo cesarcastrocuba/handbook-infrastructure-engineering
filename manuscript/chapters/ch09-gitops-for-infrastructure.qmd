@@ -568,8 +568,8 @@ that the vault copies had been missed.
 
 ## 9.8 Further Reading
 
-- *Secure Software Delivery Handbook*, Chapter 15 (Securing the CI/CD System) ({SSD:15}): protecting
+- *Secure Software Delivery Handbook*, {SSD:15} (Securing the CI/CD System): protecting
   pipelines and GitOps controllers.
-- *Solutions Architecture Handbook*, Chapter 15 (Deployment and Operations) ({SA:15}): deployment
+- *Solutions Architecture Handbook*, {SA:15} (Deployment and Operations): deployment
   strategies at solution level.
 - [OpenGitOps]{source=opengitops-principles}: the four principles of GitOps.

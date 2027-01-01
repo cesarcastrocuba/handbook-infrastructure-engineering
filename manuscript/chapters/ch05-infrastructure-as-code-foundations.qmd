@@ -567,9 +567,9 @@ a week.
 
 ## 5.8 Further Reading
 
-- *Secure Software Delivery Handbook*, Chapter 16 (Infrastructure as Code Security) ({SSD:16}):
+- *Secure Software Delivery Handbook*, {SSD:16} (Infrastructure as Code Security):
   risks and controls for infrastructure code.
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   where infrastructure code fits in solution design.
 - [Kief Morris]{source=morris-infrastructure-as-code}, *Infrastructure as Code*: stacks, modules and
   patterns.

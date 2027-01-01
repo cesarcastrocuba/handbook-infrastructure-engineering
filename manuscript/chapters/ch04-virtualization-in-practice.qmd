@@ -376,8 +376,8 @@ can often get the host's credentials.
 
 **What it includes.** No standing credentials. A short-lived token scoped to one repository or data
 set. Tokens injected per task and revoked at the end. No host credentials visible to the guest.
-Separate identities per agent. The *Security Architecture Handbook*, Chapter 9 (Workload and Machine
-Identity) ({SEC:9}), covers machine identity.
+Separate identities per agent. The *Security Architecture Handbook*, {SEC:9} (Workload and Machine
+Identity), covers machine identity.
 
 **Why it is needed.** A sandbox with a broad token is a broad token with extra steps. Scope tokens
 to the task and time.
@@ -411,7 +411,7 @@ data rules. Building needs skills but gives full control.
 
 **Example.** In year 2 the retailer's developer platform began to let coding agents open pull
 requests. The agents needed to run builds and tests on internal code with internal package mirrors.
-The *AI Software Engineering Handbook*, Chapter 19 (The Developer Platform for Agents) ({AIE:19}),
+The *AI Software Engineering Handbook*, {AIE:19} (The Developer Platform for Agents),
 describes the platform.
 
 | Category | Examples | What differs |
@@ -607,7 +607,7 @@ sandbox start time stayed below two seconds.
 
 - *Cloud and Network Architecture Handbook*, Chapter 8 (Infrastructure for AI: Accelerators and
   Agent Sandboxes): design choices for sandboxes and AI infrastructure.
-- *AI Software Engineering Handbook*, Chapter 19 (The Developer Platform for Agents) ({AIE:19}): the
+- *AI Software Engineering Handbook*, {AIE:19} (The Developer Platform for Agents): the
   platform that coding agents work on.
 - [Agache et al.]{source=agache-2020-firecracker}, "Firecracker: Lightweight Virtualization for
   Serverless Applications": the design of a microVM monitor.

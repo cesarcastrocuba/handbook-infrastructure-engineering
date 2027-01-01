@@ -560,7 +560,7 @@ Resilience Strategy), describes.
 
 - *Cloud and Network Architecture Handbook*, Chapter 17 (Performance, Capacity and Observability):
   capacity design and the order platform's load model.
-- *Software Architecture Handbook*, Chapter 19 (Performance and Concurrency by Design) ({SW:19}):
+- *Software Architecture Handbook*, {SW:19} (Performance and Concurrency by Design):
   designing software for load.
 - [Kubernetes documentation]{source=kubernetes-documentation}: workload resources, scheduling and
   autoscaling.
