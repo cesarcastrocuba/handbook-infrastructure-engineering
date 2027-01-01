@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Base image:\nminimal, patched"]; h [label="Host settings:\nservices, kernel,\naccess"]; c [class="focal", label="Cluster settings:\nAPI, kubelet, roles"]; a [label="Admission:\npod security,\nsigned images"]; p [label="Checks in\npipelines"]; i -> h; h -> c; c -> a; p -> i; p -> c;
+digraph G {
+ rankdir=TB; newrank=true;
+ i [class="titled", label="Base image\nminimal; CIS Benchmarks\nwith recorded exceptions"];
+ h [class="titled", label="Host settings\nno direct login; kernel,\nhost firewall"];
+ c [class="titled", label="Cluster settings\nprivate API, roles,\naudit, encrypted secrets"];
+ a [class="focal titled", label="Admission\npod security; signed images\nfrom approved registries"];
+ p [class="titled", label="Checks in pipelines\nimage and benchmark scans;\nfixes in code"];
+ i -> h; h -> c; c -> a;
+ p -> i [style=dashed]; p -> h [style=dashed]; p -> c [style=dashed];
 }

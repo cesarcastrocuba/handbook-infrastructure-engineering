@@ -1,0 +1,9 @@
+type: bands
+title: Codebase health, reviewed quarterly
+alt: Version currency of tools, providers and modules; module use and unused modules; drift rate; open policy findings and exceptions; and a debt list with owners, all reviewed quarterly by the platform team with targets; the retailer's drift fell from about 6 % of stacks a week to about 2 % by year 3.
+across: "Quarterly review with targets"
+items:
+  - {label: Versions, text: "tools, providers, modules in use"}
+  - {label: Drift, text: "about 6 % of stacks a week to about 2 %", highlight: true}
+  - {label: Findings and exceptions, text: "open, with expiry"}
+  - {label: Debt list, text: "owners, items chosen"}

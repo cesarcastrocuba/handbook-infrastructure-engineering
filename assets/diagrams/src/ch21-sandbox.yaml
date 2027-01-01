@@ -1,0 +1,8 @@
+type: steps
+title: Isolation of agent code, weakest to strongest
+alt: Containers share the node's kernel; user-space kernels intercept system calls; microVMs give each sandbox its own kernel; full virtual machines isolate most. The retailer ran its store operations agent in a microVM per session and its analysis agent in a sandboxed runtime.
+items:
+  - {label: Containers, text: "shared kernel"}
+  - {label: User-space kernel, text: "system calls intercepted"}
+  - {label: MicroVM, text: "own kernel per sandbox", highlight: true}
+  - {label: Full virtual machine, text: "strongest, slowest"}

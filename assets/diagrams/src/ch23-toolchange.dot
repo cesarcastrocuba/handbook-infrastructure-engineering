@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; e [label="Event: new major\nversion or licence\nchange"]; i [label="Inventory: where\nthe tool is used"]; o [class="focal", label="Options: stay,\nupgrade, switch"]; d [label="Decision record"]; s [label="Staged move with\ntests and pins"]; e -> i; i -> o; o -> d; d -> s;
+digraph G {
+ rankdir=TB; newrank=true;
+ v [class="titled", label="New major version\nstate format, support window"];
+ l [class="titled", label="Licence change\nsource-available, forks,\nhosted terms"];
+ i [class="titled", label="Inventory\nroot modules, runner images"];
+ o [class="titled", label="Options\ncompatibility, ecosystem,\ngovernance, exit cost"];
+ d [class="focal titled", label="Decision record\nreviewed yearly"];
+ s [class="titled", label="Staged move\nstandard code, own state,\ntools behind wrappers"];
+ v -> i; l -> i; i -> o; o -> d; d -> s;
+ {rank=same; v; l}
 }

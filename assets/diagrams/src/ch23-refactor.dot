@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; o [label="Old code\nstructure"]; n [label="New code\nstructure"]; m [class="focal", label="State moves:\nmoved blocks or\nstate commands"]; p [label="Plan: zero\nadds or destroys"]; a [label="Apply state\nchange only"]; o -> n; n -> m; m -> p; p -> a;
+digraph G {
+ rankdir=TB; newrank=true;
+ o [class="titled", label="One shared\nnetwork stack"];
+ h [class="titled", label="Hub routing"];
+ d [class="titled", label="DNS"];
+ f [class="titled", label="Firewall rules"];
+ m [class="focal titled", label="Moved blocks\nstate follows the code"];
+ p [class="titled", label="Plan in every environment\nzero adds, changes, destroys;\npolicy rejects destroys"];
+ o -> h; o -> d; o -> f; h -> m; d -> m; f -> m; m -> p;
+ {rank=same; h; d; f}
 }

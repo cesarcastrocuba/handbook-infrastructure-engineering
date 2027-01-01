@@ -1,0 +1,8 @@
+type: steps
+title: Getting weights to serving pods
+alt: Approved models sit in an internal registry with licences and checksums, weights in object storage in both EU regions, then in a cache on node disks pre-pulled on new nodes, then loaded by serving pods that verify checksums at load.
+items:
+  - {label: Internal registry, text: "licence review, checksums"}
+  - {label: Regional storage, text: "both EU regions", highlight: true}
+  - {label: Node cache, text: "pre-pulled on new nodes"}
+  - {label: Serving pods, text: "checksum verified at load"}
