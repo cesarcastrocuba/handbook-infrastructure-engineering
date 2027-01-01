@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Agent pull\nrequest"]; l [class="focal", label="Plan: resources\nadded, changed,\ndestroyed"]; c [label="Policy and\ntest results"]; d [label="Diff and\nexplanation"]; a [label="Approve or\nrequest changes"]; p -> l; l -> c; c -> d; d -> a;
-}

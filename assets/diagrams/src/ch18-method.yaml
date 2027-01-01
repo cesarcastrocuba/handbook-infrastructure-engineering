@@ -1,0 +1,9 @@
+type: cycle
+title: One method for every network fault
+alt: Define the symptom, scope where and when it happens against what still works, check layer by layer from link to application, test one hypothesis at a time, then fix, verify and record with new tests and runbook updates; the retailer's template from year 2 recorded symptom, scope, layers checked, hypotheses, tests and result.
+items:
+  - {label: Define, text: "errors, who, since when"}
+  - {label: Scope, text: "failing against working"}
+  - {label: Layer by layer, text: "link, IP, transport, TLS, application", highlight: true}
+  - {label: Hypothesis and test, text: "one at a time"}
+  - {label: Fix and record, text: "new tests, runbooks"}

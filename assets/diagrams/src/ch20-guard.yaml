@@ -1,0 +1,9 @@
+type: bands
+title: Guardrails in layers
+alt: Agents open pull requests only and the pipeline applies after approval; tokens are scoped to repositories and directories; protected settings such as deletion protection, state, identity and network exposure cannot be changed by agents; production applies need human approval; a switch stops all agents and revokes their tokens.
+across: "Stop switch: all agents off, tokens revoked, audit logs"
+items:
+  - {label: Human approvals, text: "pull request; apply in production"}
+  - {label: Protected settings, text: "deletion protection, state, identity, exposure"}
+  - {label: Scope, text: "repository tokens, allowed directories, rate limits"}
+  - {label: No apply rights, text: "pull requests only; the pipeline applies", highlight: true}

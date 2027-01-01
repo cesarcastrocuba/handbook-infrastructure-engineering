@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [label="Task: issue or\nscheduled job"]; s [class="focal", label="Sandbox: repo\ncheckout, tools,\nno cloud rights"]; c [label="Context: modules,\nstandards, read-only\nplans"]; p [label="Pull request with\nplan output"]; r [label="Pipeline checks\nand human review"]; t -> s; c -> s; s -> p; p -> r;
+digraph G {
+ rankdir=TB; newrank=true;
+ t [class="titled", label="Task\nissue or scheduled upgrade"];
+ c [class="titled", label="Context\ninstruction files, modules,\nstandards, read-only plans"];
+ s [class="focal titled", label="MicroVM sandbox\nrepository-scoped token,\nallow-listed network, no cloud rights"];
+ p [class="titled", label="Pull request\nwith plan output"];
+ r [class="titled", label="Pipeline checks\nand human review"];
+ t -> s; c -> s; s -> p; p -> r;
+ {rank=same; t; c}
 }

@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; q [label="Engineer's\nquestion"]; a [class="focal", label="AI assistant"]; t [label="Read-only tools:\nmetrics, logs,\nevents, changes"]; h [label="Hypotheses with\nevidence links"]; e [label="Engineer verifies\nand decides"]; q -> a; a -> t; t -> a; a -> h; h -> e;
+digraph G {
+ rankdir=TB; newrank=true;
+ q [label="On-call engineer's question"];
+ a [class="focal titled", label="Assistant\nread-only; no secrets\nin prompts or answers"];
+ t [class="titled", label="Read-only tools\nmetrics, logs, events,\nchange timeline"];
+ h [class="titled", label="Hypotheses\nwith cited evidence"];
+ e [class="titled", label="Engineer verifies\nand decides"];
+ x [class="titled", label="Actions\nonly reviewed runbooks\nwith approval (year 3: six)"];
+ q -> a; a -> t; t -> a; a -> h; h -> e; e -> x [style=dashed];
+ {rank=same; a; t}
 }
