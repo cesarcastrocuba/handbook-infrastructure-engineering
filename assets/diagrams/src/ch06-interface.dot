@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Inputs:\ntyped, validated,\nfew"]; m [class="focal", label="Module:\nsecure defaults,\nresources"]; o [label="Outputs:\nidentifiers, endpoints"]; t [label="Tests and\nexamples"]; v [label="Version and\nrelease notes"]; i -> m; m -> o; t -> m; m -> v;
+digraph G {
+ rankdir=LR;
+ i [class="titled", label="Inputs\nfew, typed, validated"];
+ m [class="focal titled", label="Module\nsafe defaults inside;\nowner, tests, updates"];
+ o [class="titled", label="Outputs\nonly what other code needs"];
+ v [class="titled", label="Semantic version\nmajor breaks, minor adds,\npatch fixes"];
+ i -> m; m -> o; m -> v [style=dashed];
 }
