@@ -1435,6 +1435,7 @@
       "citation": "Container Network Interface project (CNCF). *Container Network Interface (CNI) Specification*. Consulted December 2026.",
       "kind": "standard",
       "label": "CNI specification",
+      "reviewed": "2027-01-01",
       "title": "Container Network Interface (CNI) Specification",
       "url": "https://www.cni.dev/docs/spec/",
       "year": 2026
@@ -1456,9 +1457,10 @@
       "year": 2026
     },
     "ebpf-io": {
-      "citation": "eBPF Foundation. *What is eBPF?* Consulted December 2026.",
+      "citation": "eBPF.io authors (eBPF community). *What is eBPF?* Consulted January 2027.",
       "kind": "web",
       "label": "ebpf.io",
+      "reviewed": "2027-01-01",
       "title": "What is eBPF?",
       "url": "https://ebpf.io/what-is-ebpf/",
       "year": 2026
@@ -1467,6 +1469,7 @@
       "citation": "etcd project (CNCF). *etcd documentation*. Consulted December 2026.",
       "kind": "web",
       "label": "etcd documentation",
+      "reviewed": "2027-01-01",
       "title": "etcd documentation",
       "url": "https://etcd.io/docs/",
       "year": 2026
@@ -1491,6 +1494,7 @@
       "citation": "The Kubernetes Authors. *Kubernetes Documentation*. kubernetes.io, consulted December 2026.",
       "kind": "web",
       "label": "Kubernetes documentation",
+      "reviewed": "2027-01-01",
       "title": "Kubernetes Documentation",
       "url": "https://kubernetes.io/docs/home/",
       "year": 2026
@@ -1779,15 +1783,17 @@
       "citation": "Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.",
       "kind": "web",
       "label": "Sigstore",
+      "reviewed": "2027-01-01",
       "title": "Sigstore documentation",
       "url": "https://docs.sigstore.dev/",
       "year": 2026
     },
-    "skelton-2019-team-topologies": {
-      "citation": "Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.",
+    "skelton-2025-team-topologies-organizing": {
+      "citation": "Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*, 2nd ed. IT Revolution, 2025.",
       "kind": "book",
-      "title": "Team Topologies",
-      "year": 2019
+      "reviewed": "2027-01-01",
+      "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
+      "year": 2025
     },
     "slsa-spec": {
       "citation": "OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.",
@@ -1801,6 +1807,7 @@
       "citation": "SPIFFE project. *Secure Production Identity Framework for Everyone (SPIFFE)*. Consulted December 2026.",
       "kind": "web",
       "label": "SPIFFE",
+      "reviewed": "2027-01-01",
       "title": "Secure Production Identity Framework for Everyone (SPIFFE)",
       "url": "https://spiffe.io/docs/latest/spiffe-about/overview/",
       "year": 2026

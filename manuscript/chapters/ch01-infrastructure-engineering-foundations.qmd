@@ -469,7 +469,7 @@ teams that build applications.
 repositories for requests. Documentation written for users. Feedback surveys. An interaction mode
 agreed per team pair: collaboration while a product is new, then self-service through the platform,
 and facilitation when an enabling team spreads skills, as [Skelton and
-Pais]{source=skelton-2019-team-topologies} describe.
+Pais]{source=skelton-2025-team-topologies-organizing} describe.
 
 **Why it is needed.** Infrastructure teams that only answer tickets become bottlenecks. Self-service
 with good defaults lets delivery teams move without waiting.

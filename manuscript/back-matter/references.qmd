@@ -10,7 +10,8 @@ Books of the companion series are cited in the text by title, chapter and sectio
 - Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability
   Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016.
 - DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.
-- Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
+- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast
+  Flow*, 2nd ed. IT Revolution, 2025.
 - Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*,
   3rd edition. O'Reilly Media, 2025.
 - Linux Foundation. *Filesystem Hierarchy Standard*, version 3.0. 2015.
@@ -70,7 +71,7 @@ Books of the companion series are cited in the text by title, chapter and sectio
 - Eddy, W. (ed.). *Transmission Control Protocol (TCP)*. RFC 9293. IETF, 2022.
 - Container Network Interface project (CNCF). *Container Network Interface (CNI) Specification*.
   Consulted December 2026.
-- eBPF Foundation. *What is eBPF?* Consulted December 2026.
+- eBPF.io authors (eBPF community). *What is eBPF?* Consulted January 2027.
 - Netfilter project. *nftables wiki*. Consulted December 2026.
 - OpenConfig working group. *OpenConfig* (data models and gNMI specification). Consulted December
   2026.
