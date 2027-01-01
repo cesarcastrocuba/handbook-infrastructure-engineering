@@ -1,0 +1,140 @@
+# Patterns of Appendix E (HF-DEC-008). `section` lists where each pattern is discussed;
+# handbookforge checks that one of them names it (`match` overrides the name to look for).
+Foundation Patterns:
+- name: Toil budget
+  problem: Engineers busy with repeated manual work
+  solution: Measure toil and cap it, then automate the largest items first
+  section: '1.1'
+  match: budget for toil
+- name: Managed sessions instead of keys
+  problem: Thousands of SSH keys and shared bastions
+  solution: Sessions through the provider or short-lived certificates, logged and tied to identity
+  section: '2.5'
+- name: Few bases, rebuilt on schedule
+  problem: Dozens of images patched by hand
+  solution: A small set of base images, rebuilt and redeployed on a fixed cadence with an emergency path
+  section: '3.5'
+  match: Rebuild Schedules
+- name: MicroVM per untrusted task
+  problem: Agent or customer code with access to the host
+  solution: A microVM per task, no metadata endpoint, egress through a gateway
+  section: 4.3, 4.4
+  match: microVM
+Infrastructure as Code Patterns:
+- name: Small stacks with remote state
+  problem: Large stacks that are slow and risky to change
+  solution: Stacks split by lifecycle and owner, state in a locked remote backend
+  section: 5.2, 5.4
+  match: remote backend
+- name: Versioned modules with examples
+  problem: Copied code that drifts apart
+  solution: A module library with versions, tested examples and owners
+  section: '6.2'
+  match: modules
+- name: Account vending from a pull request
+  problem: New accounts that take weeks
+  solution: A pipeline that creates, configures and registers accounts from a reviewed request
+  section: '6.5'
+  match: account vending
+- name: One image pipeline for all targets
+  problem: Server and container images built differently
+  solution: One pipeline that builds, tests on the real boot path, signs and publishes
+  section: 7.3, 7.4
+  match: image
+- name: Policy on the plan
+  problem: Unsafe defaults reaching production
+  solution: Policies checked on every plan, with recorded exceptions
+  section: '8.2'
+  match: plans
+- name: Rebuild as a routine
+  problem: Environments nobody can recreate
+  solution: Environments rebuilt from code on a schedule, timed and recorded
+  section: '9.4'
+  match: Regular Rebuild Tests
+Kubernetes Patterns:
+- name: Protected API server
+  problem: Clients that overload the control plane
+  solution: Priority and fairness rules, watches instead of repeated lists, limits per client
+  section: '10.2'
+  match: priority and fairness
+- name: Requests from measurement
+  problem: Pods that are evicted or waste nodes
+  solution: Requests set from observed use, limits where they protect neighbours
+  section: '11.2'
+  match: requests
+- name: Redundant scaling path
+  problem: Autoscaling that stops with one component
+  solution: Supporting components with several replicas and alerts on stale metrics
+  section: '11.6'
+  match: metrics adapter
+- name: Restore into another region
+  problem: Backups that have never been restored
+  solution: Regular restores of a cluster and its data into a second region, against a target time
+  section: 12.6, 12.7
+  match: another region
+- name: Add-on set per cluster kind
+  problem: Clusters that differ in small ways
+  solution: One versioned add-on set per kind, delivered by GitOps
+  section: '13.3'
+  match: add-on set
+- name: Upgrades in rings
+  problem: Fleets that fall versions behind
+  solution: Sandbox, non-production, production and edge waves with promotion criteria
+  section: '13.4'
+  match: rings
+Network Patterns:
+- name: MTU known on every path
+  problem: Large packets lost silently
+  solution: Path MTU measured on every link and tunnel, ICMP needed for discovery allowed
+  section: '14.3'
+  match: path MTU
+- name: eBPF data path with rollout per node pool
+  problem: Slow rule chains and blind spots
+  solution: An eBPF network plugin moved node pool by node pool, with flow visibility
+  section: '15.6'
+  match: node pool by node pool
+- name: Network intent in data
+  problem: Device changes by ticket and by hand
+  solution: A source of truth, templates and pipelines with tests and waves
+  section: 16.3, 16.7
+  match: source of truth
+- name: Automated certificate lifecycle
+  problem: Certificates that expire in production
+  solution: ACME or internal authorities with short lifetimes, inventory and alerts
+  section: 17.4, 17.5
+  match: ACME
+- name: Traffic classes for critical flows
+  problem: Payments lost behind bulk traffic
+  solution: Quality of service classes and shaping at the site edge, tested under load
+  section: '18.6'
+  match: quality-of-service
+Diagnosis, AI and Evolution Patterns:
+- name: Method before tools
+  problem: Diagnosis by guess and restart
+  solution: Scope, timeline, layers and hypotheses tested one at a time
+  section: '18.3'
+  match: troubleshooting
+- name: Collectors as code
+  problem: Telemetry agents configured by hand
+  solution: Collector configuration versioned, tested and rolled out like other code
+  section: '19.3'
+- name: Agents inside guardrails
+  problem: Agents that change infrastructure unsafely
+  solution: Task profiles, forbidden changes enforced by policy, review of destroyed resources
+  section: 20.2, 20.4
+  match: policy
+- name: Weights from the internal registry
+  problem: Model servers that depend on a public hub
+  solution: Model files mirrored, scanned and served from internal storage
+  section: '21.4'
+  match: model registr
+- name: Federated identity everywhere
+  problem: Long-lived keys in pipelines and scripts
+  solution: Workload identity and federation, with an inventory of the few remaining keys
+  section: 22.1, 22.7
+  match: workload identity
+- name: Upgrades as campaigns
+  problem: Tool or provider changes stuck halfway
+  solution: Inventory, automated changes, waves and a closing date
+  section: 23.3, 23.6
+  match: inventory
