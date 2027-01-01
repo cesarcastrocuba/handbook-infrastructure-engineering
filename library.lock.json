@@ -1,5 +1,5 @@
 {
-  "commit": "fd911f1a4bb70dacec256aa273a727f87be564e1",
+  "commit": "4e16f7122ac77c7cc2324edb62ddd1e66e12ae9b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -1827,6 +1827,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The creation of new cloud accounts from a request through an automated pipeline, with guardrails inherited.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.5.1",
       "term": "Account vending"
     },
@@ -1850,6 +1851,7 @@
         "cloud-infrastructure"
       ],
       "definition": "An isolated environment where an agent runs code or commands without access to systems outside the allowed scope.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:8.4.1",
       "term": "Agent sandbox"
     },
@@ -1871,6 +1873,7 @@
         "security"
       ],
       "definition": "A hardened server that administrators pass through to reach servers in a private network.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:2.5.1",
       "term": "Bastion host"
     },
@@ -1879,6 +1882,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A difference between the configuration intended in code and the configuration actually running.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:15.4.3",
       "term": "Drift"
     },
@@ -1887,6 +1891,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The practice of declaring the desired configuration of servers and applying it repeatedly with a tool, so that servers stay consistent and drift is corrected.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:7.1.1",
       "term": "Configuration management"
     },
@@ -1896,6 +1901,7 @@
         "data"
       ],
       "definition": "Standard API through which Kubernetes asks storage drivers to create, attach and snapshot volumes.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:12.1.3",
       "term": "Container Storage Interface"
     },
@@ -1916,6 +1922,7 @@
         "data"
       ],
       "definition": "Kubernetes controller that runs a database, handling deployment, replication, backup and failover.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:12.2.2",
       "term": "Database operator"
     },
@@ -1924,6 +1931,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Infrastructure code that describes the desired end state of resources and leaves the tool to work out the changes needed to reach it.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:5.1.1",
       "term": "Declarative infrastructure code"
     },
@@ -1932,6 +1940,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A container image that packages the tools for working on a repository, so that engineers and pipelines use the same versions.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:1.3.3",
       "term": "Development container"
     },
@@ -1959,6 +1968,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A technology that runs sandboxed programs inside the operating system kernel, triggered by events such as network packets.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:14.3.1",
       "term": "eBPF"
     },
@@ -1991,6 +2001,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A pre-built server image with the operating system, hardening and common agents already installed and configured.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:7.2.1",
       "term": "Golden image"
     },
@@ -1999,6 +2010,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Kubernetes feature that changes the number of replicas of a workload based on observed metrics.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:11.4.1",
       "term": "Horizontal pod autoscaling"
     },
@@ -2019,6 +2031,7 @@
         "architecture"
       ],
       "definition": "The property of an operation that gives the same result whether it runs once or many times.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:5.1.3",
       "term": "Idempotence"
     },
@@ -2027,6 +2040,7 @@
         "cloud-infrastructure"
       ],
       "definition": "An operating system installed and updated as a whole image with a read-only system partition, so that updates are atomic and can be rolled back.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:3.2.1",
       "term": "Image-based operating system"
     },
@@ -2035,6 +2049,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The practice of replacing servers and containers with new ones built from updated images instead of changing them in place.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:1.4.5",
       "term": "Immutable infrastructure"
     },
@@ -2044,6 +2059,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Running a trained model to produce outputs for users or systems.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:22.1.3",
       "term": "Inference"
     },
@@ -2063,6 +2079,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The discipline of building, running and changing compute, storage, networks and platforms through repeatable, tested methods.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:1.1.1",
       "term": "Infrastructure engineering"
     },
@@ -2071,6 +2088,7 @@
         "cloud-infrastructure"
       ],
       "definition": "A reusable package of infrastructure resources with defined inputs and outputs.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:5.4.2",
       "term": "Infrastructure module"
     },
@@ -2079,6 +2097,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The record a declarative infrastructure tool keeps of the resources it manages and their last known properties.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:5.2.1",
       "term": "Infrastructure state"
     },
@@ -2087,6 +2106,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Controller that manages an application or service through custom resources, encoding operational knowledge in code.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:13.1.2",
       "term": "Kubernetes operator"
     },
@@ -2111,6 +2131,7 @@
         "data"
       ],
       "definition": "A storage layer that groups block devices and divides them into volumes that can be resized without repartitioning.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:2.3.2",
       "term": "Logical volume management"
     },
@@ -2120,6 +2141,7 @@
         "security"
       ],
       "definition": "An administrative shell opened on a server through an outbound agent and a service, authorized by identity instead of keys.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:2.5.2",
       "term": "Managed session"
     },
@@ -2129,6 +2151,7 @@
         "security"
       ],
       "definition": "A lightweight virtual machine with a minimal device model that starts in a fraction of a second and gives each workload its own kernel.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:5.4.1",
       "term": "MicroVM"
     },
@@ -2150,6 +2173,7 @@
         "networking"
       ],
       "definition": "Rewriting of packet addresses and ports as they cross a device, with state kept for each flow.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:14.3.4",
       "term": "Network address translation"
     },
@@ -2170,6 +2194,7 @@
         "networking"
       ],
       "definition": "The authoritative record of the intended network: sites, devices, interfaces, addresses, circuits and their relationships.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:13.5.1",
       "term": "Network source of truth"
     },
@@ -2178,6 +2203,7 @@
         "networking"
       ],
       "definition": "Technique that finds the largest packet a network path can carry by using error messages from routers.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:14.3.2",
       "term": "Path MTU discovery"
     },
@@ -2216,6 +2242,7 @@
         "cloud-infrastructure"
       ],
       "definition": "The repeated comparison of desired and actual state, followed by actions that remove the differences.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:9.1.2",
       "term": "Reconciliation loop"
     },
@@ -2229,6 +2256,7 @@
         "DG": "A recovery point objective is the maximum amount of data, measured in time, that may be lost when a data set is recovered."
       },
       "definition": "The maximum data loss, expressed as a time, that a service or data store may suffer in a disaster (RPO).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.1.3",
       "term": "Recovery point objective"
     },
@@ -2242,6 +2270,7 @@
         "DG": "A recovery time objective is the maximum time within which a data set must be restored to a usable state after an incident."
       },
       "definition": "The maximum time allowed to restore a service or data store after a disaster (RTO).",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:2.1.3",
       "term": "Recovery time objective"
     },
@@ -2250,6 +2279,7 @@
         "cloud-infrastructure"
       ],
       "definition": "Manual, repetitive, automatable work that grows with the size of the estate and adds no lasting value.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:1.1.4",
       "term": "Toil"
     },
