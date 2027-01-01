@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; a [label="Agent service"]; o [label="Sandbox\norchestrator"]; v [class="focal", label="MicroVM per task:\nrepository copy,\ntools"]; p [label="Egress proxy:\nallow list"]; t [label="Short-lived,\nscoped token"]; r [label="Results and\nlogs out"]; a -> o; o -> v; v -> p; t -> v; v -> r;
 }

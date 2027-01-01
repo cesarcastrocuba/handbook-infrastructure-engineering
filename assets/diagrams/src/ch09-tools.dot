@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; g [label="Git"]; k [class="focal", label="Cluster GitOps\nagents"]; c [label="Control plane\nfor cloud\nresources"]; t [label="Infrastructure\ncode run\ncontroller"]; o [label="Clusters"]; r [label="Cloud\nresources"]; g -> k; g -> c; g -> t; k -> o; c -> r; t -> r;
 }

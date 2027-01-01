@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; m [class="focal", label="Management\nservice and API"]; h [label="Hypervisor\nhost cluster"]; s [label="Shared or\nhyperconverged\nstorage"]; n [label="Virtual\nnetworks"]; b [label="Backup\nintegration"]; c [label="Infrastructure\ncode provider"]; m -> h; h -> s; h -> n; m -> b; c -> m;
 }

@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; c [label="Code"]; d [class="focal", label="Declarative:\ndesired state"]; i [label="Imperative:\nsteps to run"]; p [label="Tool computes\na plan"]; s [label="Script runs\nsteps in order"]; e [label="Estate"]; c -> d; c -> i; d -> p; i -> s; p -> e; s -> e;
 }

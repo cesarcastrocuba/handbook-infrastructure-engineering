@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; s [label="Store router"]; h [class="focal", label="Colocation hub:\nBGP"]; c [label="Cloud router\nover interconnect"]; v [label="Cloud\nvirtual networks"]; s -> h [label="store prefix"]; h -> c [label="summaries"]; c -> v; v -> c [style=dashed, label="cloud prefixes"]; c -> h [style=dashed];
 }

@@ -31,7 +31,7 @@ code.
 ## 23.1 Refactoring Infrastructure Code {#sec-refactoring}
 
 Refactoring changes code structure without changing real resources. This section describes how it is
-done safely. Figure 23.1 illustrates this section.
+done safely. Figure 23.1 moves code and state while the plan shows no changes.
 
 ![Figure 23.1 — Refactoring without changing resources: code moves, state follows, the plan shows no changes](../../assets/diagrams/rendered/ch23-refactor.png){#fig-23-1 width="100%"}
 
@@ -119,8 +119,7 @@ Decide how state moves are done.
 
 ## 23.2 Tool and Licence Changes {#sec-tool-licence-changes}
 
-Tools change versions, owners and licences. This section describes how to respond. Figure 23.2
-illustrates this section.
+Tools change versions, owners and licences. This section describes how to respond. Figure 23.2 follows a tool change from inventory to a staged move.
 
 ![Figure 23.2 — Responding to a tool change: inventory, options, decision, staged move](../../assets/diagrams/rendered/ch23-toolchange.png){#fig-23-2 width="100%"}
 
@@ -217,8 +216,7 @@ Decide how the infrastructure tool is reviewed.
 
 ## 23.3 Deprecations and Provider Upgrades {#sec-deprecations}
 
-Providers change their APIs and resources. This section describes how to keep up. Figure 23.3
-illustrates this section.
+Providers change their APIs and resources. This section describes how to keep up. Figure 23.3 replaces rare big jumps with steady, tested upgrades in rings.
 
 ![Figure 23.3 — Steady upgrades: automated update requests, tests and rings instead of rare big jumps](../../assets/diagrams/rendered/ch23-upgrades.png){#fig-23-3 width="100%"}
 
@@ -318,7 +316,7 @@ Decide how version updates are merged.
 ## 23.4 Retiring Infrastructure Safely {#sec-retiring}
 
 Infrastructure that is no longer needed should go. This section describes how to remove it safely.
-Figure 23.4 illustrates this section.
+Figure 23.4 sets out the steps of safe retirement.
 
 ![Figure 23.4 — Safe retirement: find, confirm, isolate, back up, remove, record](../../assets/diagrams/rendered/ch23-retire.png){#fig-23-4 width="100%"}
 
@@ -405,8 +403,7 @@ Decide how unused resources are removed.
 
 ## 23.5 Keeping the Codebase Healthy {#sec-codebase-health}
 
-A healthy codebase can change easily. This section describes how to measure and keep it so. Figure
-23.5 illustrates this section.
+A healthy codebase can change easily. This section describes how to measure and keep it so. Figure 23.5 lists the codebase health indicators reviewed regularly.
 
 ![Figure 23.5 — Codebase health indicators reviewed regularly](../../assets/diagrams/rendered/ch23-health.png){#fig-23-5 width="100%"}
 
@@ -522,7 +519,7 @@ non-production, then production, by owner.
 
 **Decisions.** The team made runner images the only place where the tool ran for applies. Root
 modules declared the exact allowed versions. Upgrading a stack was a pull request with a plan
-showing no resource changes. Figure 23.6 illustrates the example.
+showing no resource changes. Figure 23.6 shows the move in rings guarded by version pins and the forgotten runner.
 
 ![Figure 23.6 — The move in rings, with version pins as the guard; dashed: the forgotten runner](../../assets/diagrams/rendered/ch23-move600.png){#fig-23-6 width="100%"}
 

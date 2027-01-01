@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; c [label="Camera upload\nat 12:00"]; l [class="focal", label="Fibre link at\n100 %"]; q [label="Payments in\ndefault class"]; p [label="Payment loss\nand timeouts"]; f1 [label="Classify by\napplication, not port"]; f2 [label="Uploads at night,\nrate-limited"]; c -> l; q -> l; l -> p; f1 -> q [style=dashed]; f2 -> c [style=dashed];
 }

@@ -30,7 +30,7 @@ conclusions.
 ## 19.1 A Diagnostic Method {#sec-diagnostic-method}
 
 A method keeps diagnosis systematic under pressure. This section adapts Chapter 18's method to
-hosts, nodes and clusters. Figure 19.1 illustrates this section.
+hosts, nodes and clusters. Figure 19.1 sets out the diagnosis steps from what changed to verification.
 
 ![Figure 19.1 — Infrastructure diagnosis: what changed, resource checks, component checks, correlate, verify](../../assets/diagrams/rendered/ch19-diag.png){#fig-19-1 width="100%"}
 
@@ -122,7 +122,7 @@ Decide how changes are tracked for diagnosis.
 ## 19.2 Metrics, Logs and Traces for Infrastructure {#sec-signals}
 
 Each kind of signal answers different questions. This section describes what infrastructure teams
-collect. Figure 19.2 illustrates this section.
+collect. Figure 19.2 pairs each telemetry signal with its question.
 
 ![Figure 19.2 — Telemetry signals for infrastructure and the question each answers](../../assets/diagrams/rendered/ch19-signals.png){#fig-19-2 width="100%"}
 
@@ -213,7 +213,7 @@ Decide how long infrastructure telemetry is kept.
 ## 19.3 OpenTelemetry Collectors as Code {#sec-collectors}
 
 Telemetry should be collected the same way everywhere. This section describes collectors managed as
-code. Figure 19.3 illustrates this section.
+code. Figure 19.3 shows one configuration source, agents on nodes and gateways per region.
 
 ![Figure 19.3 — Collectors as code: one configuration source, agents on nodes, gateways per region](../../assets/diagrams/rendered/ch19-otel.png){#fig-19-3 width="100%"}
 
@@ -312,8 +312,7 @@ Decide how telemetry is collected.
 
 ## 19.4 Monitoring Tools {#sec-monitoring-tools}
 
-Many tools store and show telemetry. This section describes the categories and how to choose. Figure
-19.4 illustrates this section.
+Many tools store and show telemetry. This section describes the categories and how to choose. Figure 19.4 groups the monitoring tools behind the collectors.
 
 ![Figure 19.4 — Monitoring tool categories behind the collectors](../../assets/diagrams/rendered/ch19-montools.png){#fig-19-4 width="100%"}
 
@@ -413,7 +412,7 @@ Decide where infrastructure telemetry is stored.
 ## 19.5 AI-Assisted Diagnosis {#sec-ai-diagnosis}
 
 AI assistants can read telemetry faster than people. This section describes how to use them safely.
-Figure 19.5 illustrates this section.
+Figure 19.5 shows the assistant reading telemetry through tools while people verify and act.
 
 ![Figure 19.5 — AI-assisted diagnosis: the assistant reads telemetry through tools; people verify and act](../../assets/diagrams/rendered/ch19-aidiag.png){#fig-19-5 width="100%"}
 
@@ -534,7 +533,7 @@ suggested raising pod memory limits.
 
 **Decisions.** The engineer compared failing and stable nodes rather than following the first
 suggestion. Every failing node ran the new node image with a new kernel and a new security agent
-version. The team rolled the pool back to the previous image. Figure 19.6 illustrates the example.
+version. The team rolled the pool back to the previous image. Figure 19.6 shows how comparison by image found the cause the summary missed.
 
 ![Figure 19.6 — From symptom to cause: comparison by image found what the summary missed](../../assets/diagrams/rendered/ch19-restart.png){#fig-19-6 width="100%"}
 
