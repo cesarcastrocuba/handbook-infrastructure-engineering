@@ -516,9 +516,9 @@ plugin's migration mode to run both plugins side by side.
 : The retailer's network plugin change before and after
 
 **Decisions.** The team kept the host firewall in nftables and moved pod traffic to eBPF. It
-migrated the second region first, then the primary region, one node pool per night. Figure 15.6 follows the migration from sandbox to production node pools.
+migrated the second region first, then the primary region, one node pool per night. Figure 15.6 follows the plugin migration from non-production to production node pools and the monitoring agent failure found on the way.
 
-![Figure 15.6 — The migration path: sandbox, rebuild of non-production, node pools in production](../../assets/diagrams/rendered/ch15-ebpfmig.png){#fig-15-6 width="100%"}
+![Figure 15.6 — The migration path: non-production first, then production one node pool a night, with the failure found on the way](../../assets/diagrams/rendered/ch15-ebpfmig.png){#fig-15-6 width="100%"}
 
 **Failure scenario.** In non-production, a third-party monitoring agent wrote its own iptables rules
 to capture traffic. Under the new plugin those rules intercepted pod traffic, and two services lost
