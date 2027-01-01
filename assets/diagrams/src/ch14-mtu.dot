@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; e [label="Ethernet MTU\n1,500 bytes"]; p [label="Carrier tunnel\noverhead (about\n30 bytes)"]; i [label="IPsec tunnel\noverhead"]; m [class="focal", label="Path MTU\nabout 1,400 bytes"]; t [label="TCP MSS must\nbe smaller still"]; e -> p; p -> i; i -> m; m -> t;
+digraph G {
+ rankdir=LR;
+ e [class="titled", label="Ethernet MTU\n1,500 bytes"];
+ o [class="titled", label="Tunnel and\noverlay headers\nsubtract bytes"];
+ p [class="focal titled", label="Path MTU\nthe smallest link\non the path"];
+ m [class="titled", label="TCP MSS\nannounced or\nclamped below it"];
+ e -> o; o -> p; p -> m;
+ p -> e [style=dashed, label="ICMP packet too big:\nmust not be dropped"];
 }

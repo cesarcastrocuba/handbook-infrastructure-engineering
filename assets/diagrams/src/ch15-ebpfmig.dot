@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Sandbox: four\nweeks of tests"]; n [label="Non-production:\nrebuilt from code"]; p2 [label="Production second\nregion: node pool\nper night"]; p1 [class="focal", label="Production primary\nregion"]; a [label="Agent writing its\nown iptables rules\nreplaced"]; s -> n; n -> p2; p2 -> p1; n -> a [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ n [class="titled", label="Non-production\nnew plugin"];
+ f [class="titled", label="Failure\nmonitoring agent's own\niptables rules: two services\nlost connections 20 min"];
+ r [class="titled", label="Fix\nagent replaced by\nthe plugin's flow records"];
+ p2 [class="titled", label="Production second region\none node pool per night"];
+ p1 [class="focal titled", label="Production primary region\nfour shared clusters\nby month 18"];
+ n -> f [style=dashed]; f -> r [style=dashed]; n -> p2; r -> p2 [style=dashed]; p2 -> p1;
+ {rank=same; n; f}
 }

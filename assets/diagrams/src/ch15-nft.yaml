@@ -1,0 +1,8 @@
+type: steps
+title: Netfilter hooks on a packet's path
+alt: A packet passes prerouting with destination translation, the routing decision, input or forward with filter rules and connection tracking, then postrouting with source translation.
+items:
+  - {label: Prerouting, text: "destination translation"}
+  - {label: Routing decision, text: "local or forward"}
+  - {label: Input or forward, text: "filter rules, connection tracking", highlight: true}
+  - {label: Postrouting, text: "source translation"}

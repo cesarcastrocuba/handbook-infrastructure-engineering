@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="SYN"]; b [label="SYN-ACK"]; c [label="ACK:\nconnection open"]; d [class="focal", label="Data and\nacknowledgements,\nwindow grows"]; e [label="FIN or RST:\nclose"]; a -> b; b -> c; c -> d; d -> e;
-}

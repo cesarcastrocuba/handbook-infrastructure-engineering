@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; k [label="Kubelet creates\npod sandbox"]; c [class="focal", label="CNI plugin"]; i [label="Interface and\naddress in pod"]; r [label="Routes and\nrules on node"]; p [label="Policy and\nservice handling"]; k -> c; c -> i; c -> r; c -> p;
+digraph G {
+ rankdir=LR;
+ k [class="titled", label="Kubelet and runtime\ncreate the pod sandbox"];
+ c [class="focal titled", label="CNI plugin\nadd, delete, check"];
+ a [class="titled", label="Address management\nrange per node from\nthe cluster's /16"];
+ i [class="titled", label="Interface, routes,\npolicy and encryption"];
+ k -> c; c -> a; c -> i; c -> k [style=dashed, label="result"];
 }

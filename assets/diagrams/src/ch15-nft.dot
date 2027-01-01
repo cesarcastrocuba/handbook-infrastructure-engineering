@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Packet in"]; pr [label="Prerouting:\naddress translation"]; r [label="Routing\ndecision"]; f [class="focal", label="Input or forward:\nfilter rules"]; po [label="Postrouting:\nsource translation"]; o [label="Packet out"]; i -> pr; pr -> r; r -> f; f -> po; po -> o;
-}
