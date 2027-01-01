@@ -1,0 +1,8 @@
+type: cycle
+title: A restore drill cycle
+alt: Plan the scope, restore into a fresh, isolated cluster, verify data and transactions, measure against recovery objectives and fix gaps; from year 2 the retailer restored one volume and one namespace each month and the shared production cluster each quarter, with results sent to the risk team.
+items:
+  - {label: Plan, text: "monthly volume and namespace; quarterly cluster"}
+  - {label: Restore, text: "fresh, isolated cluster", highlight: true}
+  - {label: Verify, text: "counts, an order placed"}
+  - {label: Measure and fix, text: "results to the risk team"}

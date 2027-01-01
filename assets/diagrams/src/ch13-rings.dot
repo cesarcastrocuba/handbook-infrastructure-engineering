@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Ring 0: sandbox\nclusters"]; n [label="Ring 1:\nnon-production"]; p2 [label="Ring 2: production,\nsecond region"]; p1 [class="focal", label="Ring 3: production,\nprimary region"]; e [label="Ring 4: store\nclusters in waves"]; s -> n; n -> p2; p2 -> p1; p1 -> e;
-}

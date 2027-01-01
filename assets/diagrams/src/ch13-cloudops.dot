@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [label="Team"]; p [label="Infrastructure\ncode pipeline"]; k [label="Custom resource\nin the cluster"]; c [class="focal", label="Cloud\ncontroller"]; d [label="Cloud\ndatabase"]; t -> p; t -> k; k -> c; p -> d; c -> d;
+digraph G {
+ rankdir=TB; newrank=true;
+ t [label="Team"];
+ p [class="focal titled", label="Infrastructure code pipeline\nplans reviewed before apply;\ndatabases and networks"];
+ k [class="titled", label="Custom resource in the cluster\ncontroller reconciles continuously;\nqueues and buckets, development only"];
+ d [class="titled", label="Cloud resources"];
+ t -> p; t -> k; p -> d; k -> d;
+ {rank=same; p; k}
 }

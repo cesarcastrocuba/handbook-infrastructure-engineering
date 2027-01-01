@@ -1,3 +1,13 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Cluster from code\nin second region"]; a [label="Add-ons: storage\ndriver first"]; k [label="Keys replicated\nto second region"]; s [class="focal", label="Snapshots of all\nclasses copied"]; w [label="Workloads\nrestored and checked"]; c -> a; a -> k; k -> s; s -> w; c -> w [style=dashed, label="started too early"];
+digraph G {
+ rankdir=TB; newrank=true;
+ subgraph cluster_prep { label="Prepared before the drill"; style="rounded,dashed";
+  k [class="titled", label="Keys for cluster secrets\nreplicated to the\nsecond region"];
+  s [class="titled", label="Snapshots of every class\ncopied across regions"];
+ }
+ c [class="titled", label="Cluster from code\nsecond region"];
+ a [class="titled", label="Add-ons\nstorage driver ready first"];
+ w [class="focal titled", label="Workloads restored, checked\nmonth 25: 2 h 40 min,\nwithin the 4-hour objective"];
+ c -> a; a -> w; k -> w [style=dotted]; s -> w [style=dotted];
+ c -> w [style=dashed, label="first drill:\ntoo early"];
+ {rank=same; c; k}
 }

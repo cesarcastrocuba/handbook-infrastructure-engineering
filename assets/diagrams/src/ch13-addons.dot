@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; n [label="Networking:\nnetwork plugin,\nDNS, gateway"]; s [label="Storage drivers\nand snapshots"]; c [class="focal", label="Security: policies,\ncertificates,\nsecrets"]; o [label="Observability:\ncollectors, metrics"]; g [label="GitOps agent\nand autoscalers"]; n -> s; s -> c; c -> o; o -> g;
-}
