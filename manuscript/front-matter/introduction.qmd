@@ -80,7 +80,7 @@ The chapters are grouped in five parts, each answering one question.
 - **Part III (Chapters 10–13)** covers Kubernetes internals, workloads and autoscaling, storage, backup and restore, and extending and operating clusters.
 - **Part IV (Chapters 14–18)** covers TCP/IP, Linux and container networking, networks as code, DNS, proxies, VPNs and certificates, and network monitoring and troubleshooting.
 - **Part V (Chapters 19–23)** covers diagnosis, AI-assisted engineering, infrastructure for self-hosted models and agents, identity, secrets and hardening, and the evolution of infrastructure code.
-- **Conclusions** draw the principles together. **Appendices A–D** provide the worked cases with the canonical facts, artifact templates, reference models and a review checklist. **Appendices E–H** provide patterns and anti-patterns, a decision catalog, the standards cited and the glossary. **References** list the sources.
+- **Conclusions** draw the principles together. **Appendices A–D** provide the worked cases with the canonical facts, artifact templates, reference models and a review checklist. **Appendices E–H** provide patterns and anti-patterns, a decision catalog, the standards cited and the glossary. **Appendix I** answers the review questions. **References** list the sources.
 
 Every chapter follows the same anatomy. It opens with when to use it and a key takeaway. Its sections are made of units that say what a concept is, what it is for, what it includes and why it is needed. Each section adds an example, a common pitfall and a decision table. A worked example with a failure, a review checklist, a chapter review and further reading close the chapter.
 

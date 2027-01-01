@@ -11,7 +11,7 @@
 | Date | December 2026 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
-| Scope | The Infrastructure Engineer Role, Chapters 1–23, Conclusions, Appendices A–H and References |
+| Scope | The Infrastructure Engineer Role, Chapters 1–23, Conclusions, Appendices A–I and References |
 | Companion works | The architecture, security, AI and data trilogies, and the sibling books of this series, *Enterprise Cloud Strategy Handbook* and *Cloud and Network Architecture Handbook*; all are cross-referenced rather than repeated |
 | Review cycle | At least every six months, and whenever a referenced standard, tool or provider service changes materially |
 
