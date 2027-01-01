@@ -32,7 +32,7 @@ shared and measured. All model traffic still passes through the model gateway.
 Accelerators need special nodes and software. This section describes how they are provided on
 Kubernetes.
 
-![Figure 21.1 — An accelerator node: hardware, driver, container toolkit and device plugin, managed by an operator](../../assets/diagrams/rendered/ch21-gpu.png){#fig-21-1 width="46%"}
+![Figure 21.1 — An accelerator node: hardware, driver, container toolkit and device plugin, managed by an operator](../../assets/diagrams/rendered/ch21-gpu.png){#fig-21-1 width="100%"}
 
 ### 21.1.1 Accelerator Node Pools
 
@@ -134,7 +134,7 @@ Decide how accelerators are shared.
 
 Models are served by specialized engines. This section describes how they run on clusters.
 
-![Figure 21.2 — Serving an open-weight model: gateway, serving engine pods on accelerator nodes, weights from storage](../../assets/diagrams/rendered/ch21-serve.png){#fig-21-2 width="46%"}
+![Figure 21.2 — Serving an open-weight model: gateway, serving engine pods on accelerator nodes, weights from storage](../../assets/diagrams/rendered/ch21-serve.png){#fig-21-2 width="100%"}
 
 ### 21.2.1 Serving Engines
 
@@ -235,7 +235,7 @@ Decide how open-weight models are served.
 Agents that run code need isolation. This section describes sandboxes for agents on clusters and
 microVMs.
 
-![Figure 21.3 — Isolation options for agent code, from weakest to strongest](../../assets/diagrams/rendered/ch21-sandbox.png){#fig-21-3 width="26%"}
+![Figure 21.3 — Isolation options for agent code, from weakest to strongest](../../assets/diagrams/rendered/ch21-sandbox.png){#fig-21-3 width="100%"}
 
 ### 21.3.1 Why Agents Need Sandboxes
 
@@ -331,7 +331,7 @@ Decide where agents run code.
 
 Model weights are large files. This section describes how to store and distribute them.
 
-![Figure 21.4 — Getting weights to serving pods quickly: registry, regional storage, node cache](../../assets/diagrams/rendered/ch21-weights.png){#fig-21-4 width="26%"}
+![Figure 21.4 — Getting weights to serving pods quickly: registry, regional storage, node cache](../../assets/diagrams/rendered/ch21-weights.png){#fig-21-4 width="100%"}
 
 ### 21.4.1 Model Registries
 
@@ -529,7 +529,7 @@ still pulled them from the public hub.
 **Decisions.** The team kept the catalogue model as fallback through the gateway. It scaled serving
 on queue length and ran large batches at night on spot capacity with checkpoints.
 
-![Figure 21.6 — Serving the open-weight model; dashed: the first start path that was too slow](../../assets/diagrams/rendered/ch21-openweight.png){#fig-21-6 width="77%"}
+![Figure 21.6 — Serving the open-weight model; dashed: the first start path that was too slow](../../assets/diagrams/rendered/ch21-openweight.png){#fig-21-6 width="100%"}
 
 **Failure scenario.** In the first week, replicas downloaded weights from the public hub at each
 start, taking 25 minutes. A Monday batch scaled up, new replicas were still downloading, and the

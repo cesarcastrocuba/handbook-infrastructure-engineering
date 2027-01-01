@@ -31,7 +31,7 @@ everything. Emergency changes have a defined path that ends back in Git.
 
 GitOps rests on a simple loop. This section describes the loop and the principles behind it.
 
-![Figure 9.1 — A reconciliation loop: observe, compare with Git, act, repeat](../../assets/diagrams/rendered/ch09-loop.png){#fig-9-1 width="47%"}
+![Figure 9.1 — A reconciliation loop: observe, compare with Git, act, repeat](../../assets/diagrams/rendered/ch09-loop.png){#fig-9-1 width="100%"}
 
 ### 9.1.1 GitOps
 
@@ -125,7 +125,7 @@ Decide how changes reach clusters.
 Several tools implement GitOps for Kubernetes and beyond. This section describes what they do and
 how to run them.
 
-![Figure 9.2 — GitOps agents for clusters, control planes for cloud resources, and run controllers for infrastructure code](../../assets/diagrams/rendered/ch09-tools.png){#fig-9-2 width="67%"}
+![Figure 9.2 — GitOps agents for clusters, control planes for cloud resources, and run controllers for infrastructure code](../../assets/diagrams/rendered/ch09-tools.png){#fig-9-2 width="100%"}
 
 ### 9.2.1 Cluster GitOps Agents
 
@@ -230,7 +230,7 @@ Decide how GitOps agents are deployed.
 Changes must move from test to production in a controlled way. This section describes how promotion
 works in GitOps.
 
-![Figure 9.3 — Promotion as a change of version in each environment's folder, one pull request at a time](../../assets/diagrams/rendered/ch09-promotion.png){#fig-9-3 width="43%"}
+![Figure 9.3 — Promotion as a change of version in each environment's folder, one pull request at a time](../../assets/diagrams/rendered/ch09-promotion.png){#fig-9-3 width="100%"}
 
 ### 9.3.1 Environment Folders
 
@@ -320,7 +320,7 @@ Decide how changes move to production.
 If an environment cannot be rebuilt from code, something lives outside it. This section describes
 how rebuilds work and how to test them.
 
-![Figure 9.4 — Rebuilding an environment: foundations, platforms, add-ons, then workloads and data, all from code and backups](../../assets/diagrams/rendered/ch09-rebuild.png){#fig-9-4 width="24%"}
+![Figure 9.4 — Rebuilding an environment: foundations, platforms, add-ons, then workloads and data, all from code and backups](../../assets/diagrams/rendered/ch09-rebuild.png){#fig-9-4 width="100%"}
 
 ### 9.4.1 Rebuild Order
 
@@ -414,7 +414,7 @@ Decide how often environments are rebuilt.
 Incidents sometimes need changes faster than a review. This section describes how to make them
 without breaking the model.
 
-![Figure 9.5 — An emergency change path that ends back in Git](../../assets/diagrams/rendered/ch09-emergency.png){#fig-9-5 width="48%"}
+![Figure 9.5 — An emergency change path that ends back in Git](../../assets/diagrams/rendered/ch09-emergency.png){#fig-9-5 width="100%"}
 
 ### 9.5.1 Fast-Track Changes
 
@@ -521,7 +521,7 @@ first, then two or three each month. The bootstrap became a pipeline stored in t
 masked copy refreshed weekly. The rebuild ran on the first Monday of each month and its duration was
 a team measure.
 
-![Figure 9.6 — The retailer's monthly test rebuild from the vault. Dashed: the hidden dependency found in month 16](../../assets/diagrams/rendered/ch09-testrebuild.png){#fig-9-6 width="47%"}
+![Figure 9.6 — The retailer's monthly test rebuild from the vault. Dashed: the hidden dependency found in month 16](../../assets/diagrams/rendered/ch09-testrebuild.png){#fig-9-6 width="100%"}
 
 **Failure scenario.** In month 16 the rebuild passed, but a check found that two add-ons had pulled
 images from the production registry. Their manifests named the registry directly instead of using

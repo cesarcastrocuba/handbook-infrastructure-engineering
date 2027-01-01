@@ -32,7 +32,7 @@ removes drift by design.
 Configuration management tools keep servers in a declared state. This section describes how they
 work and where they still fit.
 
-![Figure 7.1 — Configuration management: a declared state applied to many servers, with reports of changes and failures](../../assets/diagrams/rendered/ch07-cm.png){#fig-7-1 width="50%"}
+![Figure 7.1 — Configuration management: a declared state applied to many servers, with reports of changes and failures](../../assets/diagrams/rendered/ch07-cm.png){#fig-7-1 width="100%"}
 
 ### 7.1.1 Configuration Management
 
@@ -134,7 +134,7 @@ Decide how long-lived servers are kept configured.
 A golden image carries configuration into the server before it starts. This section describes golden
 images and how to keep them few and fresh.
 
-![Figure 7.2 — A golden image built from a base and roles, then used on every platform](../../assets/diagrams/rendered/ch07-golden.png){#fig-7-2 width="63%"}
+![Figure 7.2 — A golden image built from a base and roles, then used on every platform](../../assets/diagrams/rendered/ch07-golden.png){#fig-7-2 width="100%"}
 
 ### 7.2.1 Golden Images
 
@@ -228,7 +228,7 @@ Decide how much goes into a golden image.
 Images need the same pipelines as code. This section describes how images are built, tested and
 published.
 
-![Figure 7.3 — An image pipeline: build from code, test, scan, publish to each platform's catalogue](../../assets/diagrams/rendered/ch07-pipeline.png){#fig-7-3 width="22%"}
+![Figure 7.3 — An image pipeline: build from code, test, scan, publish to each platform's catalogue](../../assets/diagrams/rendered/ch07-pipeline.png){#fig-7-3 width="100%"}
 
 ### 7.3.1 Image Builds from Code
 
@@ -330,7 +330,7 @@ Decide how image versions reach production.
 Operating system images can be defined and versioned like application code. This section describes
 how.
 
-![Figure 7.4 — One operating system definition in Git producing several output formats](../../assets/diagrams/rendered/ch07-osascode.png){#fig-7-4 width="65%"}
+![Figure 7.4 — One operating system definition in Git producing several output formats](../../assets/diagrams/rendered/ch07-osascode.png){#fig-7-4 width="100%"}
 
 ### 7.4.1 Definitions as Code
 
@@ -421,7 +421,7 @@ Decide how operating system images are defined.
 Immutable servers are replaced instead of changed. This section describes how to run them and what
 they need.
 
-![Figure 7.5 — Changing an immutable server group: new instances from a new image replace the old ones](../../assets/diagrams/rendered/ch07-immutable.png){#fig-7-5 width="24%"}
+![Figure 7.5 — Changing an immutable server group: new instances from a new image replace the old ones](../../assets/diagrams/rendered/ch07-immutable.png){#fig-7-5 width="100%"}
 
 ### 7.5.1 Immutable Servers
 
@@ -531,7 +531,7 @@ image builder.
 cloud, the colocation hypervisor and a store test node before promotion. Package repositories were
 snapshotted for each build.
 
-![Figure 7.6 — The retailer's single image pipeline: one repository, one pipeline, four targets. Dashed: the data source missing on one platform](../../assets/diagrams/rendered/ch07-onepipe.png){#fig-7-6 width="92%"}
+![Figure 7.6 — The retailer's single image pipeline: one repository, one pipeline, four targets. Dashed: the data source missing on one platform](../../assets/diagrams/rendered/ch07-onepipe.png){#fig-7-6 width="100%"}
 
 **Failure scenario.** In month 15 the first colocation virtual machines from the new pipeline
 started without host names or network settings. The first-boot tool had no data source enabled for

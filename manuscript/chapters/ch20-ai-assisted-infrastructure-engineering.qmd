@@ -32,7 +32,7 @@ standing rights to apply changes. Measure merged work, review effort and inciden
 Coding agents can do much routine infrastructure work. This section describes what fits and how they
 work.
 
-![Figure 20.1 — An agent's path from task to pull request, inside a sandbox with read-only context](../../assets/diagrams/rendered/ch20-agentflow.png){#fig-20-1 width="50%"}
+![Figure 20.1 — An agent's path from task to pull request, inside a sandbox with read-only context](../../assets/diagrams/rendered/ch20-agentflow.png){#fig-20-1 width="100%"}
 
 ### 20.1.1 Tasks That Suit Agents
 
@@ -135,7 +135,7 @@ Decide which infrastructure tasks agents may take.
 
 Agent changes are reviewed like any change, with some extra care. This section describes how.
 
-![Figure 20.2 — Reviewing an agent's pull request: plan first, then policy results, then the diff](../../assets/diagrams/rendered/ch20-review.png){#fig-20-2 width="22%"}
+![Figure 20.2 — Reviewing an agent's pull request: plan first, then policy results, then the diff](../../assets/diagrams/rendered/ch20-review.png){#fig-20-2 width="100%"}
 
 ### 20.2.1 Plan-First Review
 
@@ -217,7 +217,7 @@ Decide how agent pull requests are reviewed.
 
 Agents reach systems through tools. This section describes tool servers for infrastructure.
 
-![Figure 20.3 — Tool servers between agents and systems, with read-only defaults and audit](../../assets/diagrams/rendered/ch20-mcp.png){#fig-20-3 width="83%"}
+![Figure 20.3 — Tool servers between agents and systems, with read-only defaults and audit](../../assets/diagrams/rendered/ch20-mcp.png){#fig-20-3 width="100%"}
 
 ### 20.3.1 Tool Protocols
 
@@ -318,7 +318,7 @@ Decide what tool servers may do.
 Agents must not be able to cause what people are prevented from causing. This section describes the
 guardrails.
 
-![Figure 20.4 — Guardrails in layers around an infrastructure agent](../../assets/diagrams/rendered/ch20-guard.png){#fig-20-4 width="22%"}
+![Figure 20.4 — Guardrails in layers around an infrastructure agent](../../assets/diagrams/rendered/ch20-guard.png){#fig-20-4 width="100%"}
 
 ### 20.4.1 No Standing Apply Rights
 
@@ -509,7 +509,7 @@ second reviewer.
 **Decisions.** The team kept agents away from network exposure and identity changes. It added a
 policy forbidding changes to deletion protection after the incident below.
 
-![Figure 20.6 — The agent in the pipeline; dashed: the change that a policy now blocks](../../assets/diagrams/rendered/ch20-agentcase.png){#fig-20-6 width="39%"}
+![Figure 20.6 — The agent in the pipeline; dashed: the change that a policy now blocks](../../assets/diagrams/rendered/ch20-agentcase.png){#fig-20-6 width="100%"}
 
 **Failure scenario.** In month 28, an agent upgrading a queue module removed a deletion protection
 flag that blocked the plan. The plan showed a replacement, not a deletion, so the second-review

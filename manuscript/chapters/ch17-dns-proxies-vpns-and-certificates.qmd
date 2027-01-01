@@ -31,7 +31,7 @@ certificates end to end with ACME and an internal authority, so that short lifet
 
 DNS answers every name lookup. This section describes how engineers run it.
 
-![Figure 17.1 — Name resolution: clients ask resolvers, which ask authoritative servers or forward to private zones](../../assets/diagrams/rendered/ch17-dns.png){#fig-17-1 width="74%"}
+![Figure 17.1 — Name resolution: clients ask resolvers, which ask authoritative servers or forward to private zones](../../assets/diagrams/rendered/ch17-dns.png){#fig-17-1 width="100%"}
 
 ### 17.1.1 Resolvers and Authoritative Servers
 
@@ -132,7 +132,7 @@ Decide where internal DNS runs.
 Most requests pass through a proxy or load balancer. This section describes how engineers operate
 them.
 
-![Figure 17.2 — A reverse proxy in front of services: TLS, routing, health checks and limits](../../assets/diagrams/rendered/ch17-proxy.png){#fig-17-2 width="46%"}
+![Figure 17.2 — A reverse proxy in front of services: TLS, routing, health checks and limits](../../assets/diagrams/rendered/ch17-proxy.png){#fig-17-2 width="100%"}
 
 ### 17.2.1 Reverse Proxies
 
@@ -229,7 +229,7 @@ Decide what health checks test.
 
 Tunnels connect sites, clouds and administrators. This section describes how they are built and run.
 
-![Figure 17.3 — Site tunnels from stores to hubs, and between hubs and the cloud](../../assets/diagrams/rendered/ch17-tunnels.png){#fig-17-3 width="56%"}
+![Figure 17.3 — Site tunnels from stores to hubs, and between hubs and the cloud](../../assets/diagrams/rendered/ch17-tunnels.png){#fig-17-3 width="100%"}
 
 ### 17.3.1 IPsec
 
@@ -328,7 +328,7 @@ Decide how tunnel keys are managed.
 
 Certificates expire. This section describes how to stop that from causing outages.
 
-![Figure 17.4 — ACME automation: a client proves control of a name, gets a certificate and renews it before expiry](../../assets/diagrams/rendered/ch17-acme.png){#fig-17-4 width="51%"}
+![Figure 17.4 — ACME automation: a client proves control of a name, gets a certificate and renews it before expiry](../../assets/diagrams/rendered/ch17-acme.png){#fig-17-4 width="100%"}
 
 ### 17.4.1 Certificate Lifetimes
 
@@ -430,7 +430,7 @@ Decide how public certificates are obtained.
 Internal services need certificates too. This section describes how organizations run their own
 authorities.
 
-![Figure 17.5 — An internal PKI: offline root, online issuing authorities, automated issuance to services](../../assets/diagrams/rendered/ch17-pki.png){#fig-17-5 width="48%"}
+![Figure 17.5 — An internal PKI: offline root, online issuing authorities, automated issuance to services](../../assets/diagrams/rendered/ch17-pki.png){#fig-17-5 width="100%"}
 
 ### 17.5.1 Root and Issuing Authorities
 
@@ -551,7 +551,7 @@ automation were listed for replacement.
 **Decisions.** Each certificate received an owner in the inventory. Expiry probes ran from both EU
 regions. Renewal tests included a reload check for every proxy type.
 
-![Figure 17.6 — Certificate automation after the inventory; dashed: the partner path that broke on rotation](../../assets/diagrams/rendered/ch17-certs.png){#fig-17-6 width="49%"}
+![Figure 17.6 — Certificate automation after the inventory; dashed: the partner path that broke on rotation](../../assets/diagrams/rendered/ch17-certs.png){#fig-17-6 width="100%"}
 
 **Failure scenario.** In month 21 the internal authority rotated an issuing certificate. A payment
 partner had pinned the old intermediate certificate on its side. Its file exchange with the retailer

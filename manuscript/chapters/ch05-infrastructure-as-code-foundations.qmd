@@ -31,7 +31,7 @@ and boring.
 
 Infrastructure code comes in two styles. This section explains each and where it fits.
 
-![Figure 5.1 — Declarative and imperative styles: describing the end state versus listing the steps](../../assets/diagrams/rendered/ch05-styles.png){#fig-5-1 width="43%"}
+![Figure 5.1 — Declarative and imperative styles: describing the end state versus listing the steps](../../assets/diagrams/rendered/ch05-styles.png){#fig-5-1 width="100%"}
 
 ### 5.1.1 Declarative Code
 
@@ -124,7 +124,7 @@ Decide which style each kind of work uses.
 Declarative tools must know what they manage. This section describes state, how to protect it and
 how to find drift.
 
-![Figure 5.2 — Three views of a resource: code, state and reality; drift is any difference between them](../../assets/diagrams/rendered/ch05-state.png){#fig-5-2 width="69%"}
+![Figure 5.2 — Three views of a resource: code, state and reality; drift is any difference between them](../../assets/diagrams/rendered/ch05-state.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 State
 
@@ -216,7 +216,7 @@ Decide where infrastructure state lives.
 Many tools can describe infrastructure. This section compares them on what matters for an
 enterprise.
 
-![Figure 5.3 — Infrastructure code tools by scope: one provider or many, configuration language or programming language](../../assets/diagrams/rendered/ch05-tools.png){#fig-5-3 width="97%"}
+![Figure 5.3 — Infrastructure code tools by scope: one provider or many, configuration language or programming language](../../assets/diagrams/rendered/ch05-tools.png){#fig-5-3 width="100%"}
 
 ### 5.3.1 Multi-Provider Tools
 
@@ -322,7 +322,7 @@ Decide the default infrastructure code tool.
 Tools reach platforms through providers and reuse patterns through modules. This section describes
 both.
 
-![Figure 5.4 — Modules package resources behind an interface; stacks compose modules for one environment](../../assets/diagrams/rendered/ch05-modules.png){#fig-5-4 width="23%"}
+![Figure 5.4 — Modules package resources behind an interface; stacks compose modules for one environment](../../assets/diagrams/rendered/ch05-modules.png){#fig-5-4 width="100%"}
 
 ### 5.4.1 Providers
 
@@ -523,7 +523,7 @@ was cleaned before merging, and a plan with no changes was the acceptance test.
 reported drift to owners. Emergency console changes required a follow-up pull request within two
 working days.
 
-![Figure 5.6 — The import programme: batches by account, with console access removed after each. Dashed: the failure found in the first batch](../../assets/diagrams/rendered/ch05-import.png){#fig-5-6 width="46%"}
+![Figure 5.6 — The import programme: batches by account, with console access removed after each. Dashed: the failure found in the first batch](../../assets/diagrams/rendered/ch05-import.png){#fig-5-6 width="100%"}
 
 **Failure scenario.** In the first batch an engineer cleaned generated code by removing properties
 that matched provider defaults. One property was a DNS record's time to live, whose provider default

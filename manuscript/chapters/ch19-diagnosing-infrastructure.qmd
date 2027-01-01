@@ -32,7 +32,7 @@ conclusions.
 A method keeps diagnosis systematic under pressure. This section adapts Chapter 18's method to
 hosts, nodes and clusters.
 
-![Figure 19.1 — Infrastructure diagnosis: what changed, resource checks, component checks, correlate, verify](../../assets/diagrams/rendered/ch19-diag.png){#fig-19-1 width="28%"}
+![Figure 19.1 — Infrastructure diagnosis: what changed, resource checks, component checks, correlate, verify](../../assets/diagrams/rendered/ch19-diag.png){#fig-19-1 width="100%"}
 
 ### 19.1.1 Start with Change
 
@@ -215,7 +215,7 @@ Decide how long infrastructure telemetry is kept.
 Telemetry should be collected the same way everywhere. This section describes collectors managed as
 code.
 
-![Figure 19.3 — Collectors as code: one configuration source, agents on nodes, gateways per region](../../assets/diagrams/rendered/ch19-otel.png){#fig-19-3 width="32%"}
+![Figure 19.3 — Collectors as code: one configuration source, agents on nodes, gateways per region](../../assets/diagrams/rendered/ch19-otel.png){#fig-19-3 width="100%"}
 
 ### 19.3.1 The OpenTelemetry Collector
 
@@ -314,7 +314,7 @@ Decide how telemetry is collected.
 
 Many tools store and show telemetry. This section describes the categories and how to choose.
 
-![Figure 19.4 — Monitoring tool categories behind the collectors](../../assets/diagrams/rendered/ch19-montools.png){#fig-19-4 width="86%"}
+![Figure 19.4 — Monitoring tool categories behind the collectors](../../assets/diagrams/rendered/ch19-montools.png){#fig-19-4 width="100%"}
 
 ### 19.4.1 Metrics Stores
 
@@ -413,7 +413,7 @@ Decide where infrastructure telemetry is stored.
 
 AI assistants can read telemetry faster than people. This section describes how to use them safely.
 
-![Figure 19.5 — AI-assisted diagnosis: the assistant reads telemetry through tools; people verify and act](../../assets/diagrams/rendered/ch19-aidiag.png){#fig-19-5 width="49%"}
+![Figure 19.5 — AI-assisted diagnosis: the assistant reads telemetry through tools; people verify and act](../../assets/diagrams/rendered/ch19-aidiag.png){#fig-19-5 width="100%"}
 
 ### 19.5.1 What AI Assistants Do Well
 
@@ -534,7 +534,7 @@ suggested raising pod memory limits.
 suggestion. Every failing node ran the new node image with a new kernel and a new security agent
 version. The team rolled the pool back to the previous image.
 
-![Figure 19.6 — From symptom to cause: comparison by image found what the summary missed](../../assets/diagrams/rendered/ch19-restart.png){#fig-19-6 width="51%"}
+![Figure 19.6 — From symptom to cause: comparison by image found what the summary missed](../../assets/diagrams/rendered/ch19-restart.png){#fig-19-6 width="100%"}
 
 **Failure scenario.** Had the assistant's suggestion been applied, pods would have requested more
 memory, and fewer would have fit. The pool would have grown by about a third, and nodes would have

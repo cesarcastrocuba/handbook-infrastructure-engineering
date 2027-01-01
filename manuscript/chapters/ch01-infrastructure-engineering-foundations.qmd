@@ -31,7 +31,7 @@ boundaries decide who builds, who runs and who repairs.
 Infrastructure engineering sits between architecture and operations. This section describes what the
 craft includes and what distinguishes it from both.
 
-![Figure 1.1 — Infrastructure engineering between design above and running services below](../../assets/diagrams/rendered/ch01-craft.png){#fig-1-1 width="25%"}
+![Figure 1.1 — Infrastructure engineering between design above and running services below](../../assets/diagrams/rendered/ch01-craft.png){#fig-1-1 width="100%"}
 
 ### 1.1.1 Infrastructure Engineering
 
@@ -131,7 +131,7 @@ Decide how much of engineers' time may go to toil.
 Every resource is requested, built, changed and retired. This section describes the stages and what
 engineering does at each.
 
-![Figure 1.2 — Stages in the lifecycle of an infrastructure resource, with the record that follows it](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-2 width="32%"}
+![Figure 1.2 — Stages in the lifecycle of an infrastructure resource, with the record that follows it](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-2 width="100%"}
 
 ### 1.2.1 Request and Intake
 
@@ -226,7 +226,7 @@ Decide how resources created by hand are brought under control.
 Engineers need a consistent set of tools and a safe place to use them. This section describes the
 toolbox and the workstation.
 
-![Figure 1.3 — The engineer's toolbox: a managed workstation reaching the estate only through controlled paths](../../assets/diagrams/rendered/ch01-toolbox.png){#fig-1-3 width="68%"}
+![Figure 1.3 — The engineer's toolbox: a managed workstation reaching the estate only through controlled paths](../../assets/diagrams/rendered/ch01-toolbox.png){#fig-1-3 width="100%"}
 
 ### 1.3.1 The Standard Toolbox
 
@@ -331,7 +331,7 @@ Decide where engineers run their tools.
 Code is the main working material of infrastructure engineers. This section describes the practices
 that make code safe to change.
 
-![Figure 1.4 — The working-as-code loop: from a change in a branch to the running estate and back](../../assets/diagrams/rendered/ch01-code.png){#fig-1-4 width="30%"}
+![Figure 1.4 — The working-as-code loop: from a change in a branch to the running estate and back](../../assets/diagrams/rendered/ch01-code.png){#fig-1-4 width="100%"}
 
 ### 1.4.1 Infrastructure as Code
 
@@ -428,7 +428,7 @@ Decide how production changes are applied.
 Infrastructure engineering is shared among several teams. This section describes common team types
 and how they divide the work.
 
-![Figure 1.5 — Infrastructure teams serving delivery teams](../../assets/diagrams/rendered/ch01-teams.png){#fig-1-5 width="98%"}
+![Figure 1.5 — Infrastructure teams serving delivery teams](../../assets/diagrams/rendered/ch01-teams.png){#fig-1-5 width="100%"}
 
 ### 1.5.1 Team Types
 

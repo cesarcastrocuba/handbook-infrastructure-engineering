@@ -31,7 +31,7 @@ year, so upgrades are a routine, not a project.
 The control plane decides what should run and where. This section describes its components and how
 they work together.
 
-![Figure 10.1 — Kubernetes control plane components around the API server, with nodes below](../../assets/diagrams/rendered/ch10-cp.png){#fig-10-1 width="81%"}
+![Figure 10.1 — Kubernetes control plane components around the API server, with nodes below](../../assets/diagrams/rendered/ch10-cp.png){#fig-10-1 width="100%"}
 
 ### 10.1.1 The Control Plane
 
@@ -126,7 +126,7 @@ Decide who runs the control plane.
 All state lives in etcd and all access goes through the API server. This section describes both and
 their limits.
 
-![Figure 10.2 — A request through the API server: authentication, authorization, admission, then storage in etcd](../../assets/diagrams/rendered/ch10-api.png){#fig-10-2 width="21%"}
+![Figure 10.2 — A request through the API server: authentication, authorization, admission, then storage in etcd](../../assets/diagrams/rendered/ch10-api.png){#fig-10-2 width="100%"}
 
 ### 10.2.1 etcd
 
@@ -216,7 +216,7 @@ Decide how heavy API clients are controlled.
 
 The scheduler and controllers turn objects into running pods. This section describes how they work.
 
-![Figure 10.3 — From a deployment to running pods: controllers create objects, the scheduler places pods, the kubelet starts them](../../assets/diagrams/rendered/ch10-sched.png){#fig-10-3 width="20%"}
+![Figure 10.3 — From a deployment to running pods: controllers create objects, the scheduler places pods, the kubelet starts them](../../assets/diagrams/rendered/ch10-sched.png){#fig-10-3 width="100%"}
 
 ### 10.3.1 The Scheduler
 
@@ -306,7 +306,7 @@ Decide how cluster events are kept.
 Nodes run the pods the scheduler assigns. This section describes the kubelet, the container runtime
 and node health.
 
-![Figure 10.4 — Components on a Kubernetes node, from kubelet to containers](../../assets/diagrams/rendered/ch10-node.png){#fig-10-4 width="66%"}
+![Figure 10.4 — Components on a Kubernetes node, from kubelet to containers](../../assets/diagrams/rendered/ch10-node.png){#fig-10-4 width="100%"}
 
 ### 10.4.1 The Kubelet
 
@@ -409,7 +409,7 @@ Decide how broken nodes are handled.
 Kubernetes changes quickly. This section describes versions, support windows and how to upgrade
 safely.
 
-![Figure 10.5 — A cluster upgrade in order: control plane first, then add-ons and node pools, within version skew limits](../../assets/diagrams/rendered/ch10-versions.png){#fig-10-5 width="24%"}
+![Figure 10.5 — A cluster upgrade in order: control plane first, then add-ons and node pools, within version skew limits](../../assets/diagrams/rendered/ch10-versions.png){#fig-10-5 width="100%"}
 
 ### 10.5.1 Release Cadence and Support
 
@@ -523,7 +523,7 @@ agent on every node. Each copy listed all pods and config maps, page by page, in
 every 30 seconds. It used no watches. The team scaled the tool to zero, which brought latency back
 to normal within ten minutes.
 
-![Figure 10.6 — The diagnosis path: from symptoms to the heavy client, then the fixes](../../assets/diagrams/rendered/ch10-slowapi.png){#fig-10-6 width="54%"}
+![Figure 10.6 — The diagnosis path: from symptoms to the heavy client, then the fixes](../../assets/diagrams/rendered/ch10-slowapi.png){#fig-10-6 width="100%"}
 
 **Failure scenario.** The tool had passed review as a "read-only reporting tool". Nobody had checked
 how it read. Because it shared the default priority level with GitOps agents and controllers, its

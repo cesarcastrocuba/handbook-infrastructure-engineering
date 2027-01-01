@@ -31,7 +31,7 @@ cluster. Only drills that restore into a fresh cluster in another region prove t
 Kubernetes attaches storage to pods through a standard interface. This section describes volumes,
 claims, storage classes and snapshots.
 
-![Figure 12.1 — From a claim to a disk: storage classes and CSI drivers provision volumes for pods](../../assets/diagrams/rendered/ch12-csi.png){#fig-12-1 width="23%"}
+![Figure 12.1 — From a claim to a disk: storage classes and CSI drivers provision volumes for pods](../../assets/diagrams/rendered/ch12-csi.png){#fig-12-1 width="100%"}
 
 ### 12.1.1 Persistent Volumes and Claims
 
@@ -132,7 +132,7 @@ Decide where cluster volumes are replicated.
 Databases can run in clusters, but should they? This section describes the options and what
 operators bring.
 
-![Figure 12.2 — A database operator: one custom resource drives instances, backups and failover](../../assets/diagrams/rendered/ch12-dbops.png){#fig-12-2 width="67%"}
+![Figure 12.2 — A database operator: one custom resource drives instances, backups and failover](../../assets/diagrams/rendered/ch12-dbops.png){#fig-12-2 width="100%"}
 
 ### 12.2.1 Managed Databases or Databases in Clusters
 
@@ -235,7 +235,7 @@ Decide where a production database runs.
 
 A cluster holds more than volumes. This section describes what to back up and where to keep it.
 
-![Figure 12.3 — What a cluster backup contains and where it goes](../../assets/diagrams/rendered/ch12-backup.png){#fig-12-3 width="71%"}
+![Figure 12.3 — What a cluster backup contains and where it goes](../../assets/diagrams/rendered/ch12-backup.png){#fig-12-3 width="100%"}
 
 ### 12.3.1 What to Back Up
 
@@ -339,7 +339,7 @@ Decide how often cluster data is backed up.
 A restore is more than reversing a backup. This section describes the order and the pieces of a
 cluster restore.
 
-![Figure 12.4 — Restore order: build the cluster from code, then platform add-ons, then data and workloads](../../assets/diagrams/rendered/ch12-restore.png){#fig-12-4 width="25%"}
+![Figure 12.4 — Restore order: build the cluster from code, then platform add-ons, then data and workloads](../../assets/diagrams/rendered/ch12-restore.png){#fig-12-4 width="100%"}
 
 ### 12.4.1 Restore Order
 
@@ -429,7 +429,7 @@ Decide how regional restores of clusters are prepared.
 
 Only a restore proves a backup. This section describes how drills are run and what they measure.
 
-![Figure 12.5 — A restore drill cycle: plan, restore, verify, measure, fix](../../assets/diagrams/rendered/ch12-drill.png){#fig-12-5 width="33%"}
+![Figure 12.5 — A restore drill cycle: plan, restore, verify, measure, fix](../../assets/diagrams/rendered/ch12-drill.png){#fig-12-5 width="100%"}
 
 ### 12.5.1 Drill Scope
 
@@ -538,7 +538,7 @@ namespaces were encrypted with a key held only in the primary region. Snapshots 
 class were not copied to the second region, so two volumes came from file-level backups. The restore
 started workloads before the storage driver was ready.
 
-![Figure 12.6 — The regional restore after fixes; dashed: the early workload start. Key replication and snapshot copies closed the other two gaps](../../assets/diagrams/rendered/ch12-regional.png){#fig-12-6 width="49%"}
+![Figure 12.6 — The regional restore after fixes; dashed: the early workload start. Key replication and snapshot copies closed the other two gaps](../../assets/diagrams/rendered/ch12-regional.png){#fig-12-6 width="100%"}
 
 **Failure scenario.** Had the region failed that month, two namespaces could not have been decrypted
 until the primary region returned. One was the store replenishment service, so stores would have

@@ -120,7 +120,7 @@ Decide where stateful software runs.
 Requests and limits are the most important numbers in a pod specification. This section describes
 them and their effects.
 
-![Figure 11.2 — Requests decide placement, limits cap use; together they set the quality-of-service class](../../assets/diagrams/rendered/ch11-qos.png){#fig-11-2 width="69%"}
+![Figure 11.2 — Requests decide placement, limits cap use; together they set the quality-of-service class](../../assets/diagrams/rendered/ch11-qos.png){#fig-11-2 width="100%"}
 
 ### 11.2.1 Resource Requests
 
@@ -209,7 +209,7 @@ Decide how CPU limits are set.
 
 Placement rules decide where pods may and should run. This section describes them.
 
-![Figure 11.3 — Spreading replicas across zones and nodes, and keeping special nodes for special workloads](../../assets/diagrams/rendered/ch11-spread.png){#fig-11-3 width="72%"}
+![Figure 11.3 — Spreading replicas across zones and nodes, and keeping special nodes for special workloads](../../assets/diagrams/rendered/ch11-spread.png){#fig-11-3 width="100%"}
 
 ### 11.3.1 Node Selectors and Affinity
 
@@ -301,7 +301,7 @@ Decide how replicas are spread across zones.
 Pod autoscalers change the number or size of pods as load changes. This section describes them and
 their inputs.
 
-![Figure 11.4 — Pod autoscaling: signals feed autoscalers, which change replicas within limits](../../assets/diagrams/rendered/ch11-hpa.png){#fig-11-4 width="42%"}
+![Figure 11.4 — Pod autoscaling: signals feed autoscalers, which change replicas within limits](../../assets/diagrams/rendered/ch11-hpa.png){#fig-11-4 width="100%"}
 
 ### 11.4.1 Horizontal Pod Autoscaling
 
@@ -391,7 +391,7 @@ Decide what signal drives a service's scaling.
 
 Pods need nodes. This section describes how clusters add and remove nodes.
 
-![Figure 11.5 — Node autoscaling: pending pods trigger new nodes; idle nodes are drained and removed](../../assets/diagrams/rendered/ch11-nodes.png){#fig-11-5 width="40%"}
+![Figure 11.5 — Node autoscaling: pending pods trigger new nodes; idle nodes are drained and removed](../../assets/diagrams/rendered/ch11-nodes.png){#fig-11-5 width="100%"}
 
 ### 11.5.1 Node Autoscalers
 
@@ -513,7 +513,7 @@ running normally.
 one replica and no disruption budget. The autoscaler had only the custom metric, so when it failed
 the autoscaler kept the current count.
 
-![Figure 11.6 — The scaling path on the sale morning. Dashed: the single point that froze scaling](../../assets/diagrams/rendered/ch11-peak.png){#fig-11-6 width="56%"}
+![Figure 11.6 — The scaling path on the sale morning. Dashed: the single point that froze scaling](../../assets/diagrams/rendered/ch11-peak.png){#fig-11-6 width="100%"}
 
 **Failure scenario.** For 35 minutes during the busiest morning of the month, web pods stayed at 24.
 Checkout latency reached 2.1 seconds at the 95th percentile, and about 3 % of checkouts were
