@@ -315,7 +315,7 @@ fails.
 ### 14.4.1 The TLS Handshake
 
 **Definition.** The TLS handshake negotiates versions and keys and authenticates the server, and
-optionally the client, before encrypted data flows; [RFC 8446]{source=rfc-8446} defines TLS 1.3.
+optionally the client, before encrypted data flows; [RFC 9846]{source=rfc-9846} defines TLS 1.3.
 
 **Purpose.** It protects data in transit and proves who the server is.
 

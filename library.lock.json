@@ -1,5 +1,5 @@
 {
-  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
+  "commit": "fd911f1a4bb70dacec256aa273a727f87be564e1",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -286,6 +286,7 @@
       "category": "network-plugin",
       "licence": "Apache-2.0; enterprise editions are commercial",
       "name": "Calico",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.tigera.io/calico/latest/about/"
     },
@@ -328,6 +329,7 @@
       "category": "network-plugin",
       "licence": "Apache-2.0",
       "name": "Cilium",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cilium.io/"
     },
@@ -352,6 +354,7 @@
       "category": "microvm",
       "licence": "Apache-2.0 or BSD-3-Clause",
       "name": "Cloud Hypervisor",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.cloudhypervisor.org/"
     },
@@ -394,6 +397,7 @@
       "category": "container-runtimes",
       "licence": "Apache-2.0",
       "name": "containerd",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://containerd.io/"
     },
@@ -527,6 +531,7 @@
       "category": "microvm",
       "licence": "Apache-2.0",
       "name": "Firecracker",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://firecracker-microvm.github.io/"
     },
@@ -677,6 +682,7 @@
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
       "name": "gVisor",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://gvisor.dev/"
     },
@@ -705,6 +711,7 @@
       "category": "secrets",
       "licence": "BUSL-1.1; enterprise editions are commercial",
       "name": "HashiCorp Vault",
+      "reviewed": "2026-12-23",
       "status": "active",
       "url": "https://developer.hashicorp.com/vault"
     },
@@ -768,6 +775,7 @@
       "category": "sandboxed-runtime",
       "licence": "Apache-2.0",
       "name": "Kata Containers",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://katacontainers.io/"
     },
@@ -993,6 +1001,7 @@
       "category": "secrets",
       "licence": "MPL-2.0",
       "name": "OpenBao",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://openbao.org/"
     },
@@ -1206,6 +1215,7 @@
       "category": "access-platforms",
       "licence": "AGPL-3.0 community edition and commercial",
       "name": "Teleport",
+      "reviewed": "2026-12-31",
       "status": "active",
       "url": "https://goteleport.com/"
     },
@@ -1400,6 +1410,7 @@
       "citation": "Center for Internet Security. *CIS Benchmarks*. Consulted December 2026.",
       "kind": "guideline",
       "label": "CIS Benchmarks",
+      "reviewed": "2026-12-31",
       "title": "CIS Benchmarks",
       "url": "https://www.cisecurity.org/cis-benchmarks",
       "year": 2026
@@ -1496,6 +1507,7 @@
       "citation": "Kief Morris. *Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age*, 3rd edition. O'Reilly Media, 2025.",
       "kind": "book",
       "label": "Kief Morris",
+      "reviewed": "2027-01-01",
       "title": "Infrastructure as Code: Designing and Delivering Dynamic Systems for the Cloud Age",
       "url": "https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed",
       "year": 2025
@@ -1512,6 +1524,7 @@
       "citation": "NIST SP 800-123. *Guide to General Server Security*. National Institute of Standards and Technology, 2008.",
       "kind": "guideline",
       "label": "NIST SP 800-123",
+      "reviewed": "2027-01-01",
       "title": "Guide to General Server Security",
       "url": "https://csrc.nist.gov/pubs/sp/800/123/final",
       "year": 2008
@@ -1520,6 +1533,7 @@
       "citation": "NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and Technology, 2017.",
       "kind": "guideline",
       "label": "NIST SP 800-190",
+      "reviewed": "2027-01-01",
       "title": "Application Container Security Guide",
       "url": "https://csrc.nist.gov/pubs/sp/800/190/final",
       "year": 2017
@@ -1528,6 +1542,7 @@
       "citation": "National Security Agency and Cybersecurity and Infrastructure Security Agency. *Kubernetes Hardening Guide*, version 1.2. 2022.",
       "kind": "guideline",
       "label": "Kubernetes Hardening Guide",
+      "reviewed": "2027-01-01",
       "title": "Kubernetes Hardening Guide",
       "year": 2022
     },
@@ -1575,6 +1590,7 @@
       "citation": "Mockapetris, P. *Domain Names - Concepts and Facilities*. RFC 1034. IETF, 1987.",
       "kind": "standard",
       "label": "RFC 1034",
+      "reviewed": "2027-01-01",
       "title": "Domain Names - Concepts and Facilities",
       "url": "https://www.rfc-editor.org/rfc/rfc1034",
       "year": 1987
@@ -1583,6 +1599,7 @@
       "citation": "Mogul, J. and Deering, S. *Path MTU Discovery*. RFC 1191. IETF, 1990.",
       "kind": "standard",
       "label": "RFC 1191",
+      "reviewed": "2027-01-01",
       "title": "Path MTU Discovery",
       "url": "https://www.rfc-editor.org/rfc/rfc1191",
       "year": 1990
@@ -1591,6 +1608,7 @@
       "citation": "Rekhter, Y. et al. *Address Allocation for Private Internets*. RFC 1918. IETF, 1996.",
       "kind": "standard",
       "label": "RFC 1918",
+      "reviewed": "2027-01-01",
       "title": "Address Allocation for Private Internets",
       "url": "https://www.rfc-editor.org/rfc/rfc1918",
       "year": 1918
@@ -1599,6 +1617,7 @@
       "citation": "Harrington, D., Presuhn, R. and Wijnen, B. *An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks*. RFC 3411. IETF, 2002.",
       "kind": "standard",
       "label": "RFC 3411",
+      "reviewed": "2027-01-01",
       "title": "An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks",
       "url": "https://www.rfc-editor.org/rfc/rfc3411",
       "year": 2002
@@ -1607,6 +1626,7 @@
       "citation": "Rekhter, Y. (ed.), Li, T. (ed.) and Hares, S. (ed.). *A Border Gateway Protocol 4 (BGP-4)*. RFC 4271. IETF, 2006.",
       "kind": "standard",
       "label": "RFC 4271",
+      "reviewed": "2027-01-01",
       "title": "A Border Gateway Protocol 4 (BGP-4)",
       "url": "https://www.rfc-editor.org/rfc/rfc4271",
       "year": 2006
@@ -1615,6 +1635,7 @@
       "citation": "Kent, S. and Seo, K. *Security Architecture for the Internet Protocol*. RFC 4301. IETF, 2005.",
       "kind": "standard",
       "label": "RFC 4301",
+      "reviewed": "2027-01-01",
       "title": "Security Architecture for the Internet Protocol",
       "url": "https://www.rfc-editor.org/rfc/rfc4301",
       "year": 2005
@@ -1623,6 +1644,7 @@
       "citation": "Mathis, M. and Heffner, J. *Packetization Layer Path MTU Discovery*. RFC 4821. IETF, 2007.",
       "kind": "standard",
       "label": "RFC 4821",
+      "reviewed": "2027-01-01",
       "title": "Packetization Layer Path MTU Discovery",
       "url": "https://www.rfc-editor.org/rfc/rfc4821",
       "year": 2007
@@ -1631,6 +1653,7 @@
       "citation": "Enns, R. (ed.), Bjorklund, M. (ed.), Schoenwaelder, J. (ed.) and Bierman, A. (ed.). *Network Configuration Protocol (NETCONF)*. RFC 6241. IETF, 2011.",
       "kind": "standard",
       "label": "RFC 6241",
+      "reviewed": "2027-01-01",
       "title": "Network Configuration Protocol (NETCONF)",
       "url": "https://www.rfc-editor.org/rfc/rfc6241",
       "year": 2011
@@ -1639,6 +1662,7 @@
       "citation": "Weil, J. et al. *IANA-Reserved IPv4 Prefix for Shared Address Space*. RFC 6598. IETF, 2012.",
       "kind": "standard",
       "label": "RFC 6598",
+      "reviewed": "2027-01-01",
       "title": "IANA-Reserved IPv4 Prefix for Shared Address Space",
       "url": "https://www.rfc-editor.org/rfc/rfc6598",
       "year": 2012
@@ -1647,6 +1671,7 @@
       "citation": "Claise, B. (ed.), Trammell, B. (ed.) and Aitken, P. *Specification of the IP Flow Information Export (IPFIX) Protocol for the Exchange of Flow Information*. RFC 7011. IETF, 2013.",
       "kind": "standard",
       "label": "RFC 7011",
+      "reviewed": "2027-01-01",
       "title": "Specification of the IP Flow Information Export (IPFIX) Protocol for the Exchange of Flow Information",
       "url": "https://www.rfc-editor.org/rfc/rfc7011",
       "year": 2013
@@ -1655,6 +1680,7 @@
       "citation": "Kaufman, C., Hoffman, P., Nir, Y., Eronen, P. and Kivinen, T. *Internet Key Exchange Protocol Version 2 (IKEv2)*. RFC 7296. IETF, 2014.",
       "kind": "standard",
       "label": "RFC 7296",
+      "reviewed": "2027-01-01",
       "title": "Internet Key Exchange Protocol Version 2 (IKEv2)",
       "url": "https://www.rfc-editor.org/rfc/rfc7296",
       "year": 2014
@@ -1663,6 +1689,7 @@
       "citation": "Postel, J. *Internet Protocol*. RFC 791. IETF, 1981.",
       "kind": "standard",
       "label": "RFC 791",
+      "reviewed": "2027-01-01",
       "title": "Internet Protocol",
       "url": "https://www.rfc-editor.org/rfc/rfc791",
       "year": 1981
@@ -1671,6 +1698,7 @@
       "citation": "Bjorklund, M. (ed.). *The YANG 1.1 Data Modeling Language*. RFC 7950. IETF, 2016.",
       "kind": "standard",
       "label": "RFC 7950",
+      "reviewed": "2027-01-01",
       "title": "The YANG 1.1 Data Modeling Language",
       "url": "https://www.rfc-editor.org/rfc/rfc7950",
       "year": 2016
@@ -1679,6 +1707,7 @@
       "citation": "Bierman, A., Bjorklund, M. and Watsen, K. *RESTCONF Protocol*. RFC 8040. IETF, 2017.",
       "kind": "standard",
       "label": "RFC 8040",
+      "reviewed": "2027-01-01",
       "title": "RESTCONF Protocol",
       "url": "https://www.rfc-editor.org/rfc/rfc8040",
       "year": 2017
@@ -1687,6 +1716,7 @@
       "citation": "Deering, S. and Hinden, R. *Internet Protocol, Version 6 (IPv6) Specification*. RFC 8200. IETF, 2017.",
       "kind": "standard",
       "label": "RFC 8200",
+      "reviewed": "2027-01-01",
       "title": "Internet Protocol, Version 6 (IPv6) Specification",
       "url": "https://www.rfc-editor.org/rfc/rfc8200",
       "year": 2017
@@ -1695,22 +1725,16 @@
       "citation": "McCann, J., Deering, S., Mogul, J. and Hinden, R. (eds.). *Path MTU Discovery for IP version 6*. RFC 8201. IETF, 2017.",
       "kind": "standard",
       "label": "RFC 8201",
+      "reviewed": "2027-01-01",
       "title": "Path MTU Discovery for IP version 6",
       "url": "https://www.rfc-editor.org/rfc/rfc8201",
       "year": 2017
-    },
-    "rfc-8446": {
-      "citation": "Rescorla, E. *The Transport Layer Security (TLS) Protocol Version 1.3*. RFC 8446. IETF, 2018.",
-      "kind": "standard",
-      "label": "RFC 8446",
-      "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
-      "url": "https://www.rfc-editor.org/rfc/rfc8446",
-      "year": 2018
     },
     "rfc-8555": {
       "citation": "Barnes, R., Hoffman-Andrews, J., McCarney, D. and Kasten, J. *Automatic Certificate Management Environment (ACME)*. RFC 8555. IETF, 2019.",
       "kind": "standard",
       "label": "RFC 8555",
+      "reviewed": "2026-12-30",
       "title": "Automatic Certificate Management Environment (ACME)",
       "url": "https://www.rfc-editor.org/rfc/rfc8555",
       "year": 2019
@@ -1719,6 +1743,7 @@
       "citation": "Iyengar, J. and Thomson, M. (eds.). *QUIC: A UDP-Based Multiplexed and Secure Transport*. RFC 9000. IETF, 2021.",
       "kind": "standard",
       "label": "RFC 9000",
+      "reviewed": "2027-01-01",
       "title": "QUIC: A UDP-Based Multiplexed and Secure Transport",
       "url": "https://www.rfc-editor.org/rfc/rfc9000",
       "year": 2021
@@ -1727,6 +1752,7 @@
       "citation": "Eddy, W. (ed.). *Transmission Control Protocol (TCP)*. RFC 9293. IETF, 2022.",
       "kind": "standard",
       "label": "RFC 9293",
+      "reviewed": "2027-01-01",
       "title": "Transmission Control Protocol (TCP)",
       "url": "https://www.rfc-editor.org/rfc/rfc9293",
       "year": 2022
@@ -1735,9 +1761,19 @@
       "citation": "Hoffman, P. *DNS Security Extensions (DNSSEC)*. RFC 9364 (BCP 237). IETF, 2023.",
       "kind": "standard",
       "label": "RFC 9364",
+      "reviewed": "2027-01-01",
       "title": "DNS Security Extensions (DNSSEC)",
       "url": "https://www.rfc-editor.org/rfc/rfc9364",
       "year": 2023
+    },
+    "rfc-9846": {
+      "citation": "Rescorla, E. *The Transport Layer Security (TLS) Protocol Version 1.3*. RFC 9846. IETF, 2026.",
+      "kind": "standard",
+      "label": "RFC 9846",
+      "reviewed": "2027-01-01",
+      "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
+      "url": "https://www.rfc-editor.org/rfc/rfc9846",
+      "year": 2026
     },
     "sigstore": {
       "citation": "Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.",
@@ -1796,6 +1832,7 @@
         "SEC": "Automatic Certificate Management Environment: the protocol for automated issuance and renewal of certificates."
       },
       "definition": "Automatic Certificate Management Environment: protocol that automates issuing and renewing certificates by proving control of names.",
+      "reviewed": "2027-01-01",
       "source": "book:INE:17.4.2",
       "term": "ACME"
     },
@@ -2057,6 +2094,7 @@
         "SEC": "The pre-configured cloud foundation of accounts, networks, identity, logging and guardrails into which workloads are deployed."
       },
       "definition": "A pre-configured cloud environment with the structure, identity, network, logging, security and policies that workloads need.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.1.1",
       "term": "Landing zone"
     },
@@ -2148,6 +2186,7 @@
         "SSD": "Expressing rules as code that engines evaluate automatically, with tests and versioning."
       },
       "definition": "Guardrails written as versioned code, tested and deployed through pipelines.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.4.4",
       "term": "Policy as code"
     },
@@ -2219,6 +2258,7 @@
         "SSD": "An identity bound to a running workload, used to call APIs and cloud services without stored keys."
       },
       "definition": "An identity given to an application or automation so that it can authenticate to services without stored secrets.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:16.3.4",
       "term": "Workload identity"
     }
