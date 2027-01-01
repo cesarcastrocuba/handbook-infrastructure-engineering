@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; h [label="Hub module:\nrouting, firewalls,\ninterconnects"]; s [class="focal", label="Spoke module:\nnetwork, subnets,\nroutes"]; d [label="DNS zones and\nprivate endpoints"]; p [label="Policies:\nno public access"]; v [label="Account vending\npipeline"]; v -> s; h -> s; s -> d; p -> s;
-}

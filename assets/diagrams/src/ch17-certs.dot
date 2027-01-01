@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Inventory from\nscans and authorities"]; p [label="Public: ACME"]; n [label="Internal: authority\nwith ACME"]; m [class="focal", label="Probes from both\nregions, alerts at\n30/14/7 days"]; x [label="Partner pinned\nold intermediate"]; i -> p; i -> n; p -> m; n -> m; n -> x [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ i [class="titled", label="Inventory\nabout 1,400 certificates;\nabout 35 % renewed by hand"];
+ o [class="titled", label="Owner for\nevery certificate"];
+ a [class="focal titled", label="Automated renewal\nreload check for\nevery proxy type"];
+ m [class="titled", label="Expiry probes\nfrom both EU regions"];
+ x [class="titled", label="Month 21 rotation\npartner pinned the old\nintermediate: file exchange\nfailed for three hours"];
+ n [class="titled", label="Fix\nnew chains to partners\n60 days before rotations"];
+ i -> o; o -> a; a -> m; a -> x [style=dashed]; x -> n [style=dashed];
+ {rank=same; m; x}
 }

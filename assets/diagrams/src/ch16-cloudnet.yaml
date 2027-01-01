@@ -1,0 +1,8 @@
+type: bands
+title: Network code in layers, one owner per layer
+alt: The network team owns hubs, interconnects, firewalls and DNS; the platform creates account spokes through the vending pipeline with addresses from the address management system; application teams own security groups and routes inside their spoke; policies such as no public addresses on data services apply across all layers.
+across: "Policies across layers: no public data services, required private endpoints"
+items:
+  - {label: Application teams, text: "security groups and routes in their spoke"}
+  - {label: Platform, text: "account spokes through vending; ranges from address management", highlight: true}
+  - {label: Network team, text: "hubs, interconnects, firewalls, DNS"}

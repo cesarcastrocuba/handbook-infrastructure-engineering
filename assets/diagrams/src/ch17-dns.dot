@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Client or pod"]; r [class="focal", label="Resolver with\ncache"]; p [label="Private zones:\ninternal names"]; f [label="Forwarding to\nother networks"]; a [label="Public authoritative\nservers"]; c -> r; r -> p; r -> f; r -> a;
+digraph G {
+ rankdir=TB; newrank=true;
+ c [class="titled", label="Client or pod\nnode-local cache"];
+ r [class="focal titled", label="Resolver\nin each network, with cache"];
+ p [class="titled", label="Private zones\nper environment,\nby pipeline"];
+ f [class="titled", label="Forwarding rules\nto on-premises\nand other networks"];
+ a [class="titled", label="Public\nauthoritative servers\nsigned with DNSSEC"];
+ c -> r; r -> p; r -> f; r -> a;
 }

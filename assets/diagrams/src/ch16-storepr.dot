@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Pull request:\ndata or template"]; c [label="Checks, model\nanalysis, lab"]; m [class="focal", label="Merge"]; w1 [label="Wave 1:\n10 pilot stores"]; w2 [label="Waves 2-5:\nby country"]; s [label="Pause and\nrollback"]; p -> c; c -> m; m -> w1; w1 -> w2; w1 -> s [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ p [class="titled", label="Pull request\nintent data or template"];
+ c [class="titled", label="Checks, model analysis,\nvirtual lab"];
+ w1 [class="focal titled", label="Wave 1\nten pilot stores"];
+ w2 [class="titled", label="Later waves\nby country; a change\nnow takes a working day"];
+ f [class="titled", label="Month 20\npayment latency up in three\nolder-model stores: paused,\nrolled back in 12 minutes"];
+ x [class="titled", label="Fix\nolder model in the lab;\npayment latency a wave check"];
+ p -> c; c -> w1; w1 -> w2; w1 -> f [style=dashed]; f -> x [style=dashed];
+ {rank=same; w2; f}
 }

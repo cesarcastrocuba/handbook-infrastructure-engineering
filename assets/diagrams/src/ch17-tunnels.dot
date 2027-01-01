@@ -1,3 +1,12 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Store router"]; i [class="focal", label="IPsec tunnels\nover fibre and 5G"]; h [label="Colocation hubs"]; c [label="Cloud VPN gateway\n(backup to\ninterconnect)"]; w [label="WireGuard between\nnodes or for tools"]; s -> i; i -> h; h -> c; h -> w [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ s [class="titled", label="Store router"];
+ f [class="titled", label="IPsec over fibre"];
+ g [class="titled", label="IPsec over 5G"];
+ h [class="focal titled", label="Network hubs\ntwo colocation sites\nby month 24"];
+ i [class="titled", label="Interconnects\nto the cloud"];
+ v [class="titled", label="VPN tunnels\nbackup to interconnects"];
+ c [label="Cloud"];
+ s -> f; s -> g; f -> h; g -> h; h -> i; h -> v [style=dashed]; i -> c; v -> c [style=dashed];
+ {rank=same; f; g} {rank=same; i; v}
 }

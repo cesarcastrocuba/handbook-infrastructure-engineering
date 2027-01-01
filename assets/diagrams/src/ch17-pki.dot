@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Root authority:\noffline, long-lived"]; i [class="focal", label="Issuing authorities:\nonline, per\nenvironment"]; a [label="ACME and\nAPI issuance"]; s [label="Services, meshes,\ndevices, tunnels"]; t [label="Trust stores with\nthe root"]; r -> i; i -> a; a -> s; t -> s;
+digraph G {
+ rankdir=TB; newrank=true;
+ r [class="titled", label="Root authority\noffline, in a hardware\nsecurity module"];
+ i [class="focal titled", label="Issuing authorities\none per environment"];
+ a [class="titled", label="ACME and API issuance\nservice certificates: 90 days"];
+ m [class="titled", label="Mesh authority\nworkload certificates: 24 hours"];
+ t [class="titled", label="Trust stores\nimages, runtimes,\ndevices, partners"];
+ r -> i; i -> a; i -> m; r -> t [style=dashed, label="root distributed"];
 }

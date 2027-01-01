@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Source of truth:\nsites, devices,\naddresses"]; t [label="Templates per\ndevice role"]; g [class="focal", label="Generated\nconfiguration"]; a [label="Apply through\ndevice APIs or\ncontrollers"]; c [label="Check: running\nmatches intended"]; s -> g; t -> g; g -> a; a -> c;
+digraph G {
+ rankdir=TB; newrank=true;
+ s [class="titled", label="Source of truth\nsites, devices, addresses"];
+ t [class="titled", label="Templates per role\nstore router, leaf switch"];
+ g [class="focal titled", label="Generated configuration\nreviewed in the pull request"];
+ a [class="titled", label="Apply\ndevice APIs or the\nSD-WAN controller's API"];
+ c [class="titled", label="Backup and compare\nrunning against intended"];
+ s -> g; t -> g; g -> a; a -> c;
+ {rank=same; s; t}
 }
