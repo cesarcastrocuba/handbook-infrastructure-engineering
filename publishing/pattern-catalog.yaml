@@ -127,7 +127,7 @@ Diagnosis, AI and Evolution Patterns:
   problem: Model servers that depend on a public hub
   solution: Model files mirrored, scanned and served from internal storage
   section: '21.4'
-  match: model registr
+  match: model registry
 - name: Federated identity everywhere
   problem: Long-lived keys in pipelines and scripts
   solution: Workload identity and federation, with an inventory of the few remaining keys
