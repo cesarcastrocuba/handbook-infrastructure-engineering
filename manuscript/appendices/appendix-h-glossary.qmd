@@ -26,7 +26,7 @@ The definitions describe how this book uses a term. Where a standard defines the
 | GitOps | An operating model in which systems are declared in Git and software agents continuously reconcile them to match. | 9.1.1 |
 | Golden image | A pre-built server image with the operating system, hardening and common agents already installed and configured. | 7.2.1 |
 | Horizontal pod autoscaling | Kubernetes feature that changes the number of replicas of a workload based on observed metrics. | 11.4.1 |
-| Hypervisor | Software that runs virtual machines on physical servers and shares the hardware among them. | 4.1.1 |
+| Hypervisor | Software that creates and runs virtual machines by sharing physical CPU, memory and devices among them. | 4.1.1 |
 | Idempotence | The property of an operation that gives the same result whether it runs once or many times. | 5.1.3 |
 | Image-based operating system | An operating system installed and updated as a whole image with a read-only system partition, so that updates are atomic and can be rolled back. | 3.2.1 |
 | Immutable infrastructure | The practice of replacing servers and containers with new ones built from updated images instead of changing them in place. | 1.4.5 |

@@ -1,5 +1,5 @@
 {
-  "commit": "bb4dedc3c170e147744f122529fdf36984856403",
+  "commit": "2f8d1eead14753a9f21699ff7d33d578fd51c0d3",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -685,13 +685,15 @@
       "category": "cloud-native-inventories",
       "licence": "proprietary service",
       "name": "Google Cloud Asset Inventory",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://cloud.google.com/asset-inventory/docs/overview"
+      "url": "https://docs.cloud.google.com/asset-inventory/docs/asset-inventory-overview"
     },
     "google-cloud-cli": {
       "category": "cloud-command-lines",
       "licence": "Apache-2.0",
       "name": "Google Cloud CLI",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/cli"
     },
@@ -699,6 +701,7 @@
       "category": "dns",
       "licence": "proprietary service",
       "name": "Cloud DNS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/dns"
     },
@@ -706,6 +709,7 @@
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "Apache-2.0",
       "name": "Google Cloud Foundation Fabric",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric"
     },
@@ -713,6 +717,7 @@
       "category": "managed-sessions",
       "licence": "proprietary service",
       "name": "Google Cloud Identity-Aware Proxy",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/iap"
     },
@@ -720,6 +725,7 @@
       "category": "observability",
       "licence": "proprietary service",
       "name": "Google Cloud Observability",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/products/observability"
     },
@@ -727,6 +733,7 @@
       "category": "managed-kubernetes",
       "licence": "proprietary service",
       "name": "Google Kubernetes Engine",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/kubernetes-engine"
     },
@@ -734,6 +741,7 @@
       "category": "secrets",
       "licence": "proprietary service",
       "name": "Secret Manager",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/secret-manager"
     },
@@ -741,6 +749,7 @@
       "category": "observability",
       "licence": "proprietary service; Grafana is AGPL-3.0",
       "name": "Grafana Cloud",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://grafana.com/products/cloud/"
     },
@@ -756,6 +765,7 @@
       "category": "image-scanners",
       "licence": "Apache-2.0",
       "name": "Grype",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/anchore/grype"
     },
@@ -771,6 +781,7 @@
       "category": "proxies",
       "licence": "GPL-2.0",
       "name": "HAProxy",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.haproxy.org/"
     },
@@ -778,6 +789,7 @@
       "category": "container-registries",
       "licence": "Apache-2.0",
       "name": "Harbor",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://goharbor.io/"
     },
@@ -785,8 +797,9 @@
       "category": "access-platforms",
       "licence": "BUSL-1.1 and commercial",
       "name": "HashiCorp Boundary",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.boundaryproject.io/"
+      "url": "https://developer.hashicorp.com/boundary"
     },
     "hashicorp-vault": {
       "category": "secrets",
@@ -800,6 +813,7 @@
       "category": "infrastructure-code-run-controllers",
       "licence": "proprietary service",
       "name": "HCP Terraform",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.hashicorp.com/products/terraform"
     },
@@ -807,6 +821,7 @@
       "category": "ai-diagnosis",
       "licence": "MIT",
       "name": "HolmesGPT",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/robusta-dev/holmesgpt"
     },
@@ -814,6 +829,7 @@
       "category": "network-diagnostics",
       "licence": "BSD-3-Clause",
       "name": "iperf3",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://software.es.net/iperf/"
     },
@@ -821,6 +837,7 @@
       "category": "trace-stores",
       "licence": "Apache-2.0",
       "name": "Jaeger",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.jaegertracing.io/"
     },
@@ -836,6 +853,7 @@
       "category": "ai-diagnosis",
       "licence": "Apache-2.0",
       "name": "K8sGPT",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://k8sgpt.ai/"
     },
@@ -843,6 +861,7 @@
       "category": "kubernetes-clients",
       "licence": "Apache-2.0",
       "name": "k9s",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://k9scli.io/"
     },
@@ -850,6 +869,7 @@
       "category": "autoscaling",
       "licence": "Apache-2.0",
       "name": "Karpenter",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://karpenter.sh/"
     },
@@ -865,6 +885,7 @@
       "category": "autoscaling",
       "licence": "Apache-2.0",
       "name": "KEDA",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://keda.sh/"
     },
@@ -872,6 +893,7 @@
       "category": "infrastructure-security-scanners",
       "licence": "Apache-2.0",
       "name": "KICS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kics.io/"
     },
@@ -879,6 +901,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "KServe",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kserve.github.io/website/"
     },
@@ -886,6 +909,7 @@
       "category": "configuration-scanning",
       "licence": "Apache-2.0",
       "name": "kube-bench",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/aquasecurity/kube-bench"
     },
@@ -893,6 +917,7 @@
       "category": "kubernetes-clients",
       "licence": "Apache-2.0",
       "name": "kubectl",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kubernetes.io/docs/reference/kubectl/"
     },
@@ -900,6 +925,7 @@
       "category": "autoscaling",
       "licence": "Apache-2.0",
       "name": "Cluster Autoscaler",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/kubernetes/autoscaler"
     },
@@ -907,6 +933,7 @@
       "category": "pod-autoscalers",
       "licence": "Apache-2.0",
       "name": "Vertical Pod Autoscaler",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/kubernetes/autoscaler/tree/master/vertical-pod-autoscaler"
     },
@@ -914,6 +941,7 @@
       "category": "virtual-machines-on-kubernetes",
       "licence": "Apache-2.0",
       "name": "KubeVirt",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kubevirt.io/"
     },
@@ -921,6 +949,7 @@
       "category": "batch-scheduling",
       "licence": "Apache-2.0",
       "name": "Kueue",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kueue.sigs.k8s.io/"
     },
@@ -928,6 +957,7 @@
       "category": "kubernetes-admission-policies",
       "licence": "Apache-2.0",
       "name": "Kyverno",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://kyverno.io/"
     },
@@ -935,13 +965,15 @@
       "category": "kubernetes-clients",
       "licence": "proprietary",
       "name": "Lens",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://k8slens.dev/"
+      "url": "https://lenshq.io/"
     },
     "librenms": {
       "category": "network-monitoring",
       "licence": "GPL-3.0",
       "name": "LibreNMS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.librenms.org/"
     },
@@ -949,6 +981,7 @@
       "category": "model-serving",
       "licence": "Apache-2.0",
       "name": "llm-d",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://llm-d.ai/"
     },
@@ -956,6 +989,7 @@
       "category": "kubernetes-storage",
       "licence": "Apache-2.0",
       "name": "Longhorn",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://longhorn.io/"
     },
@@ -1961,6 +1995,7 @@
         "SSD": "The image from which application images are built, providing operating system libraries and runtimes."
       },
       "definition": "A standard, hardened image from which servers or containers are built.",
+      "reviewed": "2027-01-02",
       "source": "book:ECS:20.2.2",
       "term": "Base image"
     },
@@ -2122,8 +2157,9 @@
       "book_definitions": {
         "DIR": "The software layer that runs virtual machines; its compromise exposes every machine on the host."
       },
-      "definition": "Software that runs virtual machines on physical servers and shares the hardware among them.",
-      "source": "book:ECS:7.1.4",
+      "definition": "Software that creates and runs virtual machines by sharing physical CPU, memory and devices among them.",
+      "reviewed": "2027-01-02",
+      "source": "book:INE:4.1.1",
       "term": "Hypervisor"
     },
     "idempotence": {
@@ -2172,6 +2208,7 @@
         "SSD": "Defining infrastructure in declarative, version-controlled files applied by tools."
       },
       "definition": "The practice of defining infrastructure in machine-readable files that tools apply to create and change it.",
+      "reviewed": "2027-01-02",
       "source": "book:INE:1.4.1",
       "term": "Infrastructure as code"
     },
@@ -2288,6 +2325,7 @@
         "SSD": "A declaration of which pods may connect to which destinations in a cluster."
       },
       "definition": "A rule that allows or denies traffic between workloads based on labels, namespaces, identities or addresses.",
+      "reviewed": "2027-01-02",
       "source": "book:CNA:14.5.1",
       "term": "Network policy"
     },
