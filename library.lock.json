@@ -1,5 +1,5 @@
 {
-  "commit": "b73e33fb4d5b17e240582ae2fb6202db9d3fe4cb",
+  "commit": "bb4dedc3c170e147744f122529fdf36984856403",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -409,6 +409,7 @@
       "category": "first-boot-configuration",
       "licence": "Apache-2.0 or GPL-3.0",
       "name": "cloud-init",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud-init.io/"
     },
@@ -416,6 +417,7 @@
       "category": "database-operator",
       "licence": "Apache-2.0",
       "name": "CloudNativePG",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloudnative-pg.io/"
     },
@@ -439,6 +441,7 @@
       "category": "policy-engines",
       "licence": "Apache-2.0",
       "name": "Conftest",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.conftest.dev/"
     },
@@ -454,6 +457,7 @@
       "category": "network-labs",
       "licence": "BSD-3-Clause",
       "name": "Containerlab",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://containerlab.dev/"
     },
@@ -461,6 +465,7 @@
       "category": "dns-servers",
       "licence": "Apache-2.0",
       "name": "CoreDNS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://coredns.io/"
     },
@@ -492,13 +497,15 @@
       "category": "agent-sandbox",
       "licence": "AGPL-3.0; hosted service commercial",
       "name": "Daytona",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.daytona.io/"
+      "url": "https://www.daytona.com/"
     },
     "debian": {
       "category": "enterprise-linux-distributions",
       "licence": "open source (DFSG)",
       "name": "Debian",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.debian.org/"
     },
@@ -506,6 +513,7 @@
       "category": "dependency-updates",
       "licence": "Commercial (included in GitHub)",
       "name": "Dependabot",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.github.com/en/code-security/dependabot"
     },
@@ -513,6 +521,7 @@
       "category": "development-environments",
       "licence": "open specification",
       "name": "Dev Containers",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://containers.dev/"
     },
@@ -520,13 +529,15 @@
       "category": "open-source-minimal-images",
       "licence": "Apache-2.0",
       "name": "Distroless",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/GoogleContainerTools/distroless"
     },
     "docker-hardened-images": {
       "category": "hardened-and-minimal-container-images",
-      "licence": "proprietary (verify licence terms)",
+      "licence": "Apache-2.0 (Community tier); paid tiers proprietary",
       "name": "Docker Hardened Images",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.docker.com/products/hardened-images/"
     },
@@ -534,6 +545,7 @@
       "category": "agent-sandbox",
       "licence": "proprietary",
       "name": "Docker Sandboxes",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.docker.com/ai/sandboxes/"
     },
@@ -549,6 +561,7 @@
       "category": "agent-sandbox",
       "licence": "Apache-2.0; hosted service commercial",
       "name": "E2B",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://e2b.dev/"
     },
@@ -556,6 +569,7 @@
       "category": "proxies",
       "licence": "Apache-2.0",
       "name": "Envoy",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.envoyproxy.io/"
     },
@@ -563,6 +577,7 @@
       "category": "secrets-management",
       "licence": "Apache-2.0",
       "name": "External Secrets Operator",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://external-secrets.io/"
     },
@@ -570,6 +585,7 @@
       "category": "kubernetes-dns",
       "licence": "Apache-2.0",
       "name": "ExternalDNS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/kubernetes-sigs/external-dns"
     },
@@ -577,6 +593,7 @@
       "category": "container-optimized-hosts",
       "licence": "open source (various)",
       "name": "Fedora CoreOS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://fedoraproject.org/coreos/"
     },
@@ -592,6 +609,7 @@
       "category": "kubernetes-network-plugins",
       "licence": "Apache-2.0",
       "name": "Flannel",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/flannel-io/flannel"
     },
@@ -599,6 +617,7 @@
       "category": "container-optimized-hosts",
       "licence": "open source (various)",
       "name": "Flatcar Container Linux",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.flatcar.org/"
     },
@@ -606,6 +625,7 @@
       "category": "telemetry",
       "licence": "Apache-2.0",
       "name": "Fluent Bit",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://fluentbit.io/"
     },
@@ -621,6 +641,7 @@
       "category": "coding-agents",
       "licence": "Apache-2.0",
       "name": "Gemini CLI",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/google-gemini/gemini-cli"
     },
@@ -628,23 +649,27 @@
       "category": "development-environments",
       "licence": "proprietary service",
       "name": "GitHub Codespaces",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/features/codespaces"
     },
     "github-copilot-coding-agent": {
       "aliases": [
-        "Copilot coding agent"
+        "Copilot coding agent",
+        "GitHub Copilot coding agent"
       ],
       "category": "coding-agents",
       "licence": "Commercial",
-      "name": "GitHub Copilot coding agent",
+      "name": "GitHub Copilot cloud agent",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent"
+      "url": "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent"
     },
     "gitleaks": {
       "category": "secret-scanning",
       "licence": "MIT",
       "name": "Gitleaks",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://gitleaks.io/"
     },
@@ -652,6 +677,7 @@
       "category": "container-registries",
       "licence": "proprietary service",
       "name": "Google Artifact Registry",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://cloud.google.com/artifact-registry"
     },
@@ -1240,6 +1266,7 @@
       "category": "certificate-authorities",
       "licence": "Apache-2.0",
       "name": "step-ca",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://smallstep.com/docs/step-ca/"
     },
@@ -1386,6 +1413,7 @@
       "category": "kubernetes-backup",
       "licence": "Apache-2.0",
       "name": "Velero",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://velero.io/"
     },

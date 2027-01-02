@@ -106,7 +106,7 @@ service, as Chapter 4 described. Infrastructure repositories gained agent instru
 
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
-| Coding agents | [Claude Code]{product=claude-code}, [GitHub Copilot coding agent]{product=github-copilot-coding-agent}, [OpenAI Codex]{product=openai-codex}, [Gemini CLI]{product=gemini-cli} | Where they run, models and integrations |
+| Coding agents | [Claude Code]{product=claude-code}, [GitHub Copilot cloud agent]{product=github-copilot-coding-agent}, [OpenAI Codex]{product=openai-codex}, [Gemini CLI]{product=gemini-cli} | Where they run, models and integrations |
 
 : Market examples of coding agents (December 2026)
 
