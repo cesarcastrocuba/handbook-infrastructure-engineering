@@ -38,7 +38,7 @@ references:
     - rfc-9293
     - cni-specification
     - ebpf-io
-    - nftables-wiki
+    - nft-manual-page
     - openconfig
     - rfc-6241
     - rfc-7950

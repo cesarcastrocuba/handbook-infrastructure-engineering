@@ -286,9 +286,9 @@
       "styled_source_sha256": "b6936c8953274dd6295ed31f57fbeed22d71ad2875bc6f68ec1819d42a1c26aa"
     },
     "ch10-sched": {
-      "png_sha256": "c2942ef35a2e29b206d25f2a2166bbf5a40a65acb0807373ba38ffbafc63f210",
-      "source_sha256": "41053d938bceea7788553af1f9b748404a279af70629c009f7bf37fe6594aa9c",
-      "styled_source_sha256": "13922bebf55ae9d843d92604b32ce5b732821597f3b959874b9f5631011bc9ee"
+      "png_sha256": "b9219aac70bef6215f4360d2dad420eaf0b343b91841b2b0921c29b4f7878cf9",
+      "source_sha256": "a820cbcff313904c1e58d9c2f6245b905cd55bf67b4a7f6623823d4110e512e7",
+      "styled_source_sha256": "8541e12eefe9451a17fe7ff8b16b657faa53ce9dbed86280aada81e46cd0f0f4"
     },
     "ch10-slowapi": {
       "png_sha256": "08e8f0b3214d8e554f927189983f08a9f0f2cabd0ad3a6357af551344c7bb0c4",
@@ -336,9 +336,9 @@
       "styled_source_sha256": "0d3cca87256ba508a1bc77384f2e8e353f6540345f66db4bcf5945f23a671458"
     },
     "ch12-csi": {
-      "png_sha256": "5b02668733a5a8975c19fd088f1c5e764c079e1cdec7c66a442daa151a11b9cc",
-      "source_sha256": "e9c05d074ce7c6b8782cbc2b8b4465c17e7fd16732bfee268307e761f09af863",
-      "styled_source_sha256": "4466c3aa829c48b83b833490cbaee696c28d0a69a38a02f1f29f012eaa1e39f5"
+      "png_sha256": "2e10b2f6c2a1ac3e2a53983e96942393a071c3b4dc18ea476e84e3a0abf40763",
+      "source_sha256": "1c1954080e701c0904f4a21ebce85fb3d34f318f8ad0afb77aca62c665c3a498",
+      "styled_source_sha256": "79122597421b2063d7309108333e6c76645f826775db2612093c826a4d56d661"
     },
     "ch12-dbops": {
       "png_sha256": "512319be0b7e59a48c26fc12f325f6bd5210e766133d1a554ec7049ceb6082f3",
@@ -656,9 +656,9 @@
       "styled_source_sha256": "6af3f76af7af992be92ebfd0125963d546c58b495f5c90e83db0bd8ecb29b10d"
     },
     "ch22-wid": {
-      "png_sha256": "ba781201dbfb1a41b51b05b5eb7c67bac8573566d0b06e8f45ec02fcbfa84287",
-      "source_sha256": "74dfe44f2d74867521efa1387c85c686f83fcfa46506c291270a8a169e92b7a3",
-      "styled_source_sha256": "ae5ea4ca6ea0383c85f7afc008dd106260c515a6dff88b38cef35b8520a454f2"
+      "png_sha256": "3bb51114c81f5446fbce4826fc3d93f917a3f64ac72ce702544c52dd649b1a09",
+      "source_sha256": "135481dc7c37d0e3f1f61940e28366728addbb5d3f8c7dbe96aab6644cecf479",
+      "styled_source_sha256": "9c6a78d4932704a9a00f66740cccf186c7d4cf6234513cfbbd10dfb939d5fac2"
     },
     "ch23-health": {
       "png_sha256": "8bb4aec4a6196b8dd5acefc85aa5da4e3fba93ba59c707149cabeb8704142f4c",

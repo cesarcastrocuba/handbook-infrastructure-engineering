@@ -29,7 +29,7 @@ everything. Emergency changes have a defined path that ends back in Git.
 
 ## 9.1 Reconciliation Loops {#sec-reconciliation}
 
-GitOps rests on a simple loop. This section describes the loop and the principles behind it. Figure 9.1 shows the loop that observes, compares with Git and acts.
+GitOps rests on a simple loop. This section describes the loop and the principles behind it. In Figure 9.1, the highlighted act step carries the lesson: the agent reverted about 40 hand changes.
 
 ![Figure 9.1 — A reconciliation loop: observe, compare with Git, act, repeat](../../assets/diagrams/rendered/ch09-loop.png){#fig-9-1 width="100%"}
 
@@ -123,7 +123,7 @@ Decide how changes reach clusters.
 ## 9.2 GitOps Tools {#sec-gitops-tools}
 
 Several tools implement GitOps for Kubernetes and beyond. This section describes what they do and
-how to run them. Figure 9.2 shows which kind of agent reconciles clusters, cloud resources and infrastructure code.
+how to run them. In Figure 9.2, note that all three kinds of controller read from the same Git repository.
 
 ![Figure 9.2 — GitOps agents for clusters, control planes for cloud resources, and run controllers for infrastructure code](../../assets/diagrams/rendered/ch09-tools.png){#fig-9-2 width="100%"}
 
@@ -228,7 +228,7 @@ Decide how GitOps agents are deployed.
 ## 9.3 Promotion between Environments {#sec-promotion}
 
 Changes must move from test to production in a controlled way. This section describes how promotion
-works in GitOps. Figure 9.3 promotes by changing the version in each environment's folder.
+works in GitOps. In Figure 9.3, note that production starts in the second region, not the primary one.
 
 ![Figure 9.3 — Promotion as a change of version in each environment's folder, one pull request at a time](../../assets/diagrams/rendered/ch09-promotion.png){#fig-9-3 width="100%"}
 
@@ -318,7 +318,7 @@ Decide how changes move to production.
 ## 9.4 Rebuilding an Environment from Code {#sec-rebuilding}
 
 If an environment cannot be rebuilt from code, something lives outside it. This section describes
-how rebuilds work and how to test them. Figure 9.4 rebuilds foundations, platforms, add-ons, then workloads and data, in that order.
+how rebuilds work and how to test them. In Figure 9.4, note the last step: the first rebuild took two days and 14 manual steps.
 
 ![Figure 9.4 — Rebuilding an environment: foundations, platforms, add-ons, then workloads and data, all from code and backups](../../assets/diagrams/rendered/ch09-rebuild.png){#fig-9-4 width="100%"}
 
@@ -412,7 +412,7 @@ Decide how often environments are rebuilt.
 ## 9.5 Emergency Changes {#sec-emergency-changes}
 
 Incidents sometimes need changes faster than a review. This section describes how to make them
-without breaking the model. Figure 9.5 shows an emergency change that ends back in Git.
+without breaking the model. In Figure 9.5, note that even the break-glass path ends with the change written back to Git before the agent resumes.
 
 ![Figure 9.5 — An emergency change path that ends back in Git](../../assets/diagrams/rendered/ch09-emergency.png){#fig-9-5 width="100%"}
 
@@ -505,7 +505,7 @@ could be rebuilt from code. The first attempt took about two days and stopped at
 
 **Approach.** The Kubernetes platform team and the order platform team rebuilt the test environment
 every month. After each rebuild, they removed the manual steps that cost most time: seven after the
-first, then two or three each month. The bootstrap became a pipeline stored in the vault.
+first, then two or three each month. The bootstrap became a pipeline stored in the vault. Table 9.2 shows the five drills: each fix cut the time and the manual steps, down to two hours and none.
 
 | Rebuild | Month | Duration | Manual steps | Main fix after |
 | :--- | :--- | :--- | :--- | :--- |
@@ -519,7 +519,7 @@ first, then two or three each month. The bootstrap became a pipeline stored in t
 
 **Decisions.** The rebuild used only code, images and backups from the vault. Test data came from a
 masked copy refreshed weekly. The rebuild ran on the first Monday of each month and its duration was
-a team measure. Figure 9.6 shows the monthly rebuild from the vault and the hidden dependency found in month 16.
+a team measure. In Figure 9.6, follow the dashed arrow: the image pulled from the production registry was the hidden dependency found in month 16.
 
 ![Figure 9.6 — The retailer's monthly test rebuild from the vault. Dashed: the hidden dependency found in month 16](../../assets/diagrams/rendered/ch09-testrebuild.png){#fig-9-6 width="100%"}
 

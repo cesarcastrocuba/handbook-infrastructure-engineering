@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB; newrank=true;
+ a [class="titled", label="Service account\none per service"];
+ t [class="titled", label="Platform token\nsigned, short-lived"];
+ f [class="focal titled", label="Federated exchange\ncluster issuer to cloud"];
+ r [class="titled", label="Narrow role\nshort-lived credentials"];
+ a -> t; t -> f; f -> r;
+ a -> r [style=invis];
+ {rank=same; a; t}
+ {rank=same; r; f}
+}

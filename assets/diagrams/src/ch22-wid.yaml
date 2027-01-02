@@ -1,8 +1,0 @@
-type: steps
-title: Workload identity instead of stored keys
-alt: Each service runs under its own service account, the cluster signs a short-lived projected token with an audience, the cloud identity service exchanges it through federation for short-lived credentials, and the workload calls cloud resources with a narrow role.
-items:
-  - {label: Service account, text: "one per service"}
-  - {label: Platform token, text: "signed, short-lived"}
-  - {label: Federated exchange, text: "cluster issuer to cloud", highlight: true}
-  - {label: Narrow role, text: "short-lived credentials"}

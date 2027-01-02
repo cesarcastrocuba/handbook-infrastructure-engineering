@@ -30,7 +30,7 @@ shared and measured. All model traffic still passes through the model gateway.
 ## 21.1 Accelerator Drivers, Operators and Nodes {#sec-accelerator-nodes}
 
 Accelerators need special nodes and software. This section describes how they are provided on
-Kubernetes. Figure 21.1 stacks the hardware, driver, toolkit and device plugin of an accelerator node.
+Kubernetes. In Figure 21.1, note that one operator manages every layer, from driver to device plugin.
 
 ![Figure 21.1 — An accelerator node: hardware, driver, container toolkit and device plugin, managed by an operator](../../assets/diagrams/rendered/ch21-gpu.png){#fig-21-1 width="100%"}
 
@@ -132,7 +132,7 @@ Decide how accelerators are shared.
 
 ## 21.2 Serving Engines on Kubernetes {#sec-serving-engines}
 
-Models are served by specialized engines. This section describes how they run on clusters. Figure 21.2 follows a request through the gateway to serving pods that load weights from storage.
+Models are served by specialized engines. This section describes how they run on clusters. In Figure 21.2, note that weights come from regional storage, not from the image.
 
 ![Figure 21.2 — Serving an open-weight model: gateway, serving engine pods on accelerator nodes, weights from storage](../../assets/diagrams/rendered/ch21-serve.png){#fig-21-2 width="100%"}
 
@@ -233,7 +233,7 @@ Decide how open-weight models are served.
 ## 21.3 Agent Sandboxes on Kubernetes and MicroVMs {#sec-agent-sandboxes-k8s}
 
 Agents that run code need isolation. This section describes sandboxes for agents on clusters and
-microVMs. Figure 21.3 orders the isolation options for agent code from weakest to strongest.
+microVMs. In Figure 21.3, note where the highlighted microVM sits: its own kernel per sandbox, short of a full virtual machine.
 
 ![Figure 21.3 — Isolation options for agent code, from weakest to strongest](../../assets/diagrams/rendered/ch21-sandbox.png){#fig-21-3 width="100%"}
 
@@ -329,7 +329,7 @@ Decide where agents run code.
 
 ## 21.4 Model Storage and Distribution {#sec-model-storage}
 
-Model weights are large files. This section describes how to store and distribute them. Figure 21.4 moves weights from the registry through regional storage to a node cache.
+Model weights are large files. This section describes how to store and distribute them. In Figure 21.4, note that checksums are verified twice: at the registry and at load in the serving pod.
 
 ![Figure 21.4 — Getting weights to serving pods quickly: registry, regional storage, node cache](../../assets/diagrams/rendered/ch21-weights.png){#fig-21-4 width="100%"}
 
@@ -418,7 +418,7 @@ Decide how weights reach serving nodes.
 
 ## 21.5 Capacity Planning for Accelerators {#sec-accelerator-capacity}
 
-Accelerators are scarce and expensive. This section describes how capacity is planned. Figure 21.5 matches committed, on-demand and spot capacity to steady load, peaks and batch.
+Accelerators are scarce and expensive. This section describes how capacity is planned. In Figure 21.5, note the quota line: regional quotas are requested six weeks before December.
 
 ![Figure 21.5 — Accelerator capacity: committed for steady load, on-demand for peaks, spot for batch](../../assets/diagrams/rendered/ch21-capacity.png){#fig-21-5 width="100%"}
 
@@ -515,7 +515,7 @@ this batch-heavy work. Legal approved the model's licence.
 **Approach.** The team registered the model with checksums and evaluation results. It ran a serving
 engine on four accelerator nodes in the primary region, behind the model gateway, with the catalogue
 model as fallback. The plan mirrored weights to regional object storage, but the first replicas
-still pulled them from the public hub.
+still pulled them from the public hub. Table 21.4 shows the trade: cost per text fell by more than half for a slightly lower quality score.
 
 | Measure | Catalogue model | Self-hosted (fourth month of service) |
 | :--- | :--- | :--- |
@@ -527,7 +527,7 @@ still pulled them from the public hub.
 : Catalogue model and self-hosted model compared
 
 **Decisions.** The team kept the catalogue model as fallback through the gateway. It scaled serving
-on queue length and ran large batches at night on spot capacity with checkpoints. Figure 21.6 shows the model serving path and the first start that was too slow.
+on queue length and ran large batches at night on spot capacity with checkpoints. In Figure 21.6, the dashed arrow is the first version's start path, pulling weights from the public hub, which was too slow.
 
 ![Figure 21.6 — Serving the open-weight model; dashed: the first start path that was too slow](../../assets/diagrams/rendered/ch21-openweight.png){#fig-21-6 width="100%"}
 

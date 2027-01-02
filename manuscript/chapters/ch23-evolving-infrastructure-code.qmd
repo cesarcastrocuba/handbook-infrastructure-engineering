@@ -31,7 +31,7 @@ code.
 ## 23.1 Refactoring Infrastructure Code {#sec-refactoring}
 
 Refactoring changes code structure without changing real resources. This section describes how it is
-done safely. Figure 23.1 moves code and state while the plan shows no changes.
+done safely. In Figure 23.1, note the test at the end: the plan shows zero adds, changes and destroys in every environment.
 
 ![Figure 23.1 — Refactoring without changing resources: code moves, state follows, the plan shows no changes](../../assets/diagrams/rendered/ch23-refactor.png){#fig-23-1 width="100%"}
 
@@ -119,7 +119,7 @@ Decide how state moves are done.
 
 ## 23.2 Tool and Licence Changes {#sec-tool-licence-changes}
 
-Tools change versions, owners and licences. This section describes how to respond. Figure 23.2 follows a tool change from inventory to a staged move.
+Tools change versions, owners and licences. This section describes how to respond. In Figure 23.2, note that the decision record is reviewed yearly, not made once.
 
 ![Figure 23.2 — Responding to a tool change: inventory, options, decision, staged move](../../assets/diagrams/rendered/ch23-toolchange.png){#fig-23-2 width="100%"}
 
@@ -216,7 +216,7 @@ Decide how the infrastructure tool is reviewed.
 
 ## 23.3 Deprecations and Provider Upgrades {#sec-deprecations}
 
-Providers change their APIs and resources. This section describes how to keep up. Figure 23.3 replaces rare big jumps with steady, tested upgrades in rings.
+Providers change their APIs and resources. This section describes how to keep up. In Figure 23.3, note that deprecation warnings go to owners with due dates.
 
 ![Figure 23.3 — Steady upgrades: automated update requests, tests and rings instead of rare big jumps](../../assets/diagrams/rendered/ch23-upgrades.png){#fig-23-3 width="100%"}
 
@@ -316,7 +316,7 @@ Decide how version updates are merged.
 ## 23.4 Retiring Infrastructure Safely {#sec-retiring}
 
 Infrastructure that is no longer needed should go. This section describes how to remove it safely.
-Figure 23.4 sets out the steps of safe retirement.
+In Figure 23.4, note the wait in the third step: routes removed and scaled to zero before anything is deleted.
 
 ![Figure 23.4 — Safe retirement: find, confirm, isolate, back up, remove, record](../../assets/diagrams/rendered/ch23-retire.png){#fig-23-4 width="100%"}
 
@@ -403,7 +403,7 @@ Decide how unused resources are removed.
 
 ## 23.5 Keeping the Codebase Healthy {#sec-codebase-health}
 
-A healthy codebase can change easily. This section describes how to measure and keep it so. Figure 23.5 lists the codebase health indicators reviewed regularly.
+A healthy codebase can change easily. This section describes how to measure and keep it so. In Figure 23.5, the highlighted drift indicator fell from about 6 % of stacks a week to about 2 %.
 
 ![Figure 23.5 — Codebase health indicators reviewed regularly](../../assets/diagrams/rendered/ch23-health.png){#fig-23-5 width="100%"}
 
@@ -505,7 +505,7 @@ to continue during the move.
 **Approach.** The platform team used its inventory of modules, stacks and versions. It first pinned
 exact versions in every root module and runner image. Module changes were made mechanically, largely
 by agents through pull requests, as Chapter 20 describes. Stacks moved in rings: sandbox,
-non-production, then production, by owner.
+non-production, then production, by owner. Table 23.4 shows the size of the upgrade and the one team that was blocked for half a day.
 
 | Measure | Value |
 | :--- | :--- |
@@ -519,7 +519,7 @@ non-production, then production, by owner.
 
 **Decisions.** The team made runner images the only place where the tool ran for applies. Root
 modules declared the exact allowed versions. Upgrading a stack was a pull request with a plan
-showing no resource changes. Figure 23.6 shows the move in rings guarded by version pins and the forgotten runner.
+showing no resource changes. In Figure 23.6, the dashed arrow is the forgotten runner pool that surfaced in week 6.
 
 ![Figure 23.6 — The move in rings, with version pins as the guard; dashed: the forgotten runner](../../assets/diagrams/rendered/ch23-move600.png){#fig-23-6 width="100%"}
 

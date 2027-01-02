@@ -1,5 +1,5 @@
 {
-  "commit": "12d9e9b345f440682ff46a3242acf34f072c87ab",
+  "commit": "7e1cca6847cbbe286b23725a1812d372ecec8935",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -120,7 +120,7 @@
       "name": "AWS Controllers for Kubernetes",
       "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://aws-controllers-k8s.github.io/community/"
+      "url": "https://aws-controllers-k8s.github.io/docs"
     },
     "aws-ec2-image-builder": {
       "category": "machine-image-builders",
@@ -661,6 +661,7 @@
       "category": "coding-agents",
       "licence": "Commercial",
       "name": "GitHub Copilot cloud agent",
+      "notes": "Renamed from Copilot coding agent to Copilot cloud agent in 2026 (GitHub changelog).",
       "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent"
@@ -1569,7 +1570,8 @@
       "citation": "Alexandru Agache, Marc Brooker, Andreea Florescu, Alexandra Iordache, Anthony Liguori, Rolf Neugebauer, Phil Piwonka and Diana-Maria Popa. \"Firecracker: Lightweight Virtualization for Serverless Applications\". *17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)*, 2020.",
       "kind": "article",
       "label": "Agache et al.",
-      "title": "17th USENIX Symposium on Networked Systems Design and Implementation (NSDI 20)",
+      "reviewed": "2027-01-02",
+      "title": "Firecracker: Lightweight Virtualization for Serverless Applications",
       "url": "https://www.usenix.org/conference/nsdi20/presentation/agache",
       "year": 2020
     },
@@ -1580,6 +1582,8 @@
       "citation": "Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016.",
       "kind": "book",
       "label": "Beyer et al.",
+      "notes": "O'Reilly lists a newer Site Reliability Engineering edition (ISBN 9798341607675); check at the next edition.",
+      "reviewed": "2027-01-02",
       "title": "Site Reliability Engineering: How Google Runs Production Systems",
       "url": "https://sre.google/sre-book/table-of-contents/",
       "year": 2016
@@ -1606,7 +1610,9 @@
       "citation": "Center for Internet Security. *CIS Kubernetes Benchmark* and provider-specific managed Kubernetes benchmarks. Current versions.",
       "kind": "guideline",
       "label": "CIS Kubernetes Benchmark",
-      "title": "CIS Kubernetes Benchmark"
+      "reviewed": "2027-01-02",
+      "title": "CIS Kubernetes Benchmark",
+      "url": "https://www.cisecurity.org/benchmark/kubernetes"
     },
     "cisa-kev": {
       "aliases": [
@@ -1616,7 +1622,9 @@
       "citation": "Cybersecurity and Infrastructure Security Agency. *Known Exploited Vulnerabilities Catalog*. Continuously updated.",
       "kind": "web",
       "label": "Known Exploited Vulnerabilities Catalog",
-      "title": "Known Exploited Vulnerabilities Catalog"
+      "reviewed": "2027-01-02",
+      "title": "Known Exploited Vulnerabilities Catalog",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
     },
     "cni-specification": {
       "citation": "Container Network Interface project (CNCF). *Container Network Interface (CNI) Specification*. Consulted December 2026.",
@@ -1631,7 +1639,8 @@
       "citation": "Donenfeld, J. A. \"WireGuard: Next Generation Kernel Network Tunnel\". *Network and Distributed System Security Symposium (NDSS)*, 2017.",
       "kind": "article",
       "label": "Donenfeld (2017)",
-      "title": "Network and Distributed System Security Symposium (NDSS)",
+      "reviewed": "2027-01-02",
+      "title": "WireGuard: Next Generation Kernel Network Tunnel",
       "url": "https://www.wireguard.com/papers/wireguard.pdf",
       "year": 2017
     },
@@ -1642,6 +1651,7 @@
       "citation": "DORA. *DORA Research Program and Software Delivery Performance Metrics*. Consulted December 2026.",
       "kind": "web",
       "label": "DORA",
+      "reviewed": "2027-01-02",
       "title": "DORA Research Program and Software Delivery Performance Metrics",
       "url": "https://dora.dev/",
       "year": 2026
@@ -1668,6 +1678,7 @@
       "citation": "Linux Foundation. *Filesystem Hierarchy Standard*, version 3.0. 2015.",
       "kind": "standard",
       "label": "Filesystem Hierarchy Standard",
+      "reviewed": "2027-01-02",
       "title": "Filesystem Hierarchy Standard",
       "url": "https://refspecs.linuxfoundation.org/FHS_3.0/fhs/index.html",
       "year": 2015
@@ -1676,6 +1687,7 @@
       "citation": "Gregg, B. *The USE Method*. Consulted December 2026.",
       "kind": "web",
       "label": "Brendan Gregg",
+      "reviewed": "2027-01-02",
       "title": "The USE Method",
       "url": "https://www.brendangregg.com/usemethod.html",
       "year": 2026
@@ -1693,6 +1705,7 @@
       "citation": "KVM project. *Kernel Virtual Machine*, documentation. Consulted December 2026.",
       "kind": "web",
       "label": "KVM project",
+      "reviewed": "2027-01-02",
       "title": "Kernel Virtual Machine",
       "url": "https://linux-kvm.org/",
       "year": 2026
@@ -1706,12 +1719,13 @@
       "url": "https://www.thoughtworks.com/insights/books/infrastructure-as-code-3rd-ed",
       "year": 2025
     },
-    "nftables-wiki": {
-      "citation": "Netfilter project. *nftables wiki*. Consulted December 2026.",
-      "kind": "web",
-      "label": "nftables documentation",
-      "title": "nftables wiki",
-      "url": "https://wiki.nftables.org/",
+    "nft-manual-page": {
+      "citation": "Netfilter project. *nft(8): Administration tool of the nftables framework for packet filtering and classification*. Manual page, updated 2026. Consulted January 2027.",
+      "kind": "documentation",
+      "label": "nft manual page",
+      "reviewed": "2027-01-02",
+      "title": "nft(8) manual page",
+      "url": "https://netfilter.org/projects/nftables/manpage.html",
       "year": 2026
     },
     "nist-sp-800-123": {
@@ -1741,17 +1755,19 @@
       "year": 2022
     },
     "oci-image-spec": {
-      "citation": "Open Container Initiative. *OCI Image Format Specification*, version 1.1. 2024.",
+      "citation": "Open Container Initiative. *OCI Image Format Specification*, version 1.1.1. 2025.",
       "kind": "standard",
       "label": "OCI Image Format",
+      "reviewed": "2027-01-02",
       "title": "OCI Image Format Specification",
       "url": "https://github.com/opencontainers/image-spec",
-      "year": 2024
+      "year": 2025
     },
     "openconfig": {
       "citation": "OpenConfig working group. *OpenConfig* (data models and gNMI specification). Consulted December 2026.",
       "kind": "web",
       "label": "OpenConfig",
+      "reviewed": "2027-01-02",
       "title": "OpenConfig",
       "url": "https://www.openconfig.net/",
       "year": 2026
@@ -1976,7 +1992,7 @@
       "citation": "Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.",
       "kind": "web",
       "label": "Sigstore",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "title": "Sigstore documentation",
       "url": "https://docs.sigstore.dev/",
       "year": 2026
@@ -2010,6 +2026,7 @@
       "citation": "systemd project. *systemd System and Service Manager*, documentation. Consulted December 2026.",
       "kind": "web",
       "label": "systemd",
+      "reviewed": "2027-01-02",
       "title": "systemd System and Service Manager",
       "url": "https://systemd.io/",
       "year": 2026
