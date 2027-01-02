@@ -29,7 +29,7 @@ tools apply one desired state to many clusters and report drift.
 ## 13.1 Custom Resources and Operators {#sec-operators}
 
 Kubernetes can learn new kinds of objects. This section describes custom resources and the operators
-that act on them. Figure 13.1 shows the definition, resources and controller that make an operator.
+that act on them. In Figure 13.1, note the count in the controller box: 14 operators in year 2, 11 of them owned by the platform team.
 
 ![Figure 13.1 — An operator: a custom resource definition, custom resources and a controller that reconciles them](../../assets/diagrams/rendered/ch13-operator.png){#fig-13-1 width="100%"}
 
@@ -121,7 +121,7 @@ Decide when to adopt an operator.
 ## 13.2 Managing Cloud Resources from Kubernetes {#sec-cloud-from-k8s}
 
 Some teams want to create databases and buckets the same way they deploy services. This section
-describes the options and their trade-offs. Figure 13.2 compares a code pipeline and a cluster controller for a cloud database.
+describes the options and their trade-offs. In Figure 13.2, note the split: databases and networks go through the reviewed pipeline, queues and buckets through the controller in development only.
 
 ![Figure 13.2 — Two ways to manage a cloud database: an infrastructure code pipeline or a cluster controller](../../assets/diagrams/rendered/ch13-cloudops.png){#fig-13-2 width="100%"}
 
@@ -222,7 +222,7 @@ Decide how cloud resources for teams are created.
 ## 13.3 Cluster Add-ons {#sec-add-ons}
 
 Every cluster needs the same base services. This section describes the standard add-on set and how
-it is managed. Figure 13.3 stacks the standard add-ons installed before workloads.
+it is managed. In Figure 13.3, the highlighted security layer installs policies, certificates and secrets before any workload arrives.
 
 ![Figure 13.3 — A standard add-on set in layers, installed on every cluster before workloads](../../assets/diagrams/rendered/ch13-addons.png){#fig-13-3 width="100%"}
 
@@ -322,7 +322,7 @@ Decide how add-on versions are managed.
 
 ## 13.4 Upgrading Clusters {#sec-fleet-upgrades}
 
-Chapter 10 described one cluster's upgrade. This section describes upgrades across a fleet. Figure 13.4 shows each ring staying healthy before the next one starts.
+Chapter 10 described one cluster's upgrade. This section describes upgrades across a fleet. In Figure 13.4, note that store clusters come last and move in waves by country.
 
 ![Figure 13.4 — Upgrade rings: each ring must stay healthy for a set time before the next starts](../../assets/diagrams/rendered/ch13-rings.png){#fig-13-4 width="100%"}
 
@@ -409,7 +409,7 @@ Decide how long each ring soaks.
 
 ## 13.5 Fleet Operations {#sec-fleet-operations}
 
-Many clusters need one way of working. This section describes how fleets are managed. Figure 13.5 drives regional and store clusters from one Git repository.
+Many clusters need one way of working. This section describes how fleets are managed. In Figure 13.5, note that one repository reaches 220 store clusters through labels, not through per-store changes.
 
 ![Figure 13.5 — One Git repository drives regional and store clusters through fleet tools and agents](../../assets/diagrams/rendered/ch13-fleet.png){#fig-13-5 width="100%"}
 
@@ -516,7 +516,7 @@ within one quarter, avoiding the December freeze. Store upgrades could only run 
 
 **Approach.** The platform team, with the store and edge team for the store waves, ran the upgrade
 pipeline through five rings. Store clusters went in
-waves by country, starting with the two smallest.
+waves by country, starting with the two smallest. Table 13.4 shows what each ring caught before the next one started.
 
 | Ring | Clusters | Started | Result |
 | :--- | :--- | :--- | :--- |
@@ -530,7 +530,7 @@ waves by country, starting with the two smallest.
 
 **Decisions.** Ring 1 found six services with one replica or strict disruption budgets. Their teams
 fixed them before production. In the stores, the team kept the previous node image on each device so
-that a failed upgrade could boot the old one. Figure 13.6 shows the store upgrade waves and the fallback used by three stores.
+that a failed upgrade could boot the old one. In Figure 13.6, follow the dashed path: three stores with full disks booted their fallback image and were rebuilt by 05:10.
 
 ![Figure 13.6 — Store upgrade waves with automatic fallback; dashed: path used by three stores](../../assets/diagrams/rendered/ch13-storeup.png){#fig-13-6 width="100%"}
 

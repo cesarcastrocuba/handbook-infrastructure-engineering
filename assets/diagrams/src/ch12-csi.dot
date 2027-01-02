@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB; newrank=true;
+ c [class="titled", label="Claim\nsize and access mode"];
+ s [class="focal titled", label="Storage class\nzonal standard, zonal fast,\nregional replicated"];
+ d [class="titled", label="CSI driver\nprovision, attach, mount"];
+ v [class="titled", label="Volume and snapshots\nzonal or regional;\nsnapshots copied away"];
+ c -> s; s -> d; d -> v;
+ c -> v [style=invis];
+ {rank=same; c; s}
+ {rank=same; v; d}
+}

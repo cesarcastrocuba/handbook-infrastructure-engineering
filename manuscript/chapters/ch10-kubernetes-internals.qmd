@@ -29,7 +29,7 @@ year, so upgrades are a routine, not a project.
 ## 10.1 The Control Plane {#sec-control-plane}
 
 The control plane decides what should run and where. This section describes its components and how
-they work together. Figure 10.1 arranges the control plane around the API server, with nodes below.
+they work together. In Figure 10.1, note that every component and client talks only to the API server; only the API server talks to etcd.
 
 ![Figure 10.1 — Kubernetes control plane components around the API server, with nodes below](../../assets/diagrams/rendered/ch10-cp.png){#fig-10-1 width="100%"}
 
@@ -124,7 +124,7 @@ Decide who runs the control plane.
 ## 10.2 etcd and the API Server {#sec-etcd-api-server}
 
 All state lives in etcd and all access goes through the API server. This section describes both and
-their limits. Figure 10.2 follows a request through authentication, authorization and admission to etcd.
+their limits. In Figure 10.2, note the etcd write: 210,000 objects, half of them events.
 
 ![Figure 10.2 — A request through the API server: authentication, authorization, admission, then storage in etcd](../../assets/diagrams/rendered/ch10-api.png){#fig-10-2 width="100%"}
 
@@ -215,7 +215,7 @@ Decide how heavy API clients are controlled.
 ## 10.3 Scheduler and Controllers {#sec-scheduler-controllers}
 
 The scheduler and controllers turn objects into running pods. This section describes how they work.
-Figure 10.3 follows a deployment through controllers, scheduler and kubelet to running pods.
+In Figure 10.3, the highlighted scheduler is the step that filters, scores and binds; until then the pods stay pending.
 
 ![Figure 10.3 — From a deployment to running pods: controllers create objects, the scheduler places pods, the kubelet starts them](../../assets/diagrams/rendered/ch10-sched.png){#fig-10-3 width="100%"}
 
@@ -305,7 +305,7 @@ Decide how cluster events are kept.
 ## 10.4 Nodes and the Container Runtime {#sec-nodes-runtime}
 
 Nodes run the pods the scheduler assigns. This section describes the kubelet, the container runtime
-and node health. Figure 10.4 stacks the node components from kubelet to containers.
+and node health. In Figure 10.4, note that the container runtime, not the kubelet, calls the CNI plugin for the pod network.
 
 ![Figure 10.4 — Components on a Kubernetes node, from kubelet to containers](../../assets/diagrams/rendered/ch10-node.png){#fig-10-4 width="100%"}
 
@@ -408,7 +408,7 @@ Decide how broken nodes are handled.
 ## 10.5 Upgrades and Versions {#sec-upgrades}
 
 Kubernetes changes quickly. This section describes versions, support windows and how to upgrade
-safely. Figure 10.5 sets the upgrade order within the version skew limits.
+safely. In Figure 10.5, note the first step: deprecated APIs are scanned before the control plane moves one minor version.
 
 ![Figure 10.5 — A cluster upgrade in order: control plane first, then add-ons and node pools, within version skew limits](../../assets/diagrams/rendered/ch10-versions.png){#fig-10-5 width="100%"}
 
@@ -508,7 +508,7 @@ kept running. The cluster ran on a managed service with limited control plane ac
 
 **Approach.** The platform team followed the request path. It read API request latency by verb and
 resource from control plane metrics, then the audit log to find heavy clients. It checked etcd size
-and the provider's throttling metrics.
+and the provider's throttling metrics. Table 10.2 shows what changed during the incident: list requests grew about fifteen times while the object count stayed flat.
 
 | Signal | Normal | During the incident |
 | :--- | :--- | :--- |
@@ -522,7 +522,7 @@ and the provider's throttling metrics.
 **Decisions.** The audit log showed that a cost-reporting tool installed two days earlier ran an
 agent on every node. Each copy listed all pods and config maps, page by page, in every namespace
 every 30 seconds. It used no watches. The team scaled the tool to zero, which brought latency back
-to normal within ten minutes. Figure 10.6 follows the diagnosis from symptoms to the heavy client and the fixes.
+to normal within ten minutes. In Figure 10.6, the highlighted audit log is where the diagnosis turned: heavy lists came from one tool.
 
 ![Figure 10.6 — The diagnosis path: from symptoms to the heavy client, then the fixes](../../assets/diagrams/rendered/ch10-slowapi.png){#fig-10-6 width="100%"}
 

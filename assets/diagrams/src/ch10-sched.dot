@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB; newrank=true;
+ d [class="titled", label="Deployment\ncontroller"];
+ r [class="titled", label="Replica set\npods pending"];
+ s [class="focal titled", label="Scheduler\nfilter, score, bind"];
+ k [class="titled", label="Kubelet\nstarts containers"];
+ d -> r; r -> s; s -> k;
+ d -> k [style=invis];
+ {rank=same; d; r}
+ {rank=same; k; s}
+}

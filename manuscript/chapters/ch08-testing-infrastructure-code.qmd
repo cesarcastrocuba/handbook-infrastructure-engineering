@@ -31,7 +31,7 @@ risks.
 ## 8.1 Static Analysis and Linting {#sec-static-analysis}
 
 The cheapest tests read code without running it. This section describes static analysis for
-infrastructure code. Figure 8.1 orders the test layers from fast and cheap to slow and realistic.
+infrastructure code. In Figure 8.1, look at the base: the first static scan alone produced about 2,400 findings.
 
 ![Figure 8.1 — Layers of infrastructure testing, from fast and cheap to slow and realistic](../../assets/diagrams/rendered/ch08-layers.png){#fig-8-1 width="100%"}
 
@@ -132,7 +132,7 @@ Decide how a new scanner is introduced.
 ## 8.2 Policy as Code {#sec-policy-as-code}
 
 Policies turn rules into checks that run automatically. This section describes how to write and run
-them for infrastructure. Figure 8.2 applies policy in pipelines, at the provider and in clusters.
+them for infrastructure. In Figure 8.2, compare the counts: about 90 plan checks, 21 organization policies and about 30 admission policies share one rule source.
 
 ![Figure 8.2 — Policy as code at three points: on plans in pipelines, at the provider and in clusters](../../assets/diagrams/rendered/ch08-policy.png){#fig-8-2 width="100%"}
 
@@ -236,7 +236,7 @@ Decide where a rule is enforced.
 ## 8.3 Plan and Unit Tests {#sec-plan-unit-tests}
 
 Modules need tests before release. This section describes tests that run without creating real
-resources. Figure 8.3 checks plans from example inputs without creating resources.
+resources. In Figure 8.3, the highlighted assertion is the point: a test caught that hub route tables would be replaced, before anything was built.
 
 ![Figure 8.3 — Plan and unit tests: example inputs produce plans that tests check, without creating resources](../../assets/diagrams/rendered/ch08-plantest.png){#fig-8-3 width="100%"}
 
@@ -329,7 +329,7 @@ Decide how much testing a module release needs.
 ## 8.4 Integration Tests in Ephemeral Environments {#sec-integration-tests}
 
 Some problems appear only with real resources. This section describes integration tests that create,
-check and destroy them. Figure 8.4 creates real resources in a test account, checks them and destroys them.
+check and destroy them. In Figure 8.4, note the cost in the last step: nightly suites cost about EUR 900 a month.
 
 ![Figure 8.4 — An integration test run: create real resources in a test account, check them, destroy them](../../assets/diagrams/rendered/ch08-ephemeral.png){#fig-8-4 width="100%"}
 
@@ -429,7 +429,7 @@ Decide when integration tests run.
 ## 8.5 Tests for Drift and Compliance {#sec-drift-compliance}
 
 Testing continues after deployment. This section describes checks that keep running against the live
-estate. Figure 8.5 feeds live-estate checks to owners and the backlog.
+estate. In Figure 8.5, note the drop in compliance findings, from about 1,100 in year 2 to about 150 in year 3.
 
 ![Figure 8.5 — Continuous checks on the live estate feeding owners and the backlog](../../assets/diagrams/rendered/ch08-continuous.png){#fig-8-5 width="100%"}
 
@@ -524,7 +524,7 @@ customer order data, which was not. The landing zone had no rule against public 
 **Approach.** The cloud foundation team wrote one rule in three places. A plan policy denied public
 access settings on storage unless the bucket carried an approved exception tag. An organization
 policy blocked public access in all units except one for public content. A detective rule reported
-any public bucket every hour.
+any public bucket every hour. Table 8.4 shows each layer starting in a soft mode in the first month and then turning to deny or page.
 
 | Layer | Rule | Mode first month | Mode after |
 | :--- | :--- | :--- | :--- |
@@ -537,7 +537,7 @@ any public bucket every hour.
 
 **Decisions.** Product images moved to a bucket in the public content unit behind the content
 delivery network. The two export buckets were made private and their contents reviewed by the
-privacy team. Each layer had tests with allowed and denied examples. Figure 8.6 shows the rule in three layers and where the month-10 attempt was stopped.
+privacy team. Each layer had tests with allowed and denied examples. In Figure 8.6, follow the dashed arrows: the public-bucket change of month 10 was stopped at the plan, the first of three layers.
 
 ![Figure 8.6 — The rule in three layers at the retailer. Dashed: the attempt in month 10 and where it was stopped](../../assets/diagrams/rendered/ch08-bucket.png){#fig-8-6 width="100%"}
 

@@ -30,7 +30,7 @@ Reading those kernel objects is how cluster networks are diagnosed.
 ## 15.1 Network Namespaces and Virtual Interfaces {#sec-namespaces-interfaces}
 
 Containers get their own network stacks from Linux namespaces. This section describes namespaces and
-the virtual interfaces that connect them. Figure 15.1 connects a pod's namespace to the node through a virtual Ethernet pair.
+the virtual interfaces that connect them. In Figure 15.1, note the veth pair: one end sits in the pod and one on the node, which is how packets leave the pod.
 
 ![Figure 15.1 — A pod's network namespace connected to the node through a virtual Ethernet pair](../../assets/diagrams/rendered/ch15-netns.png){#fig-15-1 width="100%"}
 
@@ -123,7 +123,7 @@ Decide how pod traffic crosses nodes.
 ## 15.2 Packet Filtering with nftables {#sec-nftables}
 
 Linux filters packets in the kernel. This section describes netfilter, nftables and connection
-tracking. Figure 15.2 marks the netfilter hooks on a packet's path through the host.
+tracking. In Figure 15.2, note that the filter rules and connection tracking act only after the routing decision.
 
 ![Figure 15.2 — Netfilter hooks on the path of a packet through a Linux host](../../assets/diagrams/rendered/ch15-nft.png){#fig-15-2 width="100%"}
 
@@ -149,7 +149,7 @@ one syntax and efficient sets and maps.
 
 **What it includes.** Tables, chains and rules in one language. Sets and maps for large lists.
 Atomic rule-set replacement. Compatibility layers for iptables commands. The
-[nftables documentation]{source=nftables-wiki} describes the syntax.
+[nft manual page]{source=nft-manual-page} describes the syntax.
 
 **Why it is needed.** Mixing old iptables rules and nftables rules on one host makes behaviour hard
 to predict. Pick one and migrate.
@@ -215,7 +215,7 @@ Decide how host firewall rules are managed.
 ## 15.3 eBPF in the Network Path {#sec-ebpf-path}
 
 eBPF runs programs in the kernel at points where packets pass. This section describes where it hooks
-in and what it changes. Figure 15.3 marks the eBPF hook points from the network card to sockets.
+in and what it changes. In Figure 15.3, note that XDP acts at the driver, before the kernel's own stack sees the packet.
 
 ![Figure 15.3 — eBPF hook points on the packet path, from the network card to sockets](../../assets/diagrams/rendered/ch15-ebpfhooks.png){#fig-15-3 width="100%"}
 
@@ -306,7 +306,7 @@ Decide where node packet handling runs.
 ## 15.4 Container Network Interfaces {#sec-cni}
 
 Kubernetes leaves pod networking to plugins. This section describes the container network interface
-and how plugins differ. Figure 15.4 shows the container runtime calling the CNI plugin when the kubelet asks it, through CRI, to create each pod sandbox.
+and how plugins differ. In Figure 15.4, note the address box: each node gets a range from the cluster's /16.
 
 ![Figure 15.4 — The runtime, asked by the kubelet to create a pod sandbox, calls the CNI plugin to wire the pod into the network](../../assets/diagrams/rendered/ch15-cni.png){#fig-15-4 width="100%"}
 
@@ -406,7 +406,7 @@ Decide which network plugin new clusters use.
 ## 15.5 Kubernetes Services and Network Policies {#sec-services-policies}
 
 Services give pods stable addresses; policies control who may talk to whom. This section describes
-how both become kernel rules. Figure 15.5 maps a stable service address to ready pod endpoints.
+how both become kernel rules. In Figure 15.5, note that endpoint slices list ready pods only, so the data plane never sends traffic to a pod that is not ready.
 
 ![Figure 15.5 — A Kubernetes service: a stable address that the data plane maps to ready pod endpoints](../../assets/diagrams/rendered/ch15-svc.png){#fig-15-5 width="100%"}
 
@@ -504,7 +504,7 @@ every node, and there was no flow visibility for the coming network policies.
 **Approach.** The platform team chose an eBPF plugin with kube-proxy replacement and flow records.
 It tested the plugin in a sandbox cluster for four weeks. Non-production clusters were rebuilt with
 the new plugin from code. Production clusters were migrated node pool by node pool, using the
-plugin's migration mode to run both plugins side by side.
+plugin's migration mode to run both plugins side by side. Table 15.2 shows the gains of the plugin change, from 40 seconds to under 2 for endpoint changes.
 
 | Measure | Before (month 13) | After (month 18) |
 | :--- | :--- | :--- |
@@ -516,7 +516,7 @@ plugin's migration mode to run both plugins side by side.
 : The retailer's network plugin change before and after
 
 **Decisions.** The team kept the host firewall in nftables and moved pod traffic to eBPF. It
-migrated the second region first, then the primary region, one node pool per night. Figure 15.6 follows the plugin migration from non-production to production node pools and the monitoring agent failure found on the way.
+migrated the second region first, then the primary region, one node pool per night. In Figure 15.6, note the failure box: the monitoring agent's own iptables rules cost two services 20 minutes of connections.
 
 ![Figure 15.6 — The migration path: non-production first, then production one node pool a night, with the failure found on the way](../../assets/diagrams/rendered/ch15-ebpfmig.png){#fig-15-6 width="100%"}
 

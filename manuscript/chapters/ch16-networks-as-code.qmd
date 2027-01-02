@@ -29,7 +29,7 @@ models, labs and policies before they reach production, and rolled out in waves.
 ## 16.1 Cloud Networks in Code {#sec-cloud-networks-code}
 
 Cloud networks are created through APIs. This section describes how they are kept in infrastructure
-code. Figure 16.1 separates the network team's hubs from the spokes created by account vending.
+code. In Figure 16.1, note that spokes come through account vending with ranges from address management, not from the network team's hands.
 
 ![Figure 16.1 — Network modules in layers: shared hubs by the network team, spokes through the account vending pipeline](../../assets/diagrams/rendered/ch16-cloudnet.png){#fig-16-1 width="100%"}
 
@@ -120,7 +120,7 @@ Decide who changes cloud network rules.
 ## 16.2 Automating Network Devices {#sec-device-automation}
 
 Data centre, campus and store devices still need configuration. This section describes how they are
-automated. Figure 16.2 turns data and templates into configurations applied through APIs.
+automated. In Figure 16.2, the highlighted step is the review: the generated configuration is read in the pull request before it is applied.
 
 ![Figure 16.2 — Device automation: data and templates produce configurations, which are applied through APIs and checked](../../assets/diagrams/rendered/ch16-devauto.png){#fig-16-2 width="100%"}
 
@@ -222,7 +222,7 @@ Decide how store and branch devices are configured.
 ## 16.3 Network Source of Truth {#sec-source-of-truth}
 
 Automation needs data about what the network should be. This section describes the source of truth.
-Figure 16.3 shows the source of truth feeding automation, documentation and checks.
+In Figure 16.3, note the rule on imports: one owner per data set.
 
 ![Figure 16.3 — The source of truth feeds automation, documentation and checks](../../assets/diagrams/rendered/ch16-sot.png){#fig-16-3 width="100%"}
 
@@ -322,7 +322,7 @@ Decide how changes to the source of truth are made.
 ## 16.4 Model-Driven Telemetry and Configuration {#sec-model-driven}
 
 Modern devices expose structured interfaces. This section describes data models, protocols and
-streaming telemetry. Figure 16.4 shows data models, configuration protocols and streamed telemetry.
+streaming telemetry. In Figure 16.4, note that the same protocols carry configuration in and streamed telemetry out.
 
 ![Figure 16.4 — Model-driven management: data models define structure; protocols carry configuration and streamed telemetry](../../assets/diagrams/rendered/ch16-yang.png){#fig-16-4 width="100%"}
 
@@ -413,7 +413,7 @@ Decide how device state is collected.
 ## 16.5 Testing Network Changes {#sec-testing-network-changes}
 
 Network changes are tested like other code. This section describes models, labs and rollout in
-waves. Figure 16.5 tests a change with data checks, model analysis, lab and waves.
+waves. In Figure 16.5, note the highlighted pilot waves: health checks pause the rollout automatically.
 
 ![Figure 16.5 — Testing a network change: data checks, model analysis, lab and waves](../../assets/diagrams/rendered/ch16-nettest.png){#fig-16-5 width="100%"}
 
@@ -519,7 +519,7 @@ attempt. By month 14, electronic shelf labels and new store devices needed about
 **Approach.** The network team moved store intent into the source of truth and templates in a
 repository. A pull request changed data or a template. The pipeline validated data, rendered
 configuration, ran model analysis and tested in a virtual lab. On merge, it drove the provider's
-controller API in waves.
+controller API in waves. Table 16.4 shows the move from tickets to pull requests: lead time fell from six working days to one.
 
 | Measure | Year 1 (tickets) | Year 3 (pull requests) |
 | :--- | :--- | :--- |
@@ -532,7 +532,7 @@ controller API in waves.
 
 **Decisions.** The provider kept operating the platform and its controller. The retailer owned
 intent, templates and the pipeline. Changes in the controller's interface raised alerts and had to
-be written back within two days. Figure 16.6 shows the store change flow and the wave check that stopped a bad template.
+be written back within two days. In Figure 16.6, follow the dashed path: a wave check stopped the month 20 template after payment latency rose in three stores.
 
 ![Figure 16.6 — Store change flow after the move; dashed: the wave check that stopped a bad template](../../assets/diagrams/rendered/ch16-storepr.png){#fig-16-6 width="100%"}
 

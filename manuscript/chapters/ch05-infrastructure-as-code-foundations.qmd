@@ -29,7 +29,7 @@ and boring.
 
 ## 5.1 Declarative and Imperative {#sec-declarative-imperative}
 
-Infrastructure code comes in two styles. This section explains each and where it fits. Figure 5.1 contrasts describing the end state with listing the steps.
+Infrastructure code comes in two styles. This section explains each and where it fits. In Figure 5.1, note where the plan appears: only the declarative path computes one before touching the estate.
 
 ![Figure 5.1 — Declarative and imperative styles: describing the end state versus listing the steps](../../assets/diagrams/rendered/ch05-styles.png){#fig-5-1 width="100%"}
 
@@ -122,7 +122,7 @@ Decide which style each kind of work uses.
 ## 5.2 State and Drift {#sec-state-drift}
 
 Declarative tools must know what they manage. This section describes state, how to protect it and
-how to find drift. Figure 5.2 compares code, state and reality, and marks drift as any difference.
+how to find drift. In Figure 5.2, look at the highlighted nightly plan: it found drift in about 6 % of stacks each week.
 
 ![Figure 5.2 — Three views of a resource: code, state and reality; drift is any difference between them](../../assets/diagrams/rendered/ch05-state.png){#fig-5-2 width="100%"}
 
@@ -214,7 +214,7 @@ Decide where infrastructure state lives.
 ## 5.3 Tools and Languages {#sec-tools}
 
 Many tools can describe infrastructure. This section compares them on what matters for an
-enterprise. Figure 5.3 places the tools by provider scope and by kind of language.
+enterprise. In Figure 5.3, note the highlighted box: one multi-provider declarative tool became the retailer's default from year 1.
 
 ![Figure 5.3 — Infrastructure code tools by scope: one provider or many, configuration language or programming language](../../assets/diagrams/rendered/ch05-tools.png){#fig-5-3 width="100%"}
 
@@ -320,7 +320,7 @@ Decide the default infrastructure code tool.
 ## 5.4 Providers and Modules {#sec-providers-modules}
 
 Tools reach platforms through providers and reuse patterns through modules. This section describes
-both. Figure 5.4 packages resources in modules and composes modules into stacks.
+both. In Figure 5.4, note the module library figures: about 600 modules, of which 70 are used by more than five teams.
 
 ![Figure 5.4 — Modules package resources behind an interface; stacks compose modules for one environment](../../assets/diagrams/rendered/ch05-modules.png){#fig-5-4 width="100%"}
 
@@ -413,7 +413,7 @@ Decide how to divide infrastructure code into stacks.
 ## 5.5 Principles of Good Infrastructure Code {#sec-principles}
 
 Infrastructure code lasts years and is read under pressure. This section sets out principles that
-keep it safe. Figure 5.5 pairs each principle of good code with the practice that carries it.
+keep it safe. In Figure 5.5, note the highlighted code guide: its test is that a reviewer understands the plan without running the code.
 
 ![Figure 5.5 — Principles of good infrastructure code and the practice that carries each](../../assets/diagrams/rendered/ch05-principles.png){#fig-5-5 width="100%"}
 
@@ -508,7 +508,7 @@ could not be stopped for rebuilds.
 
 **Approach.** The cloud foundation team chose import over rebuild for long-lived resources and
 rebuild for simple ones. Each account was handled in a batch with its owning team. Generated code
-was cleaned before merging, and a plan with no changes was the acceptance test.
+was cleaned before merging, and a plan with no changes was the acceptance test. Table 5.2 shows how the method changed by batch: import for the shared network and data stores, rebuild for the rest.
 
 | Batch | Accounts | Resources | Method | Weeks |
 | :--- | :--- | :--- | :--- | :--- |
@@ -521,7 +521,7 @@ was cleaned before merging, and a plan with no changes was the acceptance test.
 
 **Decisions.** After each batch, console write access was removed for that account. Nightly plans
 reported drift to owners. Emergency console changes required a follow-up pull request within two
-working days. Figure 5.6 follows the import batches by account and the failure in the first batch.
+working days. In Figure 5.6, follow the dashed arrow from clean-up to the default replaced on apply: that failure appeared in the first batch.
 
 ![Figure 5.6 — The import programme: batches by account, with console access removed after each. Dashed: the failure found in the first batch](../../assets/diagrams/rendered/ch05-import.png){#fig-5-6 width="100%"}
 

@@ -30,7 +30,7 @@ standing rights to apply changes. Measure merged work, review effort and inciden
 ## 20.1 Agents That Write Infrastructure Code {#sec-agents-write-iac}
 
 Coding agents can do much routine infrastructure work. This section describes what fits and how they
-work. Figure 20.1 follows an agent from task to pull request inside a sandbox.
+work. In Figure 20.1, note that the sandbox holds no cloud rights: the agent's output is a pull request with a plan.
 
 ![Figure 20.1 — An agent's path from task to pull request, inside a sandbox with read-only context](../../assets/diagrams/rendered/ch20-agentflow.png){#fig-20-1 width="100%"}
 
@@ -131,7 +131,7 @@ Decide which infrastructure tasks agents may take.
 
 ## 20.2 Reviewing Agent Changes {#sec-reviewing-agent-changes}
 
-Agent changes are reviewed like any change, with some extra care. This section describes how. Figure 20.2 sets the review order: plan, policy results, then the diff.
+Agent changes are reviewed like any change, with some extra care. This section describes how. In Figure 20.2, note the order: the plan comes before the diff, and any destroy needs a second reviewer.
 
 ![Figure 20.2 — Reviewing an agent's pull request: plan first, then policy results, then the diff](../../assets/diagrams/rendered/ch20-review.png){#fig-20-2 width="100%"}
 
@@ -213,7 +213,7 @@ Decide how agent pull requests are reviewed.
 
 ## 20.3 Tool Servers for Clouds and Clusters {#sec-tool-servers}
 
-Agents reach systems through tools. This section describes tool servers for infrastructure. Figure 20.3 places tool servers with read-only defaults and audit between agents and systems.
+Agents reach systems through tools. This section describes tool servers for infrastructure. In Figure 20.3, note that the tool servers give read-only access by default and log every call.
 
 ![Figure 20.3 — Tool servers between agents and systems, with read-only defaults and audit](../../assets/diagrams/rendered/ch20-mcp.png){#fig-20-3 width="100%"}
 
@@ -314,7 +314,7 @@ Decide what tool servers may do.
 ## 20.4 Guardrails for Agents with Infrastructure Access {#sec-guardrails}
 
 Agents must not be able to cause what people are prevented from causing. This section describes the
-guardrails. Figure 20.4 stacks the guardrails around an infrastructure agent.
+guardrails. In Figure 20.4, note the base layer: the agent has no apply rights, only the pipeline applies.
 
 ![Figure 20.4 — Guardrails in layers around an infrastructure agent](../../assets/diagrams/rendered/ch20-guard.png){#fig-20-4 width="100%"}
 
@@ -402,7 +402,7 @@ Decide how agents are stopped in an emergency.
 
 ## 20.5 Measuring the Effect {#sec-measuring}
 
-Agents should prove their value. This section describes what to measure. Figure 20.5 lists what to measure for infrastructure agents.
+Agents should prove their value. This section describes what to measure. In Figure 20.5, the highlighted safety row counts failed applies, rollbacks, incidents and policy blocks.
 
 ![Figure 20.5 — What to measure for infrastructure agents](../../assets/diagrams/rendered/ch20-measure.png){#fig-20-5 width="100%"}
 
@@ -491,7 +491,7 @@ back to code. Agents ran in sandboxes with read-only tool servers and opened pul
 **Approach.** A scheduled job created tasks from version releases and findings. The agent worked in
 a microVM sandbox, and opened small pull requests. The pipeline ran plans with its read-only plan
 role and returned the summaries to the agent. Code owners reviewed; destroyed resources required a
-second reviewer.
+second reviewer. Table 20.3 shows the agent's first six months, including the 23 changes that agent-specific policies blocked.
 
 | Measure (first six months) | Value |
 | :--- | :--- |
@@ -505,7 +505,7 @@ second reviewer.
 : The agent's first six months in numbers
 
 **Decisions.** The team kept agents away from network exposure and identity changes. It added a
-policy forbidding changes to deletion protection after the incident below. Figure 20.6 places the agent in the pipeline and shows the change a policy now blocks.
+policy forbidding changes to deletion protection after the incident below. In Figure 20.6, follow the dashed arrows: a pull request that removed deletion protection is now blocked by policy.
 
 ![Figure 20.6 — The agent in the pipeline; dashed: the change that a policy now blocks](../../assets/diagrams/rendered/ch20-agentcase.png){#fig-20-6 width="100%"}
 

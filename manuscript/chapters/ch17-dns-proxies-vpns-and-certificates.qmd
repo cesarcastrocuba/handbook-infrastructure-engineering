@@ -29,7 +29,7 @@ certificates end to end with ACME and an internal authority, so that short lifet
 
 ## 17.1 Running DNS {#sec-running-dns}
 
-DNS answers every name lookup. This section describes how engineers run it. Figure 17.1 follows a name lookup through resolvers to authoritative servers or private zones.
+DNS answers every name lookup. This section describes how engineers run it. In Figure 17.1, note the forwarding rules: private names for on-premises and other networks are forwarded, not copied.
 
 ![Figure 17.1 — Name resolution: clients ask resolvers, which ask authoritative servers or forward to private zones](../../assets/diagrams/rendered/ch17-dns.png){#fig-17-1 width="100%"}
 
@@ -130,7 +130,7 @@ Decide where internal DNS runs.
 ## 17.2 Reverse Proxies and Load Balancers {#sec-proxies}
 
 Most requests pass through a proxy or load balancer. This section describes how engineers operate
-them. Figure 17.2 shows what the reverse proxy does in front of the services.
+them. In Figure 17.2, note that the proxy, not the services, ends TLS and checks health.
 
 ![Figure 17.2 — A reverse proxy in front of services: TLS, routing, health checks and limits](../../assets/diagrams/rendered/ch17-proxy.png){#fig-17-2 width="100%"}
 
@@ -228,7 +228,7 @@ Decide what health checks test.
 ## 17.3 VPNs with IPsec and WireGuard {#sec-vpns}
 
 Tunnels connect sites, clouds and administrators. This section describes how they are built and run.
-Figure 17.3 shows the tunnels from stores to hubs and from hubs to the cloud.
+In Figure 17.3, the dashed arrows are the VPN tunnels, the backup path when the interconnects fail.
 
 ![Figure 17.3 — Site tunnels from stores to hubs, and between hubs and the cloud](../../assets/diagrams/rendered/ch17-tunnels.png){#fig-17-3 width="100%"}
 
@@ -327,7 +327,7 @@ Decide how tunnel keys are managed.
 
 ## 17.4 Certificates and ACME {#sec-certificates-acme}
 
-Certificates expire. This section describes how to stop that from causing outages. Figure 17.4 follows a certificate from proof of control to renewal before expiry.
+Certificates expire. This section describes how to stop that from causing outages. In Figure 17.4, note the probe step: alerts fire at 30, 14 and 7 days before expiry.
 
 ![Figure 17.4 — ACME automation: a client proves control of a name, gets a certificate and renews it before expiry](../../assets/diagrams/rendered/ch17-acme.png){#fig-17-4 width="100%"}
 
@@ -429,7 +429,7 @@ Decide how public certificates are obtained.
 ## 17.5 Internal Public Key Infrastructure {#sec-internal-pki}
 
 Internal services need certificates too. This section describes how organizations run their own
-authorities. Figure 17.5 shows the offline root, the issuing authorities and automated issuance.
+authorities. In Figure 17.5, compare lifetimes: service certificates last 90 days, workload certificates 24 hours.
 
 ![Figure 17.5 — An internal PKI: offline root, online issuing authorities, automated issuance to services](../../assets/diagrams/rendered/ch17-pki.png){#fig-17-5 width="100%"}
 
@@ -538,7 +538,7 @@ March 2026 and were due to fall to 100 days in March 2027.
 **Approach.** The teams set a target: every certificate automated, with expiry alerts as a safety
 net. Public endpoints moved to ACME, through the edge provider or a certificate operator. Internal
 services moved to the internal authority with ACME and 90-day lifetimes. Appliances without
-automation were listed for replacement.
+automation were listed for replacement. Table 17.6 shows the result of automation: hand renewals fell from about 35 % to about 4 %, and expiry incidents to none.
 
 | Measure | Month 14 | Month 30 |
 | :--- | :--- | :--- |
@@ -550,7 +550,7 @@ automation were listed for replacement.
 : The retailer's certificates in month 14 and month 30
 
 **Decisions.** Each certificate received an owner in the inventory. Expiry probes ran from both EU
-regions. Renewal tests included a reload check for every proxy type. Figure 17.6 shows certificate automation after the inventory and the partner path that broke.
+regions. Renewal tests included a reload check for every proxy type. In Figure 17.6, the dashed path is the partner connection that broke at the month 21 rotation.
 
 ![Figure 17.6 — Certificate automation after the inventory; dashed: the partner path that broke on rotation](../../assets/diagrams/rendered/ch17-certs.png){#fig-17-6 width="100%"}
 

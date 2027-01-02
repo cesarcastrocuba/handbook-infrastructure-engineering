@@ -28,7 +28,7 @@ needs correct inputs and spare room to work on busy days.
 ## 11.1 Workload Resources {#sec-workload-resources}
 
 Kubernetes offers several ways to run pods. This section describes the main workload resources and
-when each fits. Figure 11.1 groups the workload resources by behaviour.
+when each fits. In Figure 11.1, note the share: about 90 % of the 180 services run as stateless deployments.
 
 ![Figure 11.1 — Workload resources by behaviour: long-running, stateful, per-node and run-to-completion](../../assets/diagrams/rendered/ch11-workloads.png){#fig-11-1 width="100%"}
 
@@ -118,7 +118,7 @@ Decide where stateful software runs.
 ## 11.2 Requests, Limits and Quality of Service {#sec-requests-limits}
 
 Requests and limits are the most important numbers in a pod specification. This section describes
-them and their effects. Figure 11.2 shows how requests and limits set the quality-of-service class.
+them and their effects. In Figure 11.2, note the eviction order at the bottom: best effort goes first, guaranteed last.
 
 ![Figure 11.2 — Requests decide placement, limits cap use; together they set the quality-of-service class](../../assets/diagrams/rendered/ch11-qos.png){#fig-11-2 width="100%"}
 
@@ -207,7 +207,7 @@ Decide how CPU limits are set.
 
 ## 11.3 Affinity, Taints and Topology {#sec-placement}
 
-Placement rules decide where pods may and should run. This section describes them. Figure 11.3 spreads replicas across zones and nodes and keeps special nodes apart.
+Placement rules decide where pods may and should run. This section describes them. In Figure 11.3, the dashed arrow is the point: pods without a toleration cannot land on the tainted GPU nodes.
 
 ![Figure 11.3 — Spreading replicas across zones and nodes, and keeping special nodes for special workloads](../../assets/diagrams/rendered/ch11-spread.png){#fig-11-3 width="100%"}
 
@@ -299,7 +299,7 @@ Decide how replicas are spread across zones.
 ## 11.4 Pod Autoscaling {#sec-pod-autoscaling}
 
 Pod autoscalers change the number or size of pods as load changes. This section describes them and
-their inputs. Figure 11.4 shows signals driving pod autoscalers within limits.
+their inputs. In Figure 11.4, note that workers scale on queue depth, while web pods scale on requests per second.
 
 ![Figure 11.4 — Pod autoscaling: signals feed autoscalers, which change replicas within limits](../../assets/diagrams/rendered/ch11-hpa.png){#fig-11-4 width="100%"}
 
@@ -389,7 +389,7 @@ Decide what signal drives a service's scaling.
 
 ## 11.5 Node Autoscaling {#sec-node-autoscaling}
 
-Pods need nodes. This section describes how clusters add and remove nodes. Figure 11.5 shows pending pods adding nodes and idle nodes drained and removed.
+Pods need nodes. This section describes how clusters add and remove nodes. In Figure 11.5, note the headroom: 10 % of placeholders normally, 25 % for December.
 
 ![Figure 11.5 — Node autoscaling: pending pods trigger new nodes; idle nodes are drained and removed](../../assets/diagrams/rendered/ch11-nodes.png){#fig-11-5 width="100%"}
 
@@ -497,7 +497,7 @@ normal Saturday.
 
 **Approach.** The platform and order platform teams had raised minimum replicas the evening before
 and checked quotas. They had load-tested the scaling path a week earlier, with the metrics adapter
-running normally.
+running normally. Table 11.2 shows the 35 minutes in which the web pods stayed frozen at 24.
 
 | Time | Event | Web pods |
 | :--- | :--- | :--- |
@@ -511,7 +511,7 @@ running normally.
 
 **Decisions.** The incident review traced the freeze to two settings. The metrics adapter ran with
 one replica and no disruption budget. The autoscaler had only the custom metric, so when it failed
-the autoscaler kept the current count. Figure 11.6 follows the scaling path on the sale morning and the single point that froze it.
+the autoscaler kept the current count. In Figure 11.6, the dashed arrow marks the single point: one metrics adapter replica was lost at 08:40 and scaling froze.
 
 ![Figure 11.6 — The scaling path on the sale morning. Dashed: the single point that froze scaling](../../assets/diagrams/rendered/ch11-peak.png){#fig-11-6 width="100%"}
 

@@ -29,7 +29,7 @@ tools and capture services replace access to wires.
 ## 18.1 Monitoring Networks {#sec-monitoring-networks}
 
 Networks must be watched from inside and from the user's side. This section describes what to
-measure. Figure 18.1 pairs the four monitoring sources with the questions they answer.
+measure. In Figure 18.1, note that only synthetic tests answer what users feel: can they reach services, and how fast.
 
 ![Figure 18.1 — Four sources of network monitoring data and the questions each answers](../../assets/diagrams/rendered/ch18-netmon.png){#fig-18-1 width="100%"}
 
@@ -121,7 +121,7 @@ Decide how sites are monitored.
 
 ## 18.2 Flow Logs and Packet Capture {#sec-flows-capture}
 
-Flows summarize traffic; packets show it in full. This section describes both. Figure 18.2 starts with flow records and moves to packet capture where needed.
+Flows summarize traffic; packets show it in full. This section describes both. In Figure 18.2, note that packet capture comes after the flow records have narrowed the question.
 
 ![Figure 18.2 — From summaries to detail: flow records first, packet capture where needed](../../assets/diagrams/rendered/ch18-flows.png){#fig-18-2 width="100%"}
 
@@ -211,7 +211,7 @@ Decide how long flow records are kept.
 ## 18.3 A Method for Finding the Fault {#sec-method}
 
 Without a method, troubleshooting becomes guessing. This section describes a method that works for
-networks. Figure 18.3 sets out the troubleshooting method step by step.
+networks. In Figure 18.3, note the fourth step: one hypothesis is tested at a time.
 
 ![Figure 18.3 — A troubleshooting method: define, scope, layer by layer, test, fix and record](../../assets/diagrams/rendered/ch18-method.png){#fig-18-3 width="100%"}
 
@@ -300,7 +300,7 @@ Decide when to restore service before finding the cause.
 
 ## 18.4 Tools of the Trade {#sec-network-tools}
 
-A few tools answer most network questions. This section describes them and what each shows. Figure 18.4 places each common tool at the layer it examines.
+A few tools answer most network questions. This section describes them and what each shows. In Figure 18.4, note that packet capture spans the layers, so it is the tool of last resort.
 
 ![Figure 18.4 — Common tools and the layer each examines](../../assets/diagrams/rendered/ch18-tools.png){#fig-18-4 width="100%"}
 
@@ -398,7 +398,7 @@ Decide how remote sites are diagnosed.
 
 ## 18.5 Troubleshooting in the Cloud {#sec-cloud-troubleshooting}
 
-Cloud networks hide the wires. This section describes how to troubleshoot them. Figure 18.5 shows the cloud sources used in troubleshooting.
+Cloud networks hide the wires. This section describes how to troubleshoot them. In Figure 18.5, note the quota alerts at 70 % and 85 %, set for NAT ports and connections.
 
 ![Figure 18.5 — Cloud troubleshooting sources: effective routes and rules, flow logs, provider analysers and capture](../../assets/diagrams/rendered/ch18-cloudts.png){#fig-18-5 width="100%"}
 
@@ -493,7 +493,7 @@ payment processor at those times.
 
 **Approach.** The network team followed its method. The symptom was defined precisely. Scope showed
 one store, weekdays, 12:00 to 12:20. Link metrics at one-minute resolution showed the fibre link at
-100 % during that window. Flow records showed what filled it.
+100 % during that window. Flow records showed what filled it. Table 18.2 shows payment loss rising and falling with the camera upload on the fibre link.
 
 | Time | Fibre link use | Largest flow | Payment loss |
 | :--- | :--- | :--- | :--- |
@@ -507,7 +507,7 @@ one store, weekdays, 12:00 to 12:20. Link metrics at one-minute resolution showe
 **Decisions.** A new camera system, installed by the facilities team in month 28, uploaded
 recordings to its cloud service at noon. The store's quality-of-service policy classified payment
 traffic by port. New terminal firmware had moved payments to another port, so payment traffic sat in
-the default class with the upload. Figure 18.6 shows the noon failure, its two causes and the fixes.
+the default class with the upload. In Figure 18.6, the dashed arrows are the two fixes: classify by application, and move uploads to the night with a rate limit.
 
 ![Figure 18.6 — The noon failure: a scheduled upload and a stale classification; dashed: the fixes](../../assets/diagrams/rendered/ch18-noon.png){#fig-18-6 width="100%"}
 

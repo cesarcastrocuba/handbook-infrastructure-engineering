@@ -72,7 +72,8 @@ Books of the companion series are cited in the text by title, chapter and sectio
 - Container Network Interface project (CNCF). *Container Network Interface (CNI) Specification*.
   Consulted December 2026.
 - eBPF.io authors (eBPF community). *What is eBPF?* Consulted January 2027.
-- Netfilter project. *nftables wiki*. Consulted December 2026.
+- Netfilter project. *nft(8): Administration tool of the nftables framework for packet filtering and
+  classification*. Manual page, updated 2026. Consulted January 2027.
 - OpenConfig working group. *OpenConfig* (data models and gNMI specification). Consulted December
   2026.
 - Enns, R. (ed.), Bjorklund, M. (ed.), Schoenwaelder, J. (ed.) and Bierman, A. (ed.). *Network
