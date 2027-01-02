@@ -1,5 +1,5 @@
 {
-  "commit": "fa5b44b0ba79c270c56fb0497ffdea3d65b3914e",
+  "commit": "12d9e9b345f440682ff46a3242acf34f072c87ab",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -547,7 +547,7 @@
       "name": "Docker Sandboxes",
       "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://docs.docker.com/ai/sandboxes/"
+      "url": "https://docs.docker.com/sandboxes/"
     },
     "dynatrace": {
       "category": "observability",
@@ -1259,6 +1259,7 @@
       "category": "hardened-and-minimal-container-images",
       "licence": "proprietary (Project Hummingbird)",
       "name": "Red Hat Hardened Images",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/blog/red-hat-hardened-images"
     },
@@ -1274,6 +1275,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "proprietary subscription",
       "name": "Red Hat Enterprise Linux",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux"
     },
@@ -1313,6 +1315,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "proprietary subscription",
       "name": "SUSE Linux Enterprise Server",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.suse.com/products/server/"
     },
@@ -1328,6 +1331,7 @@
       "category": "infrastructure-code-run-controllers",
       "licence": "proprietary service",
       "name": "Spacelift",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://spacelift.io/"
     },
@@ -1343,6 +1347,7 @@
       "category": "vpn",
       "licence": "GPL-2.0",
       "name": "strongSwan",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.strongswan.org/"
     },
@@ -1366,6 +1371,7 @@
       "category": "packet-tools",
       "licence": "BSD-3-Clause",
       "name": "tcpdump",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.tcpdump.org/"
     },
@@ -1461,6 +1467,7 @@
       "category": "enterprise-linux-distributions",
       "licence": "open source (support by subscription)",
       "name": "Ubuntu",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://ubuntu.com/"
     },
@@ -1468,6 +1475,7 @@
       "category": "dns-servers",
       "licence": "BSD-3-Clause",
       "name": "Unbound",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://nlnetlabs.nl/projects/unbound/about/"
     },
@@ -1475,6 +1483,7 @@
       "category": "telemetry",
       "licence": "MPL-2.0",
       "name": "Vector",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://vector.dev/"
     },
@@ -1485,6 +1494,7 @@
       "category": "kubernetes-backup",
       "licence": "proprietary; free edition with limits",
       "name": "Veeam Kasten",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.veeam.com/products/cloud/kubernetes-data-protection.html"
     },
@@ -1508,6 +1518,7 @@
       "category": "commercial-virtualization-platforms",
       "licence": "proprietary",
       "name": "VMware vSphere",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.vmware.com/products/cloud-infrastructure/vsphere"
     },
@@ -1515,6 +1526,7 @@
       "category": "vpn",
       "licence": "GPL-2.0",
       "name": "WireGuard",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.wireguard.com/"
     },
@@ -1522,6 +1534,7 @@
       "category": "packet-tools",
       "licence": "GPL-2.0",
       "name": "Wireshark",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.wireshark.org/"
     },
@@ -1529,6 +1542,7 @@
       "category": "open-source-minimal-images",
       "licence": "Apache-2.0",
       "name": "Wolfi",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/wolfi-dev"
     },
@@ -1536,6 +1550,7 @@
       "category": "open-source-virtualization",
       "licence": "GPL-2.0",
       "name": "XCP-ng",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://xcp-ng.org/"
     },
@@ -1543,6 +1558,7 @@
       "category": "network-monitoring",
       "licence": "AGPL-3.0",
       "name": "Zabbix",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.zabbix.com/"
     }
@@ -1763,6 +1779,7 @@
     "owasp-foundation-2025-agentic-ai-threats": {
       "citation": "OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Agentic AI: Threats and Mitigations",
       "year": 2025
     },
