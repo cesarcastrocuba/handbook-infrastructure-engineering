@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; m [label="Metrics: how much,\nhow often, trends"]; l [label="Logs and events:\nwhat happened"]; t [label="Traces: where\nthe time went"]; p [label="Profiles: which\ncode used resources"]; d [class="focal", label="Diagnosis"]; m -> d; l -> d; t -> d; p -> d;
+digraph G {
+ rankdir=LR; newrank=true;
+ m [class="titled", label="Metrics\nhow much, trends;\nkept 13 months"];
+ l [class="titled", label="Logs and events\nwhat happened;\nkept 30 days"];
+ t [class="titled", label="Traces\nwhere the time went;\ncheckout 10 %, all errors"];
+ p [class="titled", label="Profiles\nwhich code used\nthe resources"];
+ d [class="focal titled", label="Diagnosis\njoined by the same\nattribute names"];
+ m -> d; l -> d; t -> d; p -> d;
 }

@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Store device\n10.x address"]; r [label="Store router:\ndefault route\nto overlay"]; h [class="focal", label="Hub: route to\ncloud prefixes"]; c [label="Cloud gateway:\nroute to spoke"]; v [label="Service in\nspoke subnet"]; s -> r; r -> h; h -> c; c -> v;
+digraph G {
+ rankdir=TB;
+ s [class="titled", label="Store device\naddress from the\nstore's /22"];
+ r [class="titled", label="Store router\ndefault route\nto the hub"];
+ h [class="focal titled", label="Colocation hub\nsummary routes\nto cloud prefixes"];
+ c [class="titled", label="Cloud route table\nroute to the\nspoke subnet"];
+ v [class="titled", label="Service\nin the spoke"];
+ s -> r; r -> h; h -> c; c -> v;
 }

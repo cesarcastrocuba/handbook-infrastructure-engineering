@@ -31,9 +31,9 @@ to break things.
 ## 4.1 Hypervisors and KVM {#sec-hypervisors}
 
 A hypervisor is the layer that lets several operating systems share one machine. This section
-describes how hypervisors work and how KVM fits.
+describes how hypervisors work and how KVM fits. Figure 4.1 shows the kernel acting as hypervisor and a user-space process per guest.
 
-![Figure 4.1 — A KVM host: the Linux kernel acts as hypervisor, user-space processes emulate devices for each guest](../../assets/diagrams/rendered/ch04-hypervisor.png){#fig-4-1 width="46%"}
+![Figure 4.1 — A KVM host: the Linux kernel acts as hypervisor, user-space processes emulate devices for each guest](../../assets/diagrams/rendered/ch04-hypervisor.png){#fig-4-1 width="100%"}
 
 ### 4.1.1 Hypervisors
 
@@ -125,9 +125,9 @@ Decide how to give engineers virtualization in the cloud.
 ## 4.2 Virtual Machine Platforms {#sec-vm-platforms}
 
 On premises, hypervisors come inside platforms that manage clusters, storage and networks. This
-section describes their parts and how to run them.
+section describes their parts and how to run them. Figure 4.2 shows the platform parts around a cluster of hypervisor hosts.
 
-![Figure 4.2 — Parts of a virtual machine platform around a cluster of hypervisor hosts](../../assets/diagrams/rendered/ch04-vmplatform.png){#fig-4-2 width="50%"}
+![Figure 4.2 — Parts of a virtual machine platform around a cluster of hypervisor hosts](../../assets/diagrams/rendered/ch04-vmplatform.png){#fig-4-2 width="100%"}
 
 ### 4.2.1 Platform Components
 
@@ -202,12 +202,12 @@ backup, monitoring and automation, take most of the effort.
 hyperconverged cluster with a different hypervisor. The move, planned for month 4, happened in month
 7 after the backup tool was replaced.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Virtual machine platforms | [Microsoft Hyper-V]{product=microsoft-hyper-v}, [Nutanix AHV]{product=nutanix-ahv}, [Proxmox Virtual Environment]{product=proxmox-ve}, [VMware vSphere]{product=vmware-vsphere}, [XCP-ng]{product=xcp-ng} | Licence model, storage and ecosystem |
 | Virtual machines on Kubernetes | [KubeVirt]{product=kubevirt}, [Red Hat OpenShift Virtualization]{product=openshift-virtualization} | Integration with clusters, migration tools and support |
+
+: Market examples of virtual machine platforms (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -231,9 +231,9 @@ Decide how on-premises virtual machines are managed.
 ## 4.3 MicroVMs {#sec-microvms}
 
 MicroVMs combine the isolation of virtual machines with the start speed of containers. This section
-describes how they work and where they fit.
+describes how they work and where they fit. Figure 4.3 shows a minimal monitor per guest, each with its own kernel and a jailed process.
 
-![Figure 4.3 — A microVM host: a minimal monitor per guest, each with its own kernel and a jailed process](../../assets/diagrams/rendered/ch04-microvm.png){#fig-4-3 width="44%"}
+![Figure 4.3 — A microVM host: a minimal monitor per guest, each with its own kernel and a jailed process](../../assets/diagrams/rendered/ch04-microvm.png){#fig-4-3 width="100%"}
 
 ### 4.3.1 MicroVMs
 
@@ -306,12 +306,12 @@ usually fit better on ordinary nodes.
 **Example.** The retailer's AI platform used a sandboxed container runtime for its analysis agent
 from year 2. The store operations agent pilot in year 3 ran scripts in a microVM per session.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | MicroVM monitors | [Cloud Hypervisor]{product=cloud-hypervisor}, [Firecracker]{product=firecracker} | Device support, snapshots and ecosystem |
 | Sandboxed container runtimes | [gVisor]{product=gvisor}, [Kata Containers]{product=kata-containers} | Isolation method, compatibility and performance |
+
+: Market examples of microVM monitors and sandboxed runtimes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -335,9 +335,9 @@ Decide how to isolate untrusted code.
 ## 4.4 Sandboxes for Agents Built In-House {#sec-agent-sandboxes}
 
 Agents that write and run code need a place to run it. This section describes how to build that
-place when a managed service does not fit.
+place when a managed service does not fit. Figure 4.4 gives each agent task its own microVM with controlled inputs, outputs and network.
 
-![Figure 4.4 — An in-house agent sandbox: one microVM per task, with controlled inputs, outputs and network](../../assets/diagrams/rendered/ch04-agentsandbox.png){#fig-4-4 width="41%"}
+![Figure 4.4 — An in-house agent sandbox: one microVM per task, with controlled inputs, outputs and network](../../assets/diagrams/rendered/ch04-agentsandbox.png){#fig-4-4 width="100%"}
 
 ### 4.4.1 Agent Sandboxes
 
@@ -376,8 +376,8 @@ can often get the host's credentials.
 
 **What it includes.** No standing credentials. A short-lived token scoped to one repository or data
 set. Tokens injected per task and revoked at the end. No host credentials visible to the guest.
-Separate identities per agent. The *Security Architecture Handbook*, Chapter 9 (Workload and Machine
-Identity) ({SEC:9}), covers machine identity.
+Separate identities per agent. The *Security Architecture Handbook*, {SEC:9} (Workload and Machine
+Identity), covers machine identity.
 
 **Why it is needed.** A sandbox with a broad token is a broad token with extra steps. Scope tokens
 to the task and time.
@@ -411,15 +411,15 @@ data rules. Building needs skills but gives full control.
 
 **Example.** In year 2 the retailer's developer platform began to let coding agents open pull
 requests. The agents needed to run builds and tests on internal code with internal package mirrors.
-The *AI Software Engineering Handbook*, Chapter 19 (The Developer Platform for Agents) ({AIE:19}),
+The *AI Software Engineering Handbook*, {AIE:19} (The Developer Platform for Agents),
 describes the platform.
-
-**Market examples (as of December 2026).**
 
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Managed code sandboxes | [Daytona]{product=daytona}, [E2B]{product=e2b}, [Modal Sandboxes]{product=modal-sandboxes} | Isolation method, start time, regions and pricing |
 | Local and developer sandboxes | [Docker Sandboxes]{product=docker-sandboxes} | Scope (laptop or server), isolation and agent support |
+
+: Market examples of code sandboxes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -443,9 +443,9 @@ Decide where agent sandboxes run.
 ## 4.5 A Home Lab and Test Bench {#sec-test-bench}
 
 Engineers learn and test best where mistakes cost nothing. This section describes a test bench for
-infrastructure engineers.
+infrastructure engineers. Figure 4.5 builds disposable test environments from the same code as production.
 
-![Figure 4.5 — A test bench: disposable environments built from the same code as production](../../assets/diagrams/rendered/ch04-bench.png){#fig-4-5 width="69%"}
+![Figure 4.5 — A test bench: disposable environments built from the same code as production](../../assets/diagrams/rendered/ch04-bench.png){#fig-4-5 width="100%"}
 
 ### 4.5.1 Test Benches
 
@@ -552,11 +552,13 @@ database service.
 | Identity | Token scoped to one repository, valid for the task only |
 | Capacity | Up to 150 concurrent sandboxes on six hosts |
 
+: Controls of the retailer's agent sandbox
+
 **Decisions.** Results and logs went to object storage before destruction. Hosts ran only the
 sandbox service, in their own account. Every sandbox connection was logged. The agent could only
-propose changes; humans merged them.
+propose changes; humans merged them. Figure 4.6 shows the coding agent sandbox and the metadata path found and blocked in testing.
 
-![Figure 4.6 — The retailer's coding agent sandbox. Dashed: the metadata path found in testing and blocked](../../assets/diagrams/rendered/ch04-sandbox.png){#fig-4-6 width="73%"}
+![Figure 4.6 — The retailer's coding agent sandbox. Dashed: the metadata path found in testing and blocked](../../assets/diagrams/rendered/ch04-sandbox.png){#fig-4-6 width="100%"}
 
 **Failure scenario.** In month 20, a security test ran a script inside a sandbox that queried the
 link-local metadata address. The guest network let the request through the host, and the script
@@ -605,7 +607,7 @@ sandbox start time stayed below two seconds.
 
 - *Cloud and Network Architecture Handbook*, Chapter 8 (Infrastructure for AI: Accelerators and
   Agent Sandboxes): design choices for sandboxes and AI infrastructure.
-- *AI Software Engineering Handbook*, Chapter 19 (The Developer Platform for Agents) ({AIE:19}): the
+- *AI Software Engineering Handbook*, {AIE:19} (The Developer Platform for Agents): the
   platform that coding agents work on.
 - [Agache et al.]{source=agache-2020-firecracker}, "Firecracker: Lightweight Virtualization for
   Serverless Applications": the design of a microVM monitor.

@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="Landing zone\nrepository"]; o [label="Organization\nunits and\npolicies"]; n [label="Shared network\nand DNS"]; i [label="Identity\nintegration"]; v [class="focal", label="Account vending\nfrom requests"]; a [label="New account\nwith baseline"]; r -> o; r -> n; r -> i; r -> v; v -> a;
+digraph G {
+ rankdir=TB; r [label="Landing zone\nrepository"]; o [label="Organization\nunits and\npolicies"]; n [label="Shared network\nand DNS"]; i [label="Identity\nintegration"]; v [class="focal", label="Account vending\nfrom requests"]; a [label="New account\nwith baseline"]; p [label="Pipeline: plan,\napproval, apply"]; r -> p; p -> o; p -> n; p -> i; p -> v; v -> a;
 }

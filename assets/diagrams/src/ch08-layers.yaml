@@ -1,0 +1,8 @@
+type: pyramid
+title: Layers of infrastructure testing
+alt: Many fast static checks and policy checks at the base, fewer plan and unit tests, then integration tests in ephemeral environments, and continuous checks after deployment; the retailer's first scanner run on existing code reported about 2,400 findings.
+items:
+  - {label: Continuous checks, text: "after deployment"}
+  - {label: Integration tests, text: "tens of minutes"}
+  - {label: Plan and unit tests, text: "minutes"}
+  - {label: Static analysis and policy, text: "seconds; first scan about 2,400 findings", highlight: true}

@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; e [label="Live estate"]; d [label="Nightly plans:\ndrift"]; c [class="focal", label="Compliance rules:\nposture"]; s [label="Synthetic checks:\nbehaviour"]; o [label="Owners'\nalerts and\nbacklog"]; e -> d; e -> c; e -> s; d -> o; c -> o; s -> o;
+digraph G {
+ rankdir=TB; newrank=true;
+ d [class="titled", label="Nightly plans\ndrift"];
+ c [class="focal titled", label="Compliance rules\nabout 1,100 findings in year 2;\nabout 150 in year 3"];
+ s [class="titled", label="Synthetic checks\nreachability, DNS, certificates"];
+ o [class="titled", label="Owners and backlog\nmodule and policy changes\nfor repeated findings"];
+ d -> o; c -> o; s -> o;
+ {rank=same; d; c; s}
 }

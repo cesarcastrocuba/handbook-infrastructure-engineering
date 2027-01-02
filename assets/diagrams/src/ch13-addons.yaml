@@ -1,0 +1,10 @@
+type: bands
+title: A standard add-on set in layers
+alt: Every regional cluster gets networking, storage, security, observability, GitOps and autoscaling add-ons before workloads, pinned in one Git folder per cluster version; the retailer's regional set had 16 add-ons in year 2, and store clusters ran a reduced set of 7.
+across: "Pinned per cluster version: 16 regional, 7 in stores"
+items:
+  - {label: GitOps agent and autoscalers, text: "delivery, capacity"}
+  - {label: Observability, text: "collectors, metrics"}
+  - {label: Security, text: "policies, certificates, secrets", highlight: true}
+  - {label: Storage, text: "drivers, snapshots"}
+  - {label: Networking, text: "network plugin, DNS, gateway"}

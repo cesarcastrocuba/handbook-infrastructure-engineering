@@ -1,0 +1,8 @@
+type: steps
+title: A TCP connection's life
+alt: Three-way handshake, data with acknowledgements while the window and congestion control adapt, idle periods that load balancers and firewalls may time out, and a graceful or abrupt close.
+items:
+  - {label: Handshake, text: "SYN, SYN-ACK, ACK"}
+  - {label: Data, text: "acknowledgements, window, congestion control", highlight: true}
+  - {label: Idle, text: "balancer and firewall timeouts; keep-alive"}
+  - {label: Close, text: "FIN graceful, RST abrupt"}

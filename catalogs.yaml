@@ -1,0 +1,75 @@
+# The catalog appendices generated from the chapters by `handbookforge catalogs` (HF-DEC-008).
+chapters: manuscript/chapters/ch*.qmd
+appendices:
+- output: manuscript/appendices/appendix-e-pattern-and-anti-pattern-catalog.qmd
+  heading: Appendix E — Pattern and Anti-Pattern Catalog
+  prefix: E
+  intro: This catalog names the recurring solutions and mistakes of the book. Patterns are approaches that worked
+    for the retailer and that the chapters recommend. Anti-patterns are the Common Pitfalls of the sections, each
+    with the remedy the section gives. Names make them easier to discuss in reviews.
+  blocks:
+  - patterns: publishing/pattern-catalog.yaml
+    columns:
+    - Pattern
+    - Problem it solves
+    - Solution in brief
+    - Section
+    caption: '{category}'
+  - callout: Common Pitfall
+    entry: name-rest
+    group: part
+    title: Anti-Patterns in {part}
+    columns:
+    - Anti-pattern
+    - What goes wrong, and the remedy
+    - Section
+    caption: Anti-patterns from Chapters {first}–{last}
+    parts:
+    - title: Part I — Foundations
+      chapters:
+      - 1
+      - 4
+    - title: Part II — Infrastructure as Code
+      chapters:
+      - 5
+      - 9
+    - title: Part III — Kubernetes Inside
+      chapters:
+      - 10
+      - 13
+    - title: Part IV — Networks in Practice
+      chapters:
+      - 14
+      - 18
+    - title: Part V — Diagnosis, AI and Evolution
+      chapters:
+      - 19
+      - 23
+- output: manuscript/appendices/appendix-f-decision-catalog.qmd
+  heading: Appendix F — Decision Catalog
+  prefix: F
+  intro: 'This catalog lists the recurring decisions from the Decision & Trade-off callouts of each chapter, with
+    the options that the chapter compares. It is a starting point for a decision record. Find the decision, then
+    read the options and their consequences in the cited section. Record the choice with its reasons, the source
+    of its numbers and the event that would reopen it.
+
+
+    **Using the catalog.** Go through one part of the book per engineering review. Mark the decisions that a team
+    has already taken by default, because a tool, a template or a provider chose for it. These are the interesting
+    ones.
+
+
+    **Which decisions are hard to reverse.** Most choices here can be changed within weeks. A few cannot. They concern
+    state layout and backends, address ranges of networks and clusters, the network plugin, and the certificate
+    authorities that partners trust. Spend the time on these.
+
+
+    **Which decisions expire.** Choices of tools and products are valid for a year or two. Decisions on repository
+    layout, identity models and rollout rings are valid for several years. Write the expiry into the record.'
+  callout: Decision & Trade-off
+  entry: decision
+  columns:
+  - Decision
+  - Options compared
+  - Section
+  caption: Decisions from Chapter {number}

@@ -1,3 +1,7 @@
-digraph G { rankdir=LR;
- rankdir=TB; g [class="focal", label="Container-style\nimage definition"]; o [label="OCI image\nin registry"]; m [label="Cloud machine\nimage"]; q [label="Hypervisor\ndisk image"]; d [label="Bare-metal or\nedge installer"]; g -> o; o -> m; o -> q; o -> d;
+digraph G {
+ rankdir=TB;
+ g [class="focal titled", label="Bootable container definition\none per image, year 2;\npinned base and packages"];
+ o [class="titled", label="Image in the registry\nsigned and scanned"];
+ m [label="Cloud machine image"]; q [label="Hypervisor disk image"]; d [label="Store edge image"];
+ g -> o; o -> m; o -> q; o -> d;
 }

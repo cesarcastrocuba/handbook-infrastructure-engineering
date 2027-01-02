@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Image definition\nin Git"]; b [label="Build on clean\nrunner"]; t [label="Boot and\nfunction tests"]; s [label="Scans: CVE,\nbenchmark"]; p [class="focal", label="Publish to cloud,\nhypervisor and\nedge catalogues"]; d -> b; b -> t; t -> s; s -> p;
-}

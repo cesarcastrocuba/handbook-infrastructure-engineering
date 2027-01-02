@@ -29,9 +29,9 @@ cluster. Only drills that restore into a fresh cluster in another region prove t
 ## 12.1 Volumes and the Container Storage Interface {#sec-volumes-csi}
 
 Kubernetes attaches storage to pods through a standard interface. This section describes volumes,
-claims, storage classes and snapshots.
+claims, storage classes and snapshots. Figure 12.1 follows a claim through storage class and CSI driver to a disk.
 
-![Figure 12.1 — From a claim to a disk: storage classes and CSI drivers provision volumes for pods](../../assets/diagrams/rendered/ch12-csi.png){#fig-12-1 width="23%"}
+![Figure 12.1 — From a claim to a disk: storage classes and CSI drivers provision volumes for pods](../../assets/diagrams/rendered/ch12-csi.png){#fig-12-1 width="100%"}
 
 ### 12.1.1 Persistent Volumes and Claims
 
@@ -102,11 +102,11 @@ only with the skills to operate it.
 fast and regional replicated. The *Cloud and Network Architecture Handbook*, Chapter 7 (Storage and
 Stateful Workloads), describes them.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Software-defined storage for clusters | [Rook]{product=rook}, [Longhorn]{product=longhorn}, [OpenEBS]{product=openebs}, [Portworx]{product=portworx} | Architecture, replication and support |
+
+: Market examples of software-defined storage for clusters (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -130,9 +130,9 @@ Decide where cluster volumes are replicated.
 ## 12.2 Databases on Kubernetes {#sec-databases-on-k8s}
 
 Databases can run in clusters, but should they? This section describes the options and what
-operators bring.
+operators bring. Figure 12.2 shows one custom resource driving instances, backups and failover.
 
-![Figure 12.2 — A database operator: one custom resource drives instances, backups and failover](../../assets/diagrams/rendered/ch12-dbops.png){#fig-12-2 width="67%"}
+![Figure 12.2 — A database operator: one custom resource drives instances, backups and failover](../../assets/diagrams/rendered/ch12-dbops.png){#fig-12-2 width="100%"}
 
 ### 12.2.1 Managed Databases or Databases in Clusters
 
@@ -142,8 +142,7 @@ backup, failover and upgrades.
 **Purpose.** It sets the operational burden of stateful data.
 
 **What it includes.** Managed services with built-in backup and failover. Databases on Kubernetes
-with operators. Databases on virtual machines. Portability, cost and skills. The *Data Architecture
-Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}), covers data recovery
+with operators. Databases on virtual machines. Portability, cost and skills. The *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery), covers data recovery
 design.
 
 **Why it is needed.** Running a database in a cluster moves the provider's work to the team. Choose
@@ -206,11 +205,11 @@ broker with three replicas. Product search never ran in them: it used 12 virtual
 month 20, then a managed search service. Its index was rebuilt in recovery, as
 Chapters 3 and 16 of the *Cloud and Network Architecture Handbook* record.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Database operators | [CloudNativePG]{product=cloudnativepg}, [Percona Operators]{product=percona-operators} | Engines supported, backup methods and licences |
+
+: Market examples of database operators (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -234,8 +233,9 @@ Decide where a production database runs.
 ## 12.3 Backing up Clusters {#sec-backing-up-clusters}
 
 A cluster holds more than volumes. This section describes what to back up and where to keep it.
+Figure 12.3 shows what a cluster backup holds and where it goes.
 
-![Figure 12.3 — What a cluster backup contains and where it goes](../../assets/diagrams/rendered/ch12-backup.png){#fig-12-3 width="71%"}
+![Figure 12.3 — What a cluster backup contains and where it goes](../../assets/diagrams/rendered/ch12-backup.png){#fig-12-3 width="100%"}
 
 ### 12.3.1 What to Back Up
 
@@ -307,13 +307,14 @@ restores. Reports per workload. Owners for each backup.
 on every failure.
 
 **Example.** From year 2, the retailer's backup tool copied cluster objects and volume snapshots
-daily to the backup vault in a separate cloud organization. Copies were immutable for 35 days.
-
-**Market examples (as of December 2026).**
+daily to the backup vault in a separate cloud organization, in the primary region. Copies were
+immutable for 35 days. Until month 25, copies to the second region left out the zonal fast class.
 
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Kubernetes backup and restore | [Velero]{product=velero}, [Veeam Kasten]{product=veeam-kasten} | Scope, policies, integrations and licences |
+
+: Market examples of Kubernetes backup and restore tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -337,9 +338,9 @@ Decide how often cluster data is backed up.
 ## 12.4 Restoring Clusters {#sec-restoring-clusters}
 
 A restore is more than reversing a backup. This section describes the order and the pieces of a
-cluster restore.
+cluster restore. Figure 12.4 sets the restore order, from cluster code to workloads and data.
 
-![Figure 12.4 — Restore order: build the cluster from code, then platform add-ons, then data and workloads](../../assets/diagrams/rendered/ch12-restore.png){#fig-12-4 width="25%"}
+![Figure 12.4 — Restore order: build the cluster from code, then platform add-ons, then data and workloads](../../assets/diagrams/rendered/ch12-restore.png){#fig-12-4 width="100%"}
 
 ### 12.4.1 Restore Order
 
@@ -428,8 +429,9 @@ Decide how regional restores of clusters are prepared.
 ## 12.5 Restore Drills {#sec-restore-drills}
 
 Only a restore proves a backup. This section describes how drills are run and what they measure.
+Figure 12.5 shows the drill cycle: plan, restore, verify, measure, fix.
 
-![Figure 12.5 — A restore drill cycle: plan, restore, verify, measure, fix](../../assets/diagrams/rendered/ch12-drill.png){#fig-12-5 width="33%"}
+![Figure 12.5 — A restore drill cycle: plan, restore, verify, measure, fix](../../assets/diagrams/rendered/ch12-drill.png){#fig-12-5 width="100%"}
 
 ### 12.5.1 Drill Scope
 
@@ -531,12 +533,14 @@ ran each service's checks.
 | Checks and fixes | 30 min | 1 h 05 min | 25 min |
 | Total | 3 h | 7 h 10 min | 2 h 40 min |
 
+: Steps of the retailer's regional restore drills
+
 **Decisions.** The first drill took 7 h 10 min. Three gaps explained most of it. Secrets in two
 namespaces were encrypted with a key held only in the primary region. Snapshots from the zonal fast
 class were not copied to the second region, so two volumes came from file-level backups. The restore
-started workloads before the storage driver was ready.
+started workloads before the storage driver was ready. Figure 12.6 shows the regional restore after the fixes and the early workload start.
 
-![Figure 12.6 — The regional restore after fixes; dashed: the early workload start. Key replication and snapshot copies closed the other two gaps](../../assets/diagrams/rendered/ch12-regional.png){#fig-12-6 width="49%"}
+![Figure 12.6 — The regional restore after fixes; dashed: the early workload start. Key replication and snapshot copies closed the other two gaps](../../assets/diagrams/rendered/ch12-regional.png){#fig-12-6 width="100%"}
 
 **Failure scenario.** Had the region failed that month, two namespaces could not have been decrypted
 until the primary region returned. One was the store replenishment service, so stores would have
@@ -581,7 +585,7 @@ three hours.
 
 ## 12.8 Further Reading
 
-- *Data Architecture Handbook*, Chapter 18 (Backup, Restore and Disaster Recovery) ({DA:18}):
+- *Data Architecture Handbook*, {DA:18} (Backup, Restore and Disaster Recovery):
   recovery design for data.
 - *Cloud and Network Architecture Handbook*, Chapter 16 (Disaster Recovery and Multi-Region
   Architecture): recovery objectives and the vault.

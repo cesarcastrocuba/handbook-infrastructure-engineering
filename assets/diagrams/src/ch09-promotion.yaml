@@ -1,0 +1,8 @@
+type: steps
+title: Promotion through environment folders
+alt: A new version moves by pull request through four folders, sandbox, non-production, production in the second region and production in the primary region, each step waiting 24 hours without new alerts; rollback reverts the promotion commit.
+items:
+  - {label: Sandbox, text: "new version"}
+  - {label: Non-production, text: "24 h without new alerts"}
+  - {label: Production, text: "second region first", highlight: true}
+  - {label: Production, text: "primary region"}

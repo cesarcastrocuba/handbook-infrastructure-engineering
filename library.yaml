@@ -5,7 +5,7 @@ references:
     foundations:
     - beyer-2016-site-reliability-engineering
     - dora-research-program
-    - skelton-2019-team-topologies
+    - skelton-2025-team-topologies-organizing
     - morris-infrastructure-as-code
     - fhs-3-0
     - nist-sp-800-123
@@ -33,7 +33,7 @@ references:
     - rfc-791
     - rfc-8200
     - rfc-8201
-    - rfc-8446
+    - rfc-9846
     - rfc-9000
     - rfc-9293
     - cni-specification

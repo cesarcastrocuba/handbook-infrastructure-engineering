@@ -29,9 +29,9 @@ handshakes and certificates on top. Routing protocols decide which paths exist.
 ## 14.1 Addresses, Routes and Packets {#sec-addresses-routes}
 
 Every packet is addressed and forwarded hop by hop. This section describes addresses, routing tables
-and how packets move.
+and how packets move. Figure 14.1 follows a packet from a store to a cloud service hop by hop.
 
-![Figure 14.1 — A packet from a store to a cloud service, hop by hop, each hop choosing the next by its routing table](../../assets/diagrams/rendered/ch14-hops.png){#fig-14-1 width="21%"}
+![Figure 14.1 — A packet from a store to a cloud service, hop by hop, each hop choosing the next by its routing table](../../assets/diagrams/rendered/ch14-hops.png){#fig-14-1 width="100%"}
 
 ### 14.1.1 IPv4 and IPv6 Addresses
 
@@ -120,9 +120,9 @@ Decide where IPv6 is used.
 ## 14.2 TCP, UDP and QUIC {#sec-transport}
 
 Transport protocols carry data between applications. This section describes TCP, UDP and QUIC and
-what engineers need to know about each.
+what engineers need to know about each. Figure 14.2 shows the handshake, acknowledged data and close of a TCP connection.
 
-![Figure 14.2 — TCP connection life: handshake, data with acknowledgements, and close](../../assets/diagrams/rendered/ch14-tcp.png){#fig-14-2 width="25%"}
+![Figure 14.2 — TCP connection life: handshake, data with acknowledgements, and close](../../assets/diagrams/rendered/ch14-tcp.png){#fig-14-2 width="100%"}
 
 ### 14.2.1 TCP
 
@@ -211,9 +211,9 @@ Decide what clients use at the public edge.
 ## 14.3 MTU, Fragmentation and NAT {#sec-mtu-nat}
 
 Packets have a size limit and addresses are often translated. This section describes both and the
-failures they cause.
+failures they cause. Figure 14.3 shows tunnel headers reducing the packet size a path can carry.
 
-![Figure 14.3 — How tunnel overhead reduces the packet size a path can carry](../../assets/diagrams/rendered/ch14-mtu.png){#fig-14-3 width="23%"}
+![Figure 14.3 — How tunnel overhead reduces the packet size a path can carry](../../assets/diagrams/rendered/ch14-mtu.png){#fig-14-3 width="100%"}
 
 ### 14.3.1 MTU and MSS
 
@@ -308,14 +308,14 @@ Decide how packet size is handled on tunnels.
 ## 14.4 TLS on the Wire {#sec-tls}
 
 Most traffic is encrypted with TLS. This section describes what engineers need to know when TLS
-fails.
+fails. Figure 14.4 shows the TLS 1.3 handshake on top of TCP.
 
-![Figure 14.4 — A TLS 1.3 handshake on top of a TCP connection](../../assets/diagrams/rendered/ch14-tls.png){#fig-14-4 width="23%"}
+![Figure 14.4 — A TLS 1.3 handshake on top of a TCP connection](../../assets/diagrams/rendered/ch14-tls.png){#fig-14-4 width="100%"}
 
 ### 14.4.1 The TLS Handshake
 
 **Definition.** The TLS handshake negotiates versions and keys and authenticates the server, and
-optionally the client, before encrypted data flows; [RFC 8446]{source=rfc-8446} defines TLS 1.3.
+optionally the client, before encrypted data flows; [RFC 9846]{source=rfc-9846} defines TLS 1.3.
 
 **Purpose.** It protects data in transit and proves who the server is.
 
@@ -397,9 +397,9 @@ Decide where TLS terminates for internal services.
 ## 14.5 Routing Protocols in Practice {#sec-routing-protocols}
 
 Routes are usually learned, not typed. This section describes the routing protocols engineers meet
-in data centres, clouds and wide-area networks.
+in data centres, clouds and wide-area networks. Figure 14.5 shows the routes BGP exchanges between a site, the hubs and the cloud.
 
-![Figure 14.5 — Routes learned by BGP between a site, the hubs and the cloud](../../assets/diagrams/rendered/ch14-bgp.png){#fig-14-5 width="27%"}
+![Figure 14.5 — Routes learned by BGP between a site, the hubs and the cloud](../../assets/diagrams/rendered/ch14-bgp.png){#fig-14-5 width="100%"}
 
 ### 14.5.1 BGP
 
@@ -502,12 +502,14 @@ ICMP messages came back to the sender.
 | Path MTU | About 1,430 bytes | About 1,400 bytes |
 | Store tunnel MSS setting | 1,390 bytes | 1,390 bytes (too large) |
 
+: The two store paths that the MTU fault involved
+
 **Decisions.** The store tunnels clamped TCP to a segment size that fit the fibre path but not the
 backup path. The hub firewall dropped ICMP "fragmentation needed" messages under a policy from year
 0. Neither the hub tunnel gateway nor the servers behind it lowered their path MTU. Senders never
-learned to use smaller packets.
+learned to use smaller packets. Figure 14.6 shows the ICMP message the firewall dropped and the fixes.
 
-![Figure 14.6 — The failure and the fixes. Dashed: the ICMP message the firewall dropped](../../assets/diagrams/rendered/ch14-mss.png){#fig-14-6 width="29%"}
+![Figure 14.6 — The failure and the fixes. Dashed: the ICMP message the firewall dropped](../../assets/diagrams/rendered/ch14-mss.png){#fig-14-6 width="100%"}
 
 **Failure scenario.** In a real fibre outage, affected stores would have opened with yesterday's
 prices and no label updates. Promotions starting that day would have shown wrong shelf prices in
@@ -549,7 +551,7 @@ store already on the new wide-area network. Later stores received it with the st
 
 ## 14.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): network
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture): network
   security controls on these protocols.
 - *Cloud and Network Architecture Handbook*, Chapter 10 (Virtual and Data Centre Network Design):
   address plans and fabrics.

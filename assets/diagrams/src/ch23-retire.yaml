@@ -1,0 +1,9 @@
+type: steps
+title: Retiring infrastructure safely
+alt: Find candidates from utilization, owner tags and resources outside code; confirm with owners over monthly and quarterly cycles; isolate by removing routes or scaling to zero and wait; back up data and remove through code with plans showing only intended destroys; record savings and update the inventory.
+items:
+  - {label: Find, text: "idle, untagged, outside code"}
+  - {label: Confirm, text: "owners; wait past a quarter"}
+  - {label: Isolate and wait, text: "routes removed, scaled to zero", highlight: true}
+  - {label: Back up and remove, text: "through code"}
+  - {label: Record, text: "inventory, savings"}

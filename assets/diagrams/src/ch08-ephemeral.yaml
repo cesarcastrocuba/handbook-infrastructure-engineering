@@ -1,0 +1,8 @@
+type: steps
+title: An integration test run
+alt: A pull request creates real resources in a test account with unique names, checks reachability, access and outputs, destroys them even on failure, and reports cost; the retailer's foundation modules ran this on every pull request, and full nightly suites cost about EUR 900 a month.
+items:
+  - {label: Pull request, text: "foundation modules"}
+  - {label: Create, text: "test account, unique names"}
+  - {label: Verify, text: "reachability, access, outputs", highlight: true}
+  - {label: Destroy and report, text: "nightly suites: EUR 900 a month"}

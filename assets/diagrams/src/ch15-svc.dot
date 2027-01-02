@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Client pod"]; s [label="Service address\nand DNS name"]; e [class="focal", label="Endpoints of\nready pods"]; d [label="Data plane: rules\nor eBPF maps"]; b [label="Backend pod"]; c -> s; s -> d; e -> d; d -> b;
+digraph G {
+ rankdir=TB; newrank=true;
+ c [class="titled", label="Client pod\nasks DNS for\nthe service name"];
+ s [class="titled", label="Service address\nstable, cluster-wide"];
+ e [class="titled", label="Endpoint slices\nready pods only"];
+ d [class="focal titled", label="Data plane\nrules or eBPF maps\non every node"];
+ p [class="titled", label="Network policy\ndefault deny; DNS and\ntelemetry allowed"];
+ b [label="Backend pod"];
+ c -> s; s -> d; e -> d; d -> p; p -> b;
+ {rank=same; s; e}
 }

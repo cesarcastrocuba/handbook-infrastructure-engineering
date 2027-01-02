@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Plan scope\nand target"]; r [class="focal", label="Restore into a\nfresh cluster"]; v [label="Verify data\nand transactions"]; m [label="Measure against\nrecovery objectives"]; f [label="Fix gaps,\nupdate runbook"]; p -> r; r -> v; v -> m; m -> f; f -> p [style=dashed];
-}

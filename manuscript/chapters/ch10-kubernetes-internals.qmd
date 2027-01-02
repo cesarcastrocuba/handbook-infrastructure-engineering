@@ -29,9 +29,9 @@ year, so upgrades are a routine, not a project.
 ## 10.1 The Control Plane {#sec-control-plane}
 
 The control plane decides what should run and where. This section describes its components and how
-they work together.
+they work together. Figure 10.1 arranges the control plane around the API server, with nodes below.
 
-![Figure 10.1 — Kubernetes control plane components around the API server, with nodes below](../../assets/diagrams/rendered/ch10-cp.png){#fig-10-1 width="81%"}
+![Figure 10.1 — Kubernetes control plane components around the API server, with nodes below](../../assets/diagrams/rendered/ch10-cp.png){#fig-10-1 width="100%"}
 
 ### 10.1.1 The Control Plane
 
@@ -124,9 +124,9 @@ Decide who runs the control plane.
 ## 10.2 etcd and the API Server {#sec-etcd-api-server}
 
 All state lives in etcd and all access goes through the API server. This section describes both and
-their limits.
+their limits. Figure 10.2 follows a request through authentication, authorization and admission to etcd.
 
-![Figure 10.2 — A request through the API server: authentication, authorization, admission, then storage in etcd](../../assets/diagrams/rendered/ch10-api.png){#fig-10-2 width="21%"}
+![Figure 10.2 — A request through the API server: authentication, authorization, admission, then storage in etcd](../../assets/diagrams/rendered/ch10-api.png){#fig-10-2 width="100%"}
 
 ### 10.2.1 etcd
 
@@ -215,8 +215,9 @@ Decide how heavy API clients are controlled.
 ## 10.3 Scheduler and Controllers {#sec-scheduler-controllers}
 
 The scheduler and controllers turn objects into running pods. This section describes how they work.
+Figure 10.3 follows a deployment through controllers, scheduler and kubelet to running pods.
 
-![Figure 10.3 — From a deployment to running pods: controllers create objects, the scheduler places pods, the kubelet starts them](../../assets/diagrams/rendered/ch10-sched.png){#fig-10-3 width="20%"}
+![Figure 10.3 — From a deployment to running pods: controllers create objects, the scheduler places pods, the kubelet starts them](../../assets/diagrams/rendered/ch10-sched.png){#fig-10-3 width="100%"}
 
 ### 10.3.1 The Scheduler
 
@@ -304,9 +305,9 @@ Decide how cluster events are kept.
 ## 10.4 Nodes and the Container Runtime {#sec-nodes-runtime}
 
 Nodes run the pods the scheduler assigns. This section describes the kubelet, the container runtime
-and node health.
+and node health. Figure 10.4 stacks the node components from kubelet to containers.
 
-![Figure 10.4 — Components on a Kubernetes node, from kubelet to containers](../../assets/diagrams/rendered/ch10-node.png){#fig-10-4 width="66%"}
+![Figure 10.4 — Components on a Kubernetes node, from kubelet to containers](../../assets/diagrams/rendered/ch10-node.png){#fig-10-4 width="100%"}
 
 ### 10.4.1 The Kubelet
 
@@ -378,12 +379,12 @@ containers, then replace the node.
 **Example.** The retailer's shared clusters reserved about 8 % of each node's memory for the system
 and kubelet from year 2. Node failures from memory pressure stopped after that.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Container runtimes | [containerd]{product=containerd}, [CRI-O]{product=cri-o} | Scope, defaults and ecosystem |
-| Managed Kubernetes | [Amazon EKS]{product=amazon-eks}, [Azure Kubernetes Service]{product=azure-kubernetes-service}, [Google Kubernetes Engine]{product=google-kubernetes-engine}, [Oracle Kubernetes Engine]{product=oracle-kubernetes-engine} | Control plane limits, upgrade model and integrations |
+| Managed Kubernetes | [Amazon EKS]{product=amazon-eks}, [Azure Kubernetes Service]{product=azure-kubernetes-service}, [Google Kubernetes Engine]{product=google-kubernetes-engine}, [OCI Kubernetes Engine]{product=oracle-kubernetes-engine} | Control plane limits, upgrade model and integrations |
+
+: Market examples of container runtimes and managed Kubernetes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -407,9 +408,9 @@ Decide how broken nodes are handled.
 ## 10.5 Upgrades and Versions {#sec-upgrades}
 
 Kubernetes changes quickly. This section describes versions, support windows and how to upgrade
-safely.
+safely. Figure 10.5 sets the upgrade order within the version skew limits.
 
-![Figure 10.5 — A cluster upgrade in order: control plane first, then add-ons and node pools, within version skew limits](../../assets/diagrams/rendered/ch10-versions.png){#fig-10-5 width="24%"}
+![Figure 10.5 — A cluster upgrade in order: control plane first, then add-ons and node pools, within version skew limits](../../assets/diagrams/rendered/ch10-versions.png){#fig-10-5 width="100%"}
 
 ### 10.5.1 Release Cadence and Support
 
@@ -516,12 +517,14 @@ and the provider's throttling metrics.
 | Requests rejected by fairness rules | Near zero | About 2,000 a minute |
 | Objects in the cluster | About 210,000 | About 210,000 |
 
+: Control plane signals during the incident
+
 **Decisions.** The audit log showed that a cost-reporting tool installed two days earlier ran an
 agent on every node. Each copy listed all pods and config maps, page by page, in every namespace
 every 30 seconds. It used no watches. The team scaled the tool to zero, which brought latency back
-to normal within ten minutes.
+to normal within ten minutes. Figure 10.6 follows the diagnosis from symptoms to the heavy client and the fixes.
 
-![Figure 10.6 — The diagnosis path: from symptoms to the heavy client, then the fixes](../../assets/diagrams/rendered/ch10-slowapi.png){#fig-10-6 width="54%"}
+![Figure 10.6 — The diagnosis path: from symptoms to the heavy client, then the fixes](../../assets/diagrams/rendered/ch10-slowapi.png){#fig-10-6 width="100%"}
 
 **Failure scenario.** The tool had passed review as a "read-only reporting tool". Nobody had checked
 how it read. Because it shared the default priority level with GitOps agents and controllers, its
@@ -564,7 +567,7 @@ sets were cleaned, cutting objects to about 120,000.
 
 ## 10.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   Kubernetes in solution designs.
 - *Cloud and Network Architecture Handbook*, Chapter 6 (Kubernetes Platform Architecture): cluster
   topology and tenancy decisions.

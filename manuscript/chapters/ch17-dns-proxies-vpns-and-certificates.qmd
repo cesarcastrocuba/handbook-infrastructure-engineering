@@ -29,9 +29,9 @@ certificates end to end with ACME and an internal authority, so that short lifet
 
 ## 17.1 Running DNS {#sec-running-dns}
 
-DNS answers every name lookup. This section describes how engineers run it.
+DNS answers every name lookup. This section describes how engineers run it. Figure 17.1 follows a name lookup through resolvers to authoritative servers or private zones.
 
-![Figure 17.1 — Name resolution: clients ask resolvers, which ask authoritative servers or forward to private zones](../../assets/diagrams/rendered/ch17-dns.png){#fig-17-1 width="74%"}
+![Figure 17.1 — Name resolution: clients ask resolvers, which ask authoritative servers or forward to private zones](../../assets/diagrams/rendered/ch17-dns.png){#fig-17-1 width="100%"}
 
 ### 17.1.1 Resolvers and Authoritative Servers
 
@@ -101,12 +101,12 @@ public records.
 created per environment by pipeline, as the *Cloud and Network Architecture Handbook*, Chapter 13
 (DNS, CDN and Edge Delivery), describes.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | DNS servers | [BIND 9]{product=bind9}, [CoreDNS]{product=coredns}, [Unbound]{product=unbound}, [PowerDNS]{product=powerdns} | Roles, features and extension model |
 | Cloud DNS | [Amazon Route 53]{product=amazon-route-53}, [Azure DNS]{product=azure-dns}, Google [Cloud DNS]{product=google-cloud-dns} | Routing policies and hybrid resolution |
+
+: Market examples of DNS servers and cloud DNS (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -130,9 +130,9 @@ Decide where internal DNS runs.
 ## 17.2 Reverse Proxies and Load Balancers {#sec-proxies}
 
 Most requests pass through a proxy or load balancer. This section describes how engineers operate
-them.
+them. Figure 17.2 shows what the reverse proxy does in front of the services.
 
-![Figure 17.2 — A reverse proxy in front of services: TLS, routing, health checks and limits](../../assets/diagrams/rendered/ch17-proxy.png){#fig-17-2 width="46%"}
+![Figure 17.2 — A reverse proxy in front of services: TLS, routing, health checks and limits](../../assets/diagrams/rendered/ch17-proxy.png){#fig-17-2 width="100%"}
 
 ### 17.2.1 Reverse Proxies
 
@@ -200,11 +200,11 @@ headers only from known proxies.
 **Example.** The retailer's shared clusters moved from an ingress controller to the Gateway API in
 year 2. The platform team owned the gateways; eight service teams owned their routes.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Reverse proxies and load balancers | [Envoy]{product=envoy}, [HAProxy]{product=haproxy}, [NGINX]{product=nginx}, [Traefik Proxy]{product=traefik} | Configuration model, dynamic updates and features |
+
+: Market examples of reverse proxies and load balancers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -228,8 +228,9 @@ Decide what health checks test.
 ## 17.3 VPNs with IPsec and WireGuard {#sec-vpns}
 
 Tunnels connect sites, clouds and administrators. This section describes how they are built and run.
+Figure 17.3 shows the tunnels from stores to hubs and from hubs to the cloud.
 
-![Figure 17.3 — Site tunnels from stores to hubs, and between hubs and the cloud](../../assets/diagrams/rendered/ch17-tunnels.png){#fig-17-3 width="56%"}
+![Figure 17.3 — Site tunnels from stores to hubs, and between hubs and the cloud](../../assets/diagrams/rendered/ch17-tunnels.png){#fig-17-3 width="100%"}
 
 ### 17.3.1 IPsec
 
@@ -299,11 +300,11 @@ with brokered, recorded access, as Chapter 2 describes.
 network hubs. By month 24 the hubs sat in two colocation sites. VPN tunnels to the cloud backed up
 the interconnects.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | VPN software | [strongSwan]{product=strongswan}, [WireGuard]{product=wireguard} | Protocol, configuration and platform support |
+
+: Market examples of VPN software (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -326,9 +327,9 @@ Decide how tunnel keys are managed.
 
 ## 17.4 Certificates and ACME {#sec-certificates-acme}
 
-Certificates expire. This section describes how to stop that from causing outages.
+Certificates expire. This section describes how to stop that from causing outages. Figure 17.4 follows a certificate from proof of control to renewal before expiry.
 
-![Figure 17.4 — ACME automation: a client proves control of a name, gets a certificate and renews it before expiry](../../assets/diagrams/rendered/ch17-acme.png){#fig-17-4 width="51%"}
+![Figure 17.4 — ACME automation: a client proves control of a name, gets a certificate and renews it before expiry](../../assets/diagrams/rendered/ch17-acme.png){#fig-17-4 width="100%"}
 
 ### 17.4.1 Certificate Lifetimes
 
@@ -400,11 +401,11 @@ Probe what clients actually see.
 One delayed the first regional failover test, as the *Enterprise Cloud Strategy Handbook*, Chapter
 19 (Infrastructure Resilience Strategy), records.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Certificate automation | [cert-manager]{product=cert-manager}, [Certbot]{product=certbot} | Platform, issuers and integrations |
+
+: Market examples of certificate automation tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -428,9 +429,9 @@ Decide how public certificates are obtained.
 ## 17.5 Internal Public Key Infrastructure {#sec-internal-pki}
 
 Internal services need certificates too. This section describes how organizations run their own
-authorities.
+authorities. Figure 17.5 shows the offline root, the issuing authorities and automated issuance.
 
-![Figure 17.5 — An internal PKI: offline root, online issuing authorities, automated issuance to services](../../assets/diagrams/rendered/ch17-pki.png){#fig-17-5 width="48%"}
+![Figure 17.5 — An internal PKI: offline root, online issuing authorities, automated issuance to services](../../assets/diagrams/rendered/ch17-pki.png){#fig-17-5 width="100%"}
 
 ### 17.5.1 Root and Issuing Authorities
 
@@ -502,11 +503,11 @@ hardware.
 authorities per environment. Internal certificates lasted 90 days, and the mesh issued its own
 workload certificates for 24 hours.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Internal certificate authorities | [step-ca]{product=step-ca}, [HashiCorp Vault]{product=hashicorp-vault}, [OpenBao]{product=openbao} | Protocols, integrations and licences |
+
+: Market examples of internal certificate authorities (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -546,10 +547,12 @@ automation were listed for replacement.
 | Average lifetime, internal | About 1 year | 90 days |
 | Expiry incidents in the past year | 2 | 0 |
 
-**Decisions.** Each certificate received an owner in the inventory. Expiry probes ran from both EU
-regions. Renewal tests included a reload check for every proxy type.
+: The retailer's certificates in month 14 and month 30
 
-![Figure 17.6 — Certificate automation after the inventory; dashed: the partner path that broke on rotation](../../assets/diagrams/rendered/ch17-certs.png){#fig-17-6 width="49%"}
+**Decisions.** Each certificate received an owner in the inventory. Expiry probes ran from both EU
+regions. Renewal tests included a reload check for every proxy type. Figure 17.6 shows certificate automation after the inventory and the partner path that broke.
+
+![Figure 17.6 — Certificate automation after the inventory; dashed: the partner path that broke on rotation](../../assets/diagrams/rendered/ch17-certs.png){#fig-17-6 width="100%"}
 
 **Failure scenario.** In month 21 the internal authority rotated an issuing certificate. A payment
 partner had pinned the old intermediate certificate on its side. Its file exchange with the retailer
@@ -591,7 +594,7 @@ Multi-Region Architecture), gives its timings.
 
 ## 17.8 Further Reading
 
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}): network
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture): network
   security controls including TLS and VPNs.
 - *Cloud and Network Architecture Handbook*, Chapter 13 (DNS, CDN and Edge Delivery): DNS and edge
   design.

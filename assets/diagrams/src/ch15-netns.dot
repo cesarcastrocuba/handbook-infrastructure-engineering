@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Pod network\nnamespace: eth0,\nroutes, sockets"]; v [class="focal", label="veth pair"]; h [label="Node namespace:\nbridge or routes"]; n [label="Node interface\nto the network"]; p -> v; v -> h; h -> n;
+digraph G {
+ rankdir=TB;
+ p [class="titled", label="Pod namespace\nshared by its containers:\neth0, loopback, routes"];
+ v [class="focal titled", label="veth pair\none end in the pod,\none on the node"];
+ h [class="titled", label="Node namespace\nbridge or routes;\noverlay tunnel"];
+ n [class="titled", label="Node interface\nto the network"];
+ p -> v; v -> h; h -> n;
 }

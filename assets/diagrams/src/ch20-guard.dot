@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Sandbox and\nnetwork limits"]; i [label="Identity: no apply\nrights, read-only"]; p [class="focal", label="Pipeline: plans,\npolicies, reviews"]; a [label="Apply only by\npipeline after\napproval"]; m [label="Monitoring\nand audit"]; s -> i; i -> p; p -> a; a -> m;
-}

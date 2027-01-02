@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; v [label="Vulnerability\nor update"]; b [class="focal", label="Image rebuild:\nscheduled or\nout of cycle"]; t [label="Tests and\ncanary pool"]; r [label="Rollout in rings"]; d [label="Old instances\nreplaced"]; e [label="Emergency path\nfor critical flaws"]; v -> b; b -> t; t -> r; r -> d; v -> e [style=dashed]; e -> b [style=dashed];
 }

@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="New release\nversion"]; d [label="dev folder\nupdated"]; t [label="test folder\nupdated"]; p [class="focal", label="prod folder\nupdated"]; c [label="Checks between\nsteps"]; r -> d; d -> t; t -> p; c -> t [style=dashed]; c -> p [style=dashed];
-}

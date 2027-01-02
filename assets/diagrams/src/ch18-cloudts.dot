@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; e [label="Effective routes\nand rules"]; f [label="Flow logs with\nverdicts"]; a [class="focal", label="Provider path\nanalysers"]; c [label="Mirroring or host\ncapture"]; h [label="Provider health\nand quotas"]; e -> a; f -> a; a -> c; h -> a [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ e [class="titled", label="Effective routes and rules\nper interface, inherited\nfrom hubs"];
+ f [class="titled", label="Flow logs\nwith verdicts"];
+ q [class="titled", label="Limits and quotas\nNAT ports, connections;\nalerts at 70 % and 85 %"];
+ a [class="focal titled", label="Reachability analysis\nnames the blocking\ncomponent"];
+ h [class="titled", label="Hybrid paths\nBGP, tunnels, path MTU;\ntests from both ends"];
+ s [class="titled", label="Provider health\nsupport case with evidence"];
+ e -> a; f -> a; q -> a; a -> h; a -> s;
+ {rank=same; e; f; q}
 }

@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [class="focal", label="Infrastructure\ncode tools"]; m [label="Multi-provider,\nconfiguration\nlanguage"]; g [label="Multi-provider,\nprogramming\nlanguages"]; n [label="Provider-native\ntemplates"]; k [label="Kubernetes-based\ncontrol planes"]; t -> m; t -> g; t -> n; t -> k;
+digraph G {
+ rankdir=LR;
+ m [class="focal titled", label="Multi-provider declarative tool\nthe retailer's default from year 1"];
+ g [class="titled", label="Multi-provider with\nprogramming languages"];
+ n [class="titled", label="Provider-native templates\ntwo older accounts\nuntil rebuilt"];
+ k [class="titled", label="Kubernetes-based\ncontrol planes\n(Chapter 13)"];
+ c [class="titled", label="Choice criteria\ncoverage, skills, state,\nlicence, migration cost"];
+ c -> m; c -> g; c -> n; c -> k;
 }

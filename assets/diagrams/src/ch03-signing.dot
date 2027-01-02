@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Source and\nbuild file"]; p [label="Pipeline builds\nimage"]; b [label="SBOM and\nscan"]; g [class="focal", label="Sign image and\nprovenance"]; r [label="Internal\nregistry"]; a [label="Admission check\nin cluster"]; s -> p; p -> b; b -> g; g -> r; r -> a;
-}

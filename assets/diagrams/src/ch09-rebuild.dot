@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; a [label="Account and\nnetwork from code"]; c [label="Cluster from\ncode"]; g [label="GitOps agent\nbootstrapped"]; o [class="focal", label="Add-ons and\nworkloads synced"]; d [label="Data restored\nfrom backups"]; v [label="Verification\ntests"]; a -> c; c -> g; g -> o; o -> d; d -> v;
-}

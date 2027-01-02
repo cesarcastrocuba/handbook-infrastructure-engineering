@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Code:\nwhat should exist"]; s [class="focal", label="State:\nwhat the tool\nmanages"]; r [label="Reality:\nwhat exists in\nthe provider"]; p [label="Plan:\ndifferences"]; c -> p; s -> p; r -> p;
+digraph G {
+ rankdir=TB; newrank=true;
+ c [class="titled", label="Code\nwhat should exist"];
+ s [class="titled", label="State\nwhat the tool manages"];
+ r [class="titled", label="Reality\nconsole fixes, other tools"];
+ p [class="focal titled", label="Nightly plan\ndrift in about 6 % of\nstacks each week"];
+ d [class="titled", label="Decision per difference\nrevert, update code,\nimport or ignore"];
+ c -> p; s -> p; r -> p; p -> d;
+ {rank=same; c; s; r}
 }

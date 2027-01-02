@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
+digraph G {
  rankdir=TB; h [label="Hardware with\nvirtualization\nextensions"]; k [class="focal", label="Linux kernel\nwith KVM"]; q1 [label="Device model\n(QEMU or\nlightweight VMM)"]; q2 [label="Device model\nfor guest 2"]; g1 [label="Guest 1"]; g2 [label="Guest 2"]; h -> k; k -> q1; k -> q2; q1 -> g1; q2 -> g2;
 }

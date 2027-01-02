@@ -29,9 +29,9 @@ tools apply one desired state to many clusters and report drift.
 ## 13.1 Custom Resources and Operators {#sec-operators}
 
 Kubernetes can learn new kinds of objects. This section describes custom resources and the operators
-that act on them.
+that act on them. Figure 13.1 shows the definition, resources and controller that make an operator.
 
-![Figure 13.1 — An operator: a custom resource definition, custom resources and a controller that reconciles them](../../assets/diagrams/rendered/ch13-operator.png){#fig-13-1 width="49%"}
+![Figure 13.1 — An operator: a custom resource definition, custom resources and a controller that reconciles them](../../assets/diagrams/rendered/ch13-operator.png){#fig-13-1 width="100%"}
 
 ### 13.1.1 Custom Resource Definitions
 
@@ -121,9 +121,9 @@ Decide when to adopt an operator.
 ## 13.2 Managing Cloud Resources from Kubernetes {#sec-cloud-from-k8s}
 
 Some teams want to create databases and buckets the same way they deploy services. This section
-describes the options and their trade-offs.
+describes the options and their trade-offs. Figure 13.2 compares a code pipeline and a cluster controller for a cloud database.
 
-![Figure 13.2 — Two ways to manage a cloud database: an infrastructure code pipeline or a cluster controller](../../assets/diagrams/rendered/ch13-cloudops.png){#fig-13-2 width="41%"}
+![Figure 13.2 — Two ways to manage a cloud database: an infrastructure code pipeline or a cluster controller](../../assets/diagrams/rendered/ch13-cloudops.png){#fig-13-2 width="100%"}
 
 ### 13.2.1 Cloud Resource Controllers
 
@@ -194,11 +194,11 @@ Set deletion policies before production use.
 **Example.** The retailer kept cloud databases and networks in infrastructure code pipelines. In
 year 3 it allowed one controller for queues and buckets in development accounts only.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Cloud resources from Kubernetes | [Crossplane]{product=crossplane}, [AWS Controllers for Kubernetes]{product=aws-controllers-for-kubernetes}, [Azure Service Operator]{product=azure-service-operator}, [Config Connector]{product=config-connector} | Providers covered, composition and maturity |
+
+: Market examples of tools that manage cloud resources from Kubernetes (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -222,9 +222,9 @@ Decide how cloud resources for teams are created.
 ## 13.3 Cluster Add-ons {#sec-add-ons}
 
 Every cluster needs the same base services. This section describes the standard add-on set and how
-it is managed.
+it is managed. Figure 13.3 stacks the standard add-ons installed before workloads.
 
-![Figure 13.3 — A standard add-on set in layers, installed on every cluster before workloads](../../assets/diagrams/rendered/ch13-addons.png){#fig-13-3 width="23%"}
+![Figure 13.3 — A standard add-on set in layers, installed on every cluster before workloads](../../assets/diagrams/rendered/ch13-addons.png){#fig-13-3 width="100%"}
 
 ### 13.3.1 The Standard Add-on Set
 
@@ -294,12 +294,12 @@ upgrade.
 **Example.** The retailer's standard set for regional clusters had 16 add-ons in year 2, pinned in
 one Git folder per cluster version. Store clusters ran a reduced set of 7.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Certificates and DNS | [cert-manager]{product=cert-manager}, [ExternalDNS]{product=externaldns} | Issuers and DNS providers supported |
 | Secrets from external stores | [External Secrets Operator]{product=external-secrets-operator}, [Secrets Store CSI Driver]{product=secrets-store-csi-driver} | Sync or mount, stores supported |
+
+: Market examples of certificate, DNS and secret add-ons (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -322,9 +322,9 @@ Decide how add-on versions are managed.
 
 ## 13.4 Upgrading Clusters {#sec-fleet-upgrades}
 
-Chapter 10 described one cluster's upgrade. This section describes upgrades across a fleet.
+Chapter 10 described one cluster's upgrade. This section describes upgrades across a fleet. Figure 13.4 shows each ring staying healthy before the next one starts.
 
-![Figure 13.4 — Upgrade rings: each ring must stay healthy for a set time before the next starts](../../assets/diagrams/rendered/ch13-rings.png){#fig-13-4 width="24%"}
+![Figure 13.4 — Upgrade rings: each ring must stay healthy for a set time before the next starts](../../assets/diagrams/rendered/ch13-rings.png){#fig-13-4 width="100%"}
 
 ### 13.4.1 Upgrade Rings
 
@@ -409,9 +409,9 @@ Decide how long each ring soaks.
 
 ## 13.5 Fleet Operations {#sec-fleet-operations}
 
-Many clusters need one way of working. This section describes how fleets are managed.
+Many clusters need one way of working. This section describes how fleets are managed. Figure 13.5 drives regional and store clusters from one Git repository.
 
-![Figure 13.5 — One Git repository drives regional and store clusters through fleet tools and agents](../../assets/diagrams/rendered/ch13-fleet.png){#fig-13-5 width="42%"}
+![Figure 13.5 — One Git repository drives regional and store clusters through fleet tools and agents](../../assets/diagrams/rendered/ch13-fleet.png){#fig-13-5 width="100%"}
 
 ### 13.5.1 Fleet Inventory
 
@@ -481,12 +481,12 @@ in the 12 largest stores. One fleet tool applied the same repository to them in
 store rings: the lab, the 12 pilot stores, then waves by country. The *Enterprise Cloud Strategy
 Handbook*, Chapter 8 (Edge, Stores and Workplace Infrastructure), uses the same rings.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Fleet management | Rancher [Fleet]{product=rancher-fleet}, [Open Cluster Management]{product=open-cluster-management}, [Azure Kubernetes Fleet Manager]{product=azure-kubernetes-fleet-manager} | Scope, targeting and edge support |
 | Lightweight distributions | [K3s]{product=k3s} | Footprint and packaging |
+
+: Market examples of fleet management and lightweight distributions (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -526,11 +526,13 @@ waves by country, starting with the two smallest.
 | 3 Production, primary region, and AI | 2 | Week 5 | Healthy after 48 h |
 | 4 Stores, five waves | 220 | Weeks 6–10 | 3 stores failed; recovered by rebuild |
 
+: The retailer's upgrade rings
+
 **Decisions.** Ring 1 found six services with one replica or strict disruption budgets. Their teams
 fixed them before production. In the stores, the team kept the previous node image on each device so
-that a failed upgrade could boot the old one.
+that a failed upgrade could boot the old one. Figure 13.6 shows the store upgrade waves and the fallback used by three stores.
 
-![Figure 13.6 — Store upgrade waves with automatic fallback; dashed: path used by three stores](../../assets/diagrams/rendered/ch13-storeup.png){#fig-13-6 width="43%"}
+![Figure 13.6 — Store upgrade waves with automatic fallback; dashed: path used by three stores](../../assets/diagrams/rendered/ch13-storeup.png){#fig-13-6 width="100%"}
 
 **Failure scenario.** In wave 2, three stores failed to come back because their disks were nearly
 full with old images. The fallback image booted, but local sync had stopped. The stores took card
@@ -573,7 +575,7 @@ pipeline gained a disk space check and image clean-up before store upgrades. The
 
 - *Cloud and Network Architecture Handbook*, Chapter 6 (Kubernetes Platform Architecture): fleet
   design and store clusters.
-- *Solutions Architecture Handbook*, Chapter 17 (Platform Architecture) ({SA:17}): platforms for
+- *Solutions Architecture Handbook*, {SA:17} (Platform Architecture): platforms for
   delivery teams.
 - [Kubernetes documentation]{source=kubernetes-documentation}: custom resources and the operator
   pattern.

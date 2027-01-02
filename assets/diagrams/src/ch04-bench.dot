@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Same modules\nand images\nas production"]; e [class="focal", label="Disposable test\nenvironment"]; v [label="Nested virtual\nmachines and\nnetwork devices"]; k [label="Local\nKubernetes"]; d [label="Destroyed after\nuse or nightly"]; c -> e; e -> v; e -> k; e -> d;
+digraph G {
+ rankdir=TB;
+ c [class="titled", label="Same modules and images\nas production; seed data\nwithout personal data"];
+ e [class="focal titled", label="Sandbox account per engineer\nEUR 300 a month"];
+ v [class="titled", label="Virtual network devices\ntopologies as code"];
+ k [class="titled", label="Local Kubernetes\nnested virtual machines"];
+ d [class="titled", label="Nightly deletion\nno expiry tag: deleted"];
+ c -> e; e -> v; e -> k; e -> d;
 }

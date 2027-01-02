@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; m [label="Module library\n(versioned)"]; l [label="Landing zone\nrepository"]; s1 [class="focal", label="Solution\nrepositories"]; p [label="Pipelines"]; e [label="Environments"]; m -> l; m -> s1; l -> p; s1 -> p; p -> e;
+digraph G {
+ rankdir=TB; newrank=true;
+ m [class="titled", label="Module library\nversioned"];
+ l [class="titled", label="Landing zone\nrepository"];
+ n [class="titled", label="Shared network\nrepository"];
+ s [class="focal titled", label="Solution repositories\nabout 60 by year 3"];
+ p [class="titled", label="Pipelines\none per stack, owners per path"];
+ m -> l; m -> n; m -> s; l -> p; n -> p; s -> p;
+ {rank=same; l; n; s}
 }

@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; t [label="TCP connection"]; c [label="ClientHello:\nversions, ciphers,\nserver name"]; s [class="focal", label="ServerHello,\ncertificate,\nfinished"]; v [label="Client checks\nchain and name"]; d [label="Encrypted\napplication data"]; t -> c; c -> s; s -> v; v -> d;
+digraph G {
+ rankdir=TB; newrank=true;
+ t [label="TCP connection open"];
+ c [class="titled", label="ClientHello\nversions, ciphers,\nserver name, key share"];
+ s [class="titled", label="ServerHello\nkey share, certificate\nchain, finished"];
+ v [class="focal titled", label="Client checks\nchain to a trusted root,\nname, expiry, clock"];
+ d [label="Encrypted application data"];
+ x [class="titled", label="Failure\nhandshake error\nin client and server logs"];
+ t -> c; c -> s; s -> v; v -> d; v -> x [style=dashed];
+ {rank=same; d; x}
 }

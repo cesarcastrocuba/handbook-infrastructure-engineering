@@ -1,0 +1,8 @@
+type: steps
+title: How a service is started, supervised and observed on a Linux host
+alt: A unit file in code describes the service, systemd starts and restarts it with limits, timers replace cron jobs with alerts on failure, and the journal is forwarded to the central log platform; the retailer found 140 cron jobs in the exit inventory, eleven of which had failed silently for months.
+items:
+  - {label: Unit file in code, text: "dependencies, limits, security"}
+  - {label: systemd supervises, text: "restart policy; timers, not cron", highlight: true}
+  - {label: Journal, text: "structured fields"}
+  - {label: Central log platform, text: "alerts on failed jobs"}

@@ -1,0 +1,10 @@
+type: bands
+title: Tools by layer
+alt: Interface and kernel counters for links, reachability and path tools for IP, socket statistics and throughput tests for transport, packet capture with filters and stream analysis for packets, DNS and TLS command-line clients for applications; monitoring platforms with discovery, flows and synthetic tests span all layers.
+across: "Monitoring platform: discovery, flows, synthetic tests"
+items:
+  - {label: Application, text: "DNS and TLS clients, HTTP requests"}
+  - {label: Packets, text: "capture with filters, stream analysis", highlight: true}
+  - {label: Transport, text: "socket statistics, throughput tests"}
+  - {label: IP, text: "ping, traceroute, continuous path tools"}
+  - {label: Link, text: "interface and kernel counters"}

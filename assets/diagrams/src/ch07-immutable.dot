@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; n [label="New image\nversion"]; g [class="focal", label="Server group\nrolling update"]; a [label="New instances\npass health checks"]; t [label="Traffic moves\nto new instances"]; o [label="Old instances\nterminated"]; n -> g; g -> a; a -> t; t -> o;
-}

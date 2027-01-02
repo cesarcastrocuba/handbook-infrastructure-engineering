@@ -31,9 +31,9 @@ risks.
 ## 8.1 Static Analysis and Linting {#sec-static-analysis}
 
 The cheapest tests read code without running it. This section describes static analysis for
-infrastructure code.
+infrastructure code. Figure 8.1 orders the test layers from fast and cheap to slow and realistic.
 
-![Figure 8.1 — Layers of infrastructure testing, from fast and cheap to slow and realistic](../../assets/diagrams/rendered/ch08-layers.png){#fig-8-1 width="31%"}
+![Figure 8.1 — Layers of infrastructure testing, from fast and cheap to slow and realistic](../../assets/diagrams/rendered/ch08-layers.png){#fig-8-1 width="100%"}
 
 ### 8.1.1 Formatting and Validation
 
@@ -104,12 +104,12 @@ Require a reason and an expiry for each.
 every infrastructure pull request. The scanner's first run on existing code reported about 2,400
 findings.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure linters | [TFLint]{product=tflint} | Providers covered and rule sets |
 | Infrastructure security scanners | [Checkov]{product=checkov}, [KICS]{product=kics}, [Trivy]{product=trivy} | Languages covered, rule sets and custom rules |
+
+: Market examples of infrastructure linters and security scanners (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -132,9 +132,9 @@ Decide how a new scanner is introduced.
 ## 8.2 Policy as Code {#sec-policy-as-code}
 
 Policies turn rules into checks that run automatically. This section describes how to write and run
-them for infrastructure.
+them for infrastructure. Figure 8.2 applies policy in pipelines, at the provider and in clusters.
 
-![Figure 8.2 — Policy as code at three points: on plans in pipelines, at the provider and in clusters](../../assets/diagrams/rendered/ch08-policy.png){#fig-8-2 width="74%"}
+![Figure 8.2 — Policy as code at three points: on plans in pipelines, at the provider and in clusters](../../assets/diagrams/rendered/ch08-policy.png){#fig-8-2 width="100%"}
 
 ### 8.2.1 Policy as Code
 
@@ -145,8 +145,8 @@ infrastructure in a machine-readable language and evaluating them automatically.
 
 **What it includes.** Rules in a policy language or general-purpose code. Inputs such as plans,
 resource definitions or admission requests. Decisions to allow, warn or deny. Tests for the policies
-themselves. Versions and owners. The *Secure Software Delivery Handbook*, Chapter 17 (Policy as Code
-and Guardrails) ({SSD:17}), covers policy design.
+themselves. Versions and owners. The *Secure Software Delivery Handbook*, {SSD:17} (Policy as Code
+and Guardrails), covers policy design.
 
 **Why it is needed.** Rules in documents are read once and forgotten. Rules as code are applied to
 every change.
@@ -206,13 +206,13 @@ shadow it, then enforce it.
 **Example.** By year 2 the retailer ran about 90 plan policies in its pipelines. It also had 21
 organization policies and about 30 cluster admission policies.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | General policy engines | [Conftest]{product=conftest}, [Open Policy Agent]{product=open-policy-agent} | Language, inputs supported and integrations |
 | Kubernetes admission policies | [Kyverno]{product=kyverno}, [OPA Gatekeeper]{product=opa-gatekeeper} | Policy language, mutation and reports |
 | Cloud governance rules | [AWS Config]{product=aws-config}, [Azure Policy]{product=azure-policy}, [Cloud Custodian]{product=cloud-custodian} | Providers covered and remediation |
+
+: Market examples of policy engines and governance rules (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -236,9 +236,9 @@ Decide where a rule is enforced.
 ## 8.3 Plan and Unit Tests {#sec-plan-unit-tests}
 
 Modules need tests before release. This section describes tests that run without creating real
-resources.
+resources. Figure 8.3 checks plans from example inputs without creating resources.
 
-![Figure 8.3 — Plan and unit tests: example inputs produce plans that tests check, without creating resources](../../assets/diagrams/rendered/ch08-plantest.png){#fig-8-3 width="27%"}
+![Figure 8.3 — Plan and unit tests: example inputs produce plans that tests check, without creating resources](../../assets/diagrams/rendered/ch08-plantest.png){#fig-8-3 width="100%"}
 
 ### 8.3.1 Plan Tests
 
@@ -329,9 +329,9 @@ Decide how much testing a module release needs.
 ## 8.4 Integration Tests in Ephemeral Environments {#sec-integration-tests}
 
 Some problems appear only with real resources. This section describes integration tests that create,
-check and destroy them.
+check and destroy them. Figure 8.4 creates real resources in a test account, checks them and destroys them.
 
-![Figure 8.4 — An integration test run: create real resources in a test account, check them, destroy them](../../assets/diagrams/rendered/ch08-ephemeral.png){#fig-8-4 width="25%"}
+![Figure 8.4 — An integration test run: create real resources in a test account, check them, destroy them](../../assets/diagrams/rendered/ch08-ephemeral.png){#fig-8-4 width="100%"}
 
 ### 8.4.1 Integration Tests
 
@@ -401,11 +401,11 @@ teach teams to ignore failures.
 **Example.** The retailer's foundation modules ran integration tests in a test account on every pull
 request. Full suites ran nightly and cost about EUR 900 a month.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure test frameworks | [Terratest]{product=terratest}; test commands of [OpenTofu]{product=opentofu} and [Terraform]{product=terraform} | Language, real or mocked resources, and licence |
+
+: Market examples of infrastructure test frameworks (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -429,9 +429,9 @@ Decide when integration tests run.
 ## 8.5 Tests for Drift and Compliance {#sec-drift-compliance}
 
 Testing continues after deployment. This section describes checks that keep running against the live
-estate.
+estate. Figure 8.5 feeds live-estate checks to owners and the backlog.
 
-![Figure 8.5 — Continuous checks on the live estate feeding owners and the backlog](../../assets/diagrams/rendered/ch08-continuous.png){#fig-8-5 width="75%"}
+![Figure 8.5 — Continuous checks on the live estate feeding owners and the backlog](../../assets/diagrams/rendered/ch08-continuous.png){#fig-8-5 width="100%"}
 
 ### 8.5.1 Drift Detection
 
@@ -533,11 +533,13 @@ any public bucket every hour.
 | Detective rule | Report public buckets hourly | Report | Report and page |
 | Exception | Public content unit with reviewed buckets | Listed | Listed, reviewed quarterly |
 
+: The retailer's guardrail layers against public buckets
+
 **Decisions.** Product images moved to a bucket in the public content unit behind the content
 delivery network. The two export buckets were made private and their contents reviewed by the
-privacy team. Each layer had tests with allowed and denied examples.
+privacy team. Each layer had tests with allowed and denied examples. Figure 8.6 shows the rule in three layers and where the month-10 attempt was stopped.
 
-![Figure 8.6 — The rule in three layers at the retailer. Dashed: the attempt in month 10 and where it was stopped](../../assets/diagrams/rendered/ch08-bucket.png){#fig-8-6 width="72%"}
+![Figure 8.6 — The rule in three layers at the retailer. Dashed: the attempt in month 10 and where it was stopped](../../assets/diagrams/rendered/ch08-bucket.png){#fig-8-6 width="100%"}
 
 **Failure scenario.** In month 10 a module author changed a storage module so that a new "website"
 option defaulted to public access. The option was meant only for the public content unit. Twelve
@@ -581,9 +583,9 @@ stayed at zero from month 8 onwards.
 
 ## 8.8 Further Reading
 
-- *Secure Software Delivery Handbook*, Chapter 17 (Policy as Code and Guardrails) ({SSD:17}): policy
+- *Secure Software Delivery Handbook*, {SSD:17} (Policy as Code and Guardrails): policy
   design and guardrails.
-- *Software Architecture Handbook*, Chapter 16 (Testable Architecture) ({SW:16}): designing systems
+- *Software Architecture Handbook*, {SW:16} (Testable Architecture): designing systems
   that can be tested.
-- *Secure Software Delivery Handbook*, Chapter 16 (Infrastructure as Code Security) ({SSD:16}):
+- *Secure Software Delivery Handbook*, {SSD:16} (Infrastructure as Code Security):
   security tests for infrastructure code.

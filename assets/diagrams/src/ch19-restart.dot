@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Nodes rebooting"]; a [label="Assistant: raise\nmemory limits"]; c [class="focal", label="Compare failing\nand stable nodes"]; i [label="New image: kernel\nand agent changed"]; k [label="Kernel logs: agent\nmodule leaking memory"]; s -> a [style=dashed]; s -> c; c -> i; i -> k;
+digraph G {
+ rankdir=TB; newrank=true;
+ s [class="titled", label="Month 31\nnodes rebooting in a\n36-node pool, second region"];
+ a [class="titled", label="Assistant's first suggestion\nraise memory requests:\npool about a third larger"];
+ c [class="focal titled", label="Compare failing\nand stable nodes"];
+ i [class="titled", label="Every failing node\nnew image: kernel and\nsecurity agent changed"];
+ r [class="titled", label="Rollback\nprevious image; primary\nregion never received it"];
+ f [class="titled", label="Fix\ncanary node pool,\n72 hours per image"];
+ s -> a [style=dashed, label="not applied"]; s -> c; c -> i; i -> r; r -> f;
+ {rank=same; a; c}
 }

@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="Clients: kubectl,\npipelines, agents"]; a [class="focal", label="API server"]; e [label="etcd"]; s [label="Scheduler"]; c [label="Controller\nmanager"]; k [label="Kubelets\non nodes"]; u -> a; a -> e; s -> a; c -> a; k -> a;
+digraph G {
+ rankdir=TB; newrank=true;
+ u [class="titled", label="Clients\ncommand-line tools,\npipelines, agents"];
+ a [class="focal titled", label="API server\nreplicas behind\na load balancer"];
+ e [class="titled", label="etcd\nodd number of members"];
+ s [label="Scheduler"]; c [class="titled", label="Controller manager\nand cloud controllers"];
+ k [class="titled", label="Kubelets on nodes"];
+ u -> a; a -> e; s -> a; c -> a; k -> a;
+ {rank=same; s; e; c}
 }

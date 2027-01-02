@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Pull request"]; c [label="Create in test\naccount"]; v [class="focal", label="Verify behaviour:\nreachability, access,\noutputs"]; d [label="Destroy"]; r [label="Report and\ncost"]; p -> c; c -> v; v -> d; d -> r;
-}

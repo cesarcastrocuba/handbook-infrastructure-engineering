@@ -1,0 +1,9 @@
+type: steps
+title: An image pipeline
+alt: Definitions in Git are built on clean runners, boot-tested on each platform, scanned, and published to two cloud regions, the colocation hypervisor and the store image repository, moving from test to production channels after one week without problems.
+items:
+  - {label: Build, text: "clean runner, pinned base"}
+  - {label: Boot tests, text: "each target platform"}
+  - {label: Scans, text: "vulnerabilities, benchmark"}
+  - {label: Publish, text: "two regions, colocation, stores"}
+  - {label: Promote, text: "test to production after a week", highlight: true}

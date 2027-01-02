@@ -1,0 +1,8 @@
+type: steps
+title: From a deployment to running pods
+alt: The deployment controller creates a replica set, whose controller creates pending pods; the scheduler filters and scores nodes and binds each pod, and the kubelet starts the containers; events at each step, exported to the log platform, answered most pending-pod questions in minutes.
+items:
+  - {label: Deployment, text: "controller"}
+  - {label: Replica set, text: "pods pending"}
+  - {label: Scheduler, text: "filter, score, bind", highlight: true}
+  - {label: Kubelet, text: "starts containers"}

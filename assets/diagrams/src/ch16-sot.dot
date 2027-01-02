@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; d [label="Discovery\nand imports"]; s [class="focal", label="Network source\nof truth"]; a [label="Automation:\ngenerated config"]; c [label="Checks: running\nversus intended"]; m [label="Diagrams and\ninventories"]; d -> s; s -> a; s -> c; s -> m;
+digraph G {
+ rankdir=TB; newrank=true;
+ d [class="titled", label="Discovery and imports\nreconciled, one owner\nper data set"];
+ ch [class="titled", label="Reviewed changes\nchange files in Git"];
+ s [class="focal titled", label="Network source of truth\nsites, devices, interfaces,\nprefixes, circuits"];
+ a [class="titled", label="Automation\ngenerated configuration"];
+ c [class="titled", label="Drift checks\nstore devices matching\nintent: 98 % by end of year 2"];
+ m [class="titled", label="Monitoring targets\nand inventories"];
+ d -> s; ch -> s; s -> a; s -> c; s -> m;
+ {rank=same; d; ch}
 }

@@ -1,0 +1,9 @@
+type: steps
+title: Upgrade rings
+alt: Sandbox clusters, then non-production, production in the second region, production in the primary region and store clusters in waves, each ring healthy for 48 hours before the next; from year 2 the retailer upgraded three times a year this way.
+items:
+  - {label: Sandbox, text: "ring 0"}
+  - {label: Non-production, text: "48 h healthy"}
+  - {label: Production, text: "second region"}
+  - {label: Production, text: "primary region", highlight: true}
+  - {label: Store clusters, text: "waves by country"}

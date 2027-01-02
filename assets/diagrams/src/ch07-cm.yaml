@@ -1,0 +1,8 @@
+type: steps
+title: Configuration management
+alt: Roles in Git and an inventory from provider APIs drive an idempotent configuration run over many servers, which reports changed, failed and unchanged; in year 1 the retailer ran an agentless tool against about 830 Linux servers, and weekly runs failed on about 4 %, often unnoticed for weeks.
+items:
+  - {label: Roles in Git, text: "packages, files, services"}
+  - {label: Inventory from APIs, text: "groups by role and place"}
+  - {label: Idempotent run, text: "about 830 servers, agentless"}
+  - {label: Reports, text: "4 % failed, often unnoticed", highlight: true}

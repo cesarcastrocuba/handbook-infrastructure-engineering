@@ -1,0 +1,9 @@
+type: steps
+title: Image build, sign and verify chain
+alt: The pipeline builds the image on a clean runner, scans it and attaches a bill of materials, signs the image and its provenance, publishes to the internal registry, and the cluster admits only signed images; from year 2 the retailer's bills of materials listed affected images within an hour.
+items:
+  - {label: Build, text: "clean, ephemeral runner"}
+  - {label: Scan and SBOM, text: "affected images listed within an hour"}
+  - {label: Sign, text: "image and provenance", highlight: true}
+  - {label: Registry, text: "tags and digests"}
+  - {label: Admission, text: "signed images only"}

@@ -1,0 +1,9 @@
+type: steps
+title: A cluster upgrade in order
+alt: Check deprecated APIs, upgrade the control plane one minor version, upgrade add-ons, replace node pools within version skew limits and disruption budgets, and verify workloads; from year 2 the retailer upgraded three times a year, within two months of a new version reaching the managed service.
+items:
+  - {label: Deprecated APIs, text: "scanned"}
+  - {label: Control plane, text: "one minor version", highlight: true}
+  - {label: Add-ons, text: "charts, operators"}
+  - {label: Node pools, text: "surge, budgets"}
+  - {label: Verify, text: "three times a year"}

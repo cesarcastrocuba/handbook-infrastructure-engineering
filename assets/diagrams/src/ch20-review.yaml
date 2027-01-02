@@ -1,0 +1,8 @@
+type: steps
+title: Reviewing an agent's pull request
+alt: Read the plan first, with resources added, changed and destroyed and any replacement of stateful resources, then policy and test results, then the diff and the agent's explanation, then approve or request changes; from year 3 the retailer required a second reviewer for any agent pull request that destroyed a resource.
+items:
+  - {label: Plan, text: "added, changed, destroyed", highlight: true}
+  - {label: Policy and tests, text: "no new exposure or rights"}
+  - {label: Diff and explanation, text: "intent, commands, doubts"}
+  - {label: Decide, text: "destroy: second reviewer"}

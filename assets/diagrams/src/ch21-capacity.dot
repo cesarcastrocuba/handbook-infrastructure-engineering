@@ -1,3 +1,9 @@
-digraph G { rankdir=LR;
- rankdir=TB; s [label="Steady serving:\ncommitted capacity"]; p [label="Peaks:\non-demand"]; b [class="focal", label="Batch training\nand jobs: spot\nwith checkpoints"]; q [label="Quotas requested\nweeks ahead"]; r [label="Quarterly review"]; s -> r; p -> r; b -> r; q -> r;
+digraph G {
+ rankdir=LR; newrank=true;
+ s [class="titled", label="Steady serving\ncommitted capacity"];
+ p [class="titled", label="Peaks\non-demand; reserved\nblocks for known events"];
+ b [class="titled", label="Batch and training\nspot with checkpoints;\nforecasting retrained weekly"];
+ q [class="titled", label="Regional quotas\nrequested six weeks\nbefore December"];
+ r [class="focal titled", label="Quarterly review\ncommitments, quotas,\nrightsizing, report to finance"];
+ s -> r; p -> r; b -> r; q -> r;
 }

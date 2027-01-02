@@ -1,0 +1,8 @@
+type: steps
+title: Plan and unit tests
+alt: Example inputs produce a plan without creating resources; assertions check resources, outputs and unexpected replacements, and the result shows in the pull request; in year 2 a plan test caught a renamed resource that would have replaced all route tables in the shared hub.
+items:
+  - {label: Example inputs, text: "common and edge cases"}
+  - {label: Plan, text: "no resources created"}
+  - {label: Assertions, text: "hub route tables would be replaced", highlight: true}
+  - {label: Pull request, text: "pass or fail"}

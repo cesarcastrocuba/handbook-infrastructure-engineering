@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="Upstream fixes"]; b [class="focal", label="Base images\nrebuilt weekly"]; d [label="Derived images\nrebuilt on change"]; t [label="Tests and\nstaged rollout"]; p [label="Production\nredeployed"]; m [label="Age of running\nimages measured"]; u -> b; b -> d; d -> t; t -> p; p -> m;
-}

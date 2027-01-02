@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; m [label="Data models:\nYANG, vendor\nand OpenConfig"]; p [class="focal", label="Protocols:\nNETCONF, RESTCONF,\ngNMI"]; d [label="Devices"]; c [label="Configuration\nfrom automation"]; t [label="Streaming telemetry\nto collectors"]; m -> p; c -> p; p -> d; d -> t;
+digraph G {
+ rankdir=TB; newrank=true;
+ m [class="titled", label="Data models\nstandard, vendor, OpenConfig"];
+ c [class="titled", label="Configuration\nfrom automation"];
+ p [class="focal titled", label="Protocols\ncandidate, validate, commit;\nsubscriptions to paths"];
+ d [label="Devices"];
+ t [class="titled", label="Streamed telemetry\ncounters, drops, sessions\nto collectors"];
+ m -> p; c -> p; p -> d; d -> t;
+ {rank=same; m; c}
 }

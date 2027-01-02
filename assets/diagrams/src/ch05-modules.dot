@@ -1,3 +1,8 @@
-digraph G { rankdir=LR;
- rankdir=TB; p [label="Providers:\nclouds, DNS,\nnetwork devices"]; r [label="Resources"]; m [class="focal", label="Module:\ninputs, resources,\noutputs"]; s [label="Stack for one\nsolution and\nenvironment"]; v [label="Versioned\nmodule library"]; p -> r; r -> m; m -> v; v -> s;
+digraph G {
+ rankdir=TB;
+ p [class="titled", label="Providers\nclouds, DNS, devices;\nversions pinned"];
+ m [class="focal titled", label="Module\ninputs, resources, outputs;\nversions, release notes"];
+ v [class="titled", label="Module library\nabout 600 modules;\n70 used by over 5 teams"];
+ s [class="titled", label="Stack\none solution and\nenvironment"];
+ p -> m; m -> v; v -> s;
 }

@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; g [class="focal", label="Good\ninfrastructure\ncode"]; e [label="Explicit over\nclever"]; s [label="Small changes,\nsmall stacks"]; t [label="Tested before\napply"]; r [label="Reproducible:\npinned versions"]; d [label="Disposable:\nrebuildable"]; g -> e; g -> s; g -> t; g -> r; g -> d;
+digraph G {
+ rankdir=LR;
+ g [class="focal titled", label="Code guide\ntwo pages, year 1; a reviewer\nunderstands the plan without\nrunning the code"];
+ e [class="titled", label="Explicit over clever\nfew levels of nesting"];
+ s [class="titled", label="Small changes\none concern per pull request"];
+ r [class="titled", label="Reproducible\npinned versions, lock files"];
+ d [class="titled", label="Disposable\nrebuild tests"];
+ x [class="titled", label="Secure by default\npolicies, secret scanning"];
+ g -> e; g -> s; g -> r; g -> d; g -> x;
 }

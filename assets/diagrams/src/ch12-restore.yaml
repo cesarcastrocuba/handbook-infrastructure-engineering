@@ -1,0 +1,9 @@
+type: steps
+title: Restore order
+alt: Build the cluster and networks from code, install platform add-ons such as storage drivers and secret operators, restore secrets and identities, then volumes and databases, then workloads, then checks and traffic; the retailer put volumes and databases after secrets and storage drivers after a drill.
+items:
+  - {label: Cluster from code, text: "networks, quotas"}
+  - {label: Add-ons, text: "storage drivers first"}
+  - {label: Secrets and identities, text: "keys in the target region"}
+  - {label: Volumes and databases, text: "point-in-time where needed", highlight: true}
+  - {label: Workloads and checks, text: "then traffic"}

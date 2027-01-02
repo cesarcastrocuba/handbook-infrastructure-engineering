@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; c [label="Roles and\nplaybooks in Git"]; i [label="Inventory\nfrom provider APIs"]; t [class="focal", label="Configuration\ntool run"]; s [label="Servers"]; r [label="Reports:\nchanged, failed,\nunchanged"]; c -> t; i -> t; t -> s; s -> r;
-}

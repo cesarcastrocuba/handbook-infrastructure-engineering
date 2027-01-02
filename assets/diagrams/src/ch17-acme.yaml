@@ -1,0 +1,8 @@
+type: cycle
+title: A certificate that renews itself
+alt: An ACME client or cluster operator orders a certificate, proves control of the name with an HTTP or DNS challenge, installs it and reloads the service, then probes watch expiry with alerts at 30, 14 and 7 days and renewal starts again well before expiry.
+items:
+  - {label: Order, text: "ACME client or operator"}
+  - {label: Challenge, text: "HTTP or DNS"}
+  - {label: Install and reload, text: "secrets, proxies, services", highlight: true}
+  - {label: Probe expiry, text: "alerts at 30, 14, 7 days"}

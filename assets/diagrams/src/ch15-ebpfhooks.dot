@@ -1,3 +1,12 @@
-digraph G { rankdir=LR;
- rankdir=TB; x [label="XDP: at the\nnetwork driver"]; t [class="focal", label="Traffic control:\ningress and egress"]; s [label="Socket hooks:\nconnect, send"]; m [label="Maps shared with\nuser space"]; x -> t; t -> s; x -> m; t -> m; s -> m;
+digraph G {
+ rankdir=TB; newrank=true;
+ n [label="Network card"];
+ x [class="titled", label="XDP\nat the driver:\nearly drops, balancing"];
+ t [class="focal titled", label="Traffic control\ningress and egress:\npolicy, redirect"];
+ s [class="titled", label="Socket hooks\nconnect and send:\nservice lookups"];
+ a [label="Application"];
+ m [class="titled", label="Maps\ntables, counters, policies;\nflow records to user space"];
+ n -> x; x -> t; t -> s; s -> a;
+ x -> m [style=dashed, dir=none]; t -> m [style=dashed, dir=none]; s -> m [style=dashed, dir=none];
+ {rank=same; t; m}
 }

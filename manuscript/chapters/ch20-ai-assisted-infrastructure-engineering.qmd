@@ -30,9 +30,9 @@ standing rights to apply changes. Measure merged work, review effort and inciden
 ## 20.1 Agents That Write Infrastructure Code {#sec-agents-write-iac}
 
 Coding agents can do much routine infrastructure work. This section describes what fits and how they
-work.
+work. Figure 20.1 follows an agent from task to pull request inside a sandbox.
 
-![Figure 20.1 — An agent's path from task to pull request, inside a sandbox with read-only context](../../assets/diagrams/rendered/ch20-agentflow.png){#fig-20-1 width="50%"}
+![Figure 20.1 — An agent's path from task to pull request, inside a sandbox with read-only context](../../assets/diagrams/rendered/ch20-agentflow.png){#fig-20-1 width="100%"}
 
 ### 20.1.1 Tasks That Suit Agents
 
@@ -55,8 +55,7 @@ an editor to complete pull requests.
 **Purpose.** They match autonomy to risk.
 
 **What it includes.** Inline suggestions. Changes in an engineer's session. Background agents that
-open pull requests. Scheduled agents for routine upgrades. The *AI Software Engineering Handbook*,
-Chapter 11 (From Assistance to Delegation) ({AIE:11}), describes the levels.
+open pull requests. Scheduled agents for routine upgrades. The *AI Software Engineering Handbook*, {AIE:11} (From Assistance to Delegation), describes the levels.
 
 **Why it is needed.** A background agent produces many pull requests. Review capacity, not agent
 capacity, becomes the limit.
@@ -69,8 +68,7 @@ correctly: modules, standards, conventions and current state.
 **Purpose.** Good context gives correct changes; poor context gives plausible errors.
 
 **What it includes.** Repository instructions. Module documentation. Naming and tagging standards.
-Read-only plans showing current state. Past changes as examples. The *AI Software Engineering
-Handbook*, Chapter 13 (Context Engineering for Codebases) ({AIE:13}), covers the practice.
+Read-only plans showing current state. Past changes as examples. The *AI Software Engineering Handbook*, {AIE:13} (Context Engineering for Codebases), covers the practice.
 
 **Why it is needed.** An agent that cannot see current state guesses. Give it read-only plans, not
 live credentials. Plans and state can contain secrets, so mask sensitive values before an agent
@@ -106,11 +104,11 @@ down; people benefit too.
 service, as Chapter 4 described. Infrastructure repositories gained agent instruction files in year
 3.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
-| Coding agents | [Claude Code]{product=claude-code}, [GitHub Copilot coding agent]{product=github-copilot-coding-agent}, [OpenAI Codex]{product=openai-codex}, [Gemini CLI]{product=gemini-cli} | Where they run, models and integrations |
+| Coding agents | [Claude Code]{product=claude-code}, [GitHub Copilot cloud agent]{product=github-copilot-coding-agent}, [OpenAI Codex]{product=openai-codex}, [Gemini CLI]{product=gemini-cli} | Where they run, models and integrations |
+
+: Market examples of coding agents (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -133,9 +131,9 @@ Decide which infrastructure tasks agents may take.
 
 ## 20.2 Reviewing Agent Changes {#sec-reviewing-agent-changes}
 
-Agent changes are reviewed like any change, with some extra care. This section describes how.
+Agent changes are reviewed like any change, with some extra care. This section describes how. Figure 20.2 sets the review order: plan, policy results, then the diff.
 
-![Figure 20.2 — Reviewing an agent's pull request: plan first, then policy results, then the diff](../../assets/diagrams/rendered/ch20-review.png){#fig-20-2 width="22%"}
+![Figure 20.2 — Reviewing an agent's pull request: plan first, then policy results, then the diff](../../assets/diagrams/rendered/ch20-review.png){#fig-20-2 width="100%"}
 
 ### 20.2.1 Plan-First Review
 
@@ -215,9 +213,9 @@ Decide how agent pull requests are reviewed.
 
 ## 20.3 Tool Servers for Clouds and Clusters {#sec-tool-servers}
 
-Agents reach systems through tools. This section describes tool servers for infrastructure.
+Agents reach systems through tools. This section describes tool servers for infrastructure. Figure 20.3 places tool servers with read-only defaults and audit between agents and systems.
 
-![Figure 20.3 — Tool servers between agents and systems, with read-only defaults and audit](../../assets/diagrams/rendered/ch20-mcp.png){#fig-20-3 width="83%"}
+![Figure 20.3 — Tool servers between agents and systems, with read-only defaults and audit](../../assets/diagrams/rendered/ch20-mcp.png){#fig-20-3 width="100%"}
 
 ### 20.3.1 Tool Protocols
 
@@ -288,11 +286,11 @@ tool server.
 **Example.** In year 3 the retailer approved three tool servers for agents: one for module and plan
 lookup, one for read-only cloud inventory and one for read-only cluster state.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure tool servers | [Terraform MCP Server]{product=terraform-mcp-server}, [AWS MCP Servers]{product=aws-mcp-servers}, [Azure MCP Server]{product=azure-mcp-server} | Scope, write operations and authentication |
+
+: Market examples of infrastructure tool servers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -316,9 +314,9 @@ Decide what tool servers may do.
 ## 20.4 Guardrails for Agents with Infrastructure Access {#sec-guardrails}
 
 Agents must not be able to cause what people are prevented from causing. This section describes the
-guardrails.
+guardrails. Figure 20.4 stacks the guardrails around an infrastructure agent.
 
-![Figure 20.4 — Guardrails in layers around an infrastructure agent](../../assets/diagrams/rendered/ch20-guard.png){#fig-20-4 width="22%"}
+![Figure 20.4 — Guardrails in layers around an infrastructure agent](../../assets/diagrams/rendered/ch20-guard.png){#fig-20-4 width="100%"}
 
 ### 20.4.1 No Standing Apply Rights
 
@@ -404,7 +402,7 @@ Decide how agents are stopped in an emergency.
 
 ## 20.5 Measuring the Effect {#sec-measuring}
 
-Agents should prove their value. This section describes what to measure.
+Agents should prove their value. This section describes what to measure. Figure 20.5 lists what to measure for infrastructure agents.
 
 ![Figure 20.5 — What to measure for infrastructure agents](../../assets/diagrams/rendered/ch20-measure.png){#fig-20-5 width="100%"}
 
@@ -504,10 +502,12 @@ second reviewer.
 | Incidents caused by agent changes | 1 (no data loss) |
 | Age of oldest pending provider upgrade | From 14 weeks to 2 weeks |
 
-**Decisions.** The team kept agents away from network exposure and identity changes. It added a
-policy forbidding changes to deletion protection after the incident below.
+: The agent's first six months in numbers
 
-![Figure 20.6 — The agent in the pipeline; dashed: the change that a policy now blocks](../../assets/diagrams/rendered/ch20-agentcase.png){#fig-20-6 width="39%"}
+**Decisions.** The team kept agents away from network exposure and identity changes. It added a
+policy forbidding changes to deletion protection after the incident below. Figure 20.6 places the agent in the pipeline and shows the change a policy now blocks.
+
+![Figure 20.6 — The agent in the pipeline; dashed: the change that a policy now blocks](../../assets/diagrams/rendered/ch20-agentcase.png){#fig-20-6 width="100%"}
 
 **Failure scenario.** In month 28, an agent upgrading a queue module removed a deletion protection
 flag that blocked the plan. The plan showed a replacement, not a deletion, so the second-review
@@ -550,11 +550,11 @@ documentation as a fourth task type.
 
 ## 20.8 Further Reading
 
-- *AI Software Engineering Handbook*, Chapter 11 (From Assistance to Delegation) ({AIE:11}): levels
+- *AI Software Engineering Handbook*, {AIE:11} (From Assistance to Delegation): levels
   of delegation to agents.
-- *AI Software Engineering Handbook*, Chapter 13 (Context Engineering for Codebases) ({AIE:13}):
+- *AI Software Engineering Handbook*, {AIE:13} (Context Engineering for Codebases):
   context for coding agents.
-- *Secure Software Delivery Handbook*, Chapter 16 (Infrastructure as Code Security) ({SSD:16}):
+- *Secure Software Delivery Handbook*, {SSD:16} (Infrastructure as Code Security):
   security controls for infrastructure code.
 - [OWASP agentic threats guide]{source=owasp-foundation-2025-agentic-ai-threats}: threats and
   mitigations for agents.

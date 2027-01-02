@@ -29,9 +29,9 @@ boundaries decide who builds, who runs and who repairs.
 ## 1.1 The Craft of Infrastructure Engineering {#sec-craft}
 
 Infrastructure engineering sits between architecture and operations. This section describes what the
-craft includes and what distinguishes it from both.
+craft includes and what distinguishes it from both. Figure 1.1 places engineering between the design above and the running services below.
 
-![Figure 1.1 — Infrastructure engineering between design above and running services below](../../assets/diagrams/rendered/ch01-craft.png){#fig-1-1 width="25%"}
+![Figure 1.1 — Infrastructure engineering between design above and running services below](../../assets/diagrams/rendered/ch01-craft.png){#fig-1-1 width="100%"}
 
 ### 1.1.1 Infrastructure Engineering
 
@@ -87,8 +87,7 @@ of the estate and adds no lasting value.
 **What it includes.** Manual account creation, certificate renewal and patching. Restarts that
 follow the same steps each time. Requests copied between tickets and consoles. A budget for toil,
 such as half of each engineer's time at most. Automation work planned from the largest sources of
-toil. The *Solutions Architecture Handbook*, Chapter 14 (Observability, Reliability and SRE)
-({SA:14}), places toil in site reliability engineering.
+toil. The *Solutions Architecture Handbook*, {SA:14} (Observability, Reliability and SRE), places toil in site reliability engineering.
 
 **Why it is needed.** Toil hides inside busy weeks. Teams that measure it for two weeks usually find
 a few tasks that consume most of it.
@@ -129,9 +128,9 @@ Decide how much of engineers' time may go to toil.
 ## 1.2 The Lifecycle of Infrastructure {#sec-lifecycle}
 
 Every resource is requested, built, changed and retired. This section describes the stages and what
-engineering does at each.
+engineering does at each. Figure 1.2 follows a resource through its lifecycle stages and the record that goes with it.
 
-![Figure 1.2 — Stages in the lifecycle of an infrastructure resource, with the record that follows it](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-2 width="32%"}
+![Figure 1.2 — Stages in the lifecycle of an infrastructure resource, with the record that follows it](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-2 width="100%"}
 
 ### 1.2.1 Request and Intake
 
@@ -224,9 +223,9 @@ Decide how resources created by hand are brought under control.
 ## 1.3 Toolbox and Workstation {#sec-toolbox}
 
 Engineers need a consistent set of tools and a safe place to use them. This section describes the
-toolbox and the workstation.
+toolbox and the workstation. Figure 1.3 shows the managed workstation reaching the estate only through controlled paths.
 
-![Figure 1.3 — The engineer's toolbox: a managed workstation reaching the estate only through controlled paths](../../assets/diagrams/rendered/ch01-toolbox.png){#fig-1-3 width="68%"}
+![Figure 1.3 — The engineer's toolbox: a managed workstation reaching the estate only through controlled paths](../../assets/diagrams/rendered/ch01-toolbox.png){#fig-1-3 width="100%"}
 
 ### 1.3.1 The Standard Toolbox
 
@@ -298,14 +297,14 @@ repository keeps them and shows which deserve to become real tools.
 **Example.** In year 2, the retailer gave every infrastructure repository a development container.
 Setup time for a new engineer fell from about eight days to one day.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Infrastructure code tools | [OpenTofu]{product=opentofu}, [Pulumi]{product=pulumi}, [Terraform]{product=terraform} | Licence, languages and state handling |
 | Configuration management | [Ansible]{product=ansible}, [Chef]{product=chef}, [Puppet]{product=puppet}, [Salt]{product=salt} | Agent or agentless model and language |
 | Development containers | [Coder]{product=coder}, [Dev Containers]{product=dev-containers}, [GitHub Codespaces]{product=github-codespaces} | Local or hosted, editor support |
 | Kubernetes clients and tools | [k9s]{product=k9s}, [kubectl]{product=kubectl}, [Lens]{product=lens} | Interface, licence and plugins |
+
+: Market examples of infrastructure engineering tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -329,9 +328,9 @@ Decide where engineers run their tools.
 ## 1.4 Working as Code {#sec-working-as-code}
 
 Code is the main working material of infrastructure engineers. This section describes the practices
-that make code safe to change.
+that make code safe to change. Figure 1.4 follows a change from a branch to the running estate and back.
 
-![Figure 1.4 — The working-as-code loop: from a change in a branch to the running estate and back](../../assets/diagrams/rendered/ch01-code.png){#fig-1-4 width="30%"}
+![Figure 1.4 — The working-as-code loop: from a change in a branch to the running estate and back](../../assets/diagrams/rendered/ch01-code.png){#fig-1-4 width="100%"}
 
 ### 1.4.1 Infrastructure as Code
 
@@ -426,9 +425,9 @@ Decide how production changes are applied.
 ## 1.5 Teams and Responsibilities {#sec-teams}
 
 Infrastructure engineering is shared among several teams. This section describes common team types
-and how they divide the work.
+and how they divide the work. Figure 1.5 shows the infrastructure teams and the delivery teams they serve.
 
-![Figure 1.5 — Infrastructure teams serving delivery teams](../../assets/diagrams/rendered/ch01-teams.png){#fig-1-5 width="98%"}
+![Figure 1.5 — Infrastructure teams serving delivery teams](../../assets/diagrams/rendered/ch01-teams.png){#fig-1-5 width="100%"}
 
 ### 1.5.1 Team Types
 
@@ -469,7 +468,7 @@ teams that build applications.
 repositories for requests. Documentation written for users. Feedback surveys. An interaction mode
 agreed per team pair: collaboration while a product is new, then self-service through the platform,
 and facilitation when an enabling team spreads skills, as [Skelton and
-Pais]{source=skelton-2019-team-topologies} describe.
+Pais]{source=skelton-2025-team-topologies-organizing} describe.
 
 **Why it is needed.** Infrastructure teams that only answer tickets become bottlenecks. Self-service
 with good defaults lets delivery teams move without waiting.
@@ -544,9 +543,11 @@ service levels. Engineers measured toil for two weeks before choosing automation
 | Observability and tooling | 6 | Pipelines, monitoring, diagnostics | Certificate renewals |
 | Server operations | 6 | Data centre servers until exit | Patching and restores |
 
+: The retailer's infrastructure teams in year 1
+
 **Decisions.** Production changes went only through pipelines from year 2. Every repository received
 a development container. Toil was capped at half of each engineer's time. The first automation
-targets were account vending, certificate renewal and image rebuilds.
+targets were account vending, certificate renewal and image rebuilds. Figure 1.6 shows the retailer's teams in year 1 and their first three automation targets.
 
 ![Figure 1.6 — The retailer's infrastructure teams in year 1, with the first three automation targets](../../assets/diagrams/rendered/ch01-org.png){#fig-1-6 width="100%"}
 
@@ -594,9 +595,9 @@ resources came from code.
 
 ## 1.8 Further Reading
 
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   infrastructure in the solution architect's view.
-- *Secure Software Delivery Handbook*, Chapter 16 (Infrastructure as Code Security) ({SSD:16}):
+- *Secure Software Delivery Handbook*, {SSD:16} (Infrastructure as Code Security):
   securing infrastructure code and its pipelines.
 - [Kief Morris]{source=morris-infrastructure-as-code}, *Infrastructure as Code*: principles and
   patterns for infrastructure code.

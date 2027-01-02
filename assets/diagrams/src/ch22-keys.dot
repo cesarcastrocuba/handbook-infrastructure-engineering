@@ -1,3 +1,14 @@
-digraph G { rankdir=LR;
- rankdir=TB; i [label="Inventory with\nlast-used data"]; c [label="Classify by\nholder"]; e [label="Engineers:\nsingle sign-on"]; p [label="Pipelines:\nfederated tokens"]; w [label="Workloads:\nworkload identity"]; t [label="Third-party tools:\nsecrets manager"]; o [label="Tag owner;\nunused over a quarter"]; d [class="focal", label="Disable, wait\ntwo weeks"]; x [label="Delete"]; i -> c; c -> e; c -> p; c -> w; c -> t; e -> o; p -> o; w -> o; t -> o; o -> d; d -> x;
+digraph G {
+ rankdir=TB; newrank=true;
+ i [class="titled", label="Inventory\n380 long-lived keys,\n112 unused for 90 days"];
+ e [class="titled", label="Engineers\n141: single\nsign-on"];
+ p [class="titled", label="Pipelines\n118: federated\njob tokens"];
+ w [class="titled", label="Workloads\n79: workload\nidentity"];
+ t [class="titled", label="Third-party\ntools: 42"];
+ d [class="focal titled", label="Replaced keys\ndisabled, two weeks,\nthen deleted"];
+ m [class="titled", label="5 workload\nkeys await\nserver migration"];
+ s [class="titled", label="36 kept\nsecrets manager, 90-day\nrotation; 6 removed"];
+ i -> e; i -> p; i -> w; i -> t;
+ e -> d; p -> d; w -> d [label="74"]; w -> m; t -> s;
+ {rank=same; e; p; w; t} {rank=same; d; m; s}
 }

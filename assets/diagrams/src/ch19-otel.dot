@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; g [label="Collector\nconfiguration in Git"]; a [label="Agent collectors\non every node"]; w [class="focal", label="Gateway collectors\nper region"]; p [label="Processing: filter,\nenrich, sample"]; b [label="Storage backends"]; g -> a; g -> w; a -> w; w -> p; p -> b;
+digraph G {
+ rankdir=TB; newrank=true;
+ g [class="titled", label="Collector configuration\nin the fleet repository:\nbase plus overlays"];
+ a [class="titled", label="Agent collectors\non every node"];
+ w [class="focal titled", label="Gateway collectors\nper region: filter,\nsample, enrich, redact"];
+ b [label="Storage backends"];
+ m [class="titled", label="Collector health\ndropped data, queues;\nalert on silence"];
+ g -> a; g -> w; a -> w; w -> b; w -> m [style=dashed];
+ {rank=same; b; m}
 }

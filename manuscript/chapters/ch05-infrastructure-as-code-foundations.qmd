@@ -29,9 +29,9 @@ and boring.
 
 ## 5.1 Declarative and Imperative {#sec-declarative-imperative}
 
-Infrastructure code comes in two styles. This section explains each and where it fits.
+Infrastructure code comes in two styles. This section explains each and where it fits. Figure 5.1 contrasts describing the end state with listing the steps.
 
-![Figure 5.1 — Declarative and imperative styles: describing the end state versus listing the steps](../../assets/diagrams/rendered/ch05-styles.png){#fig-5-1 width="43%"}
+![Figure 5.1 — Declarative and imperative styles: describing the end state versus listing the steps](../../assets/diagrams/rendered/ch05-styles.png){#fig-5-1 width="100%"}
 
 ### 5.1.1 Declarative Code
 
@@ -122,9 +122,9 @@ Decide which style each kind of work uses.
 ## 5.2 State and Drift {#sec-state-drift}
 
 Declarative tools must know what they manage. This section describes state, how to protect it and
-how to find drift.
+how to find drift. Figure 5.2 compares code, state and reality, and marks drift as any difference.
 
-![Figure 5.2 — Three views of a resource: code, state and reality; drift is any difference between them](../../assets/diagrams/rendered/ch05-state.png){#fig-5-2 width="69%"}
+![Figure 5.2 — Three views of a resource: code, state and reality; drift is any difference between them](../../assets/diagrams/rendered/ch05-state.png){#fig-5-2 width="100%"}
 
 ### 5.2.1 State
 
@@ -214,9 +214,9 @@ Decide where infrastructure state lives.
 ## 5.3 Tools and Languages {#sec-tools}
 
 Many tools can describe infrastructure. This section compares them on what matters for an
-enterprise.
+enterprise. Figure 5.3 places the tools by provider scope and by kind of language.
 
-![Figure 5.3 — Infrastructure code tools by scope: one provider or many, configuration language or programming language](../../assets/diagrams/rendered/ch05-tools.png){#fig-5-3 width="97%"}
+![Figure 5.3 — Infrastructure code tools by scope: one provider or many, configuration language or programming language](../../assets/diagrams/rendered/ch05-tools.png){#fig-5-3 width="100%"}
 
 ### 5.3.1 Multi-Provider Tools
 
@@ -291,13 +291,13 @@ with documented exceptions keeps the estate coherent.
 **Example.** The retailer chose one multi-provider declarative tool as its default in year 1.
 Provider-native templates remained for two older accounts until they were rebuilt.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Multi-provider tools | [OpenTofu]{product=opentofu}, [Pulumi]{product=pulumi}, [Terraform]{product=terraform} | Language, licence and state handling |
 | Provider-native tools | [AWS CloudFormation]{product=aws-cloudformation}, [AWS CDK]{product=aws-cdk}, [Azure Bicep]{product=azure-bicep} | Provider covered, language and features |
 | Kubernetes-based control planes | [Crossplane]{product=crossplane} | Provider coverage and composition model |
+
+: Market examples of infrastructure code tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -320,9 +320,9 @@ Decide the default infrastructure code tool.
 ## 5.4 Providers and Modules {#sec-providers-modules}
 
 Tools reach platforms through providers and reuse patterns through modules. This section describes
-both.
+both. Figure 5.4 packages resources in modules and composes modules into stacks.
 
-![Figure 5.4 — Modules package resources behind an interface; stacks compose modules for one environment](../../assets/diagrams/rendered/ch05-modules.png){#fig-5-4 width="23%"}
+![Figure 5.4 — Modules package resources behind an interface; stacks compose modules for one environment](../../assets/diagrams/rendered/ch05-modules.png){#fig-5-4 width="100%"}
 
 ### 5.4.1 Providers
 
@@ -413,9 +413,9 @@ Decide how to divide infrastructure code into stacks.
 ## 5.5 Principles of Good Infrastructure Code {#sec-principles}
 
 Infrastructure code lasts years and is read under pressure. This section sets out principles that
-keep it safe.
+keep it safe. Figure 5.5 pairs each principle of good code with the practice that carries it.
 
-![Figure 5.5 — Principles of good infrastructure code and what each protects](../../assets/diagrams/rendered/ch05-principles.png){#fig-5-5 width="100%"}
+![Figure 5.5 — Principles of good infrastructure code and the practice that carries each](../../assets/diagrams/rendered/ch05-principles.png){#fig-5-5 width="100%"}
 
 ### 5.5.1 Explicit over Clever
 
@@ -517,11 +517,13 @@ was cleaned before merging, and a plan with no changes was the acceptance test.
 | Non-production | 14 | About 2,600 | Rebuild from modules | 8 |
 | Sandbox and legacy | 2 | About 300 | Delete or document | 2 |
 
+: Batches of the retailer's move from click operations to code
+
 **Decisions.** After each batch, console write access was removed for that account. Nightly plans
 reported drift to owners. Emergency console changes required a follow-up pull request within two
-working days.
+working days. Figure 5.6 follows the import batches by account and the failure in the first batch.
 
-![Figure 5.6 — The import programme: batches by account, with console access removed after each. Dashed: the failure found in the first batch](../../assets/diagrams/rendered/ch05-import.png){#fig-5-6 width="46%"}
+![Figure 5.6 — The import programme: batches by account, with console access removed after each. Dashed: the failure found in the first batch](../../assets/diagrams/rendered/ch05-import.png){#fig-5-6 width="100%"}
 
 **Failure scenario.** In the first batch an engineer cleaned generated code by removing properties
 that matched provider defaults. One property was a DNS record's time to live, whose provider default
@@ -565,9 +567,9 @@ a week.
 
 ## 5.8 Further Reading
 
-- *Secure Software Delivery Handbook*, Chapter 16 (Infrastructure as Code Security) ({SSD:16}):
+- *Secure Software Delivery Handbook*, {SSD:16} (Infrastructure as Code Security):
   risks and controls for infrastructure code.
-- *Solutions Architecture Handbook*, Chapter 12 (Infrastructure and Cloud Architecture) ({SA:12}):
+- *Solutions Architecture Handbook*, {SA:12} (Infrastructure and Cloud Architecture):
   where infrastructure code fits in solution design.
 - [Kief Morris]{source=morris-infrastructure-as-code}, *Infrastructure as Code*: stacks, modules and
   patterns.

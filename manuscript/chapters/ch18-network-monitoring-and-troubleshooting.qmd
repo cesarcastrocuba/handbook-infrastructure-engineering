@@ -29,9 +29,9 @@ tools and capture services replace access to wires.
 ## 18.1 Monitoring Networks {#sec-monitoring-networks}
 
 Networks must be watched from inside and from the user's side. This section describes what to
-measure.
+measure. Figure 18.1 pairs the four monitoring sources with the questions they answer.
 
-![Figure 18.1 — Four sources of network monitoring data and the questions each answers](../../assets/diagrams/rendered/ch18-netmon.png){#fig-18-1 width="52%"}
+![Figure 18.1 — Four sources of network monitoring data and the questions each answers](../../assets/diagrams/rendered/ch18-netmon.png){#fig-18-1 width="100%"}
 
 ### 18.1.1 Device and Link Metrics
 
@@ -121,9 +121,9 @@ Decide how sites are monitored.
 
 ## 18.2 Flow Logs and Packet Capture {#sec-flows-capture}
 
-Flows summarize traffic; packets show it in full. This section describes both.
+Flows summarize traffic; packets show it in full. This section describes both. Figure 18.2 starts with flow records and moves to packet capture where needed.
 
-![Figure 18.2 — From summaries to detail: flow records first, packet capture where needed](../../assets/diagrams/rendered/ch18-flows.png){#fig-18-2 width="28%"}
+![Figure 18.2 — From summaries to detail: flow records first, packet capture where needed](../../assets/diagrams/rendered/ch18-flows.png){#fig-18-2 width="100%"}
 
 ### 18.2.1 Flow Records
 
@@ -211,9 +211,9 @@ Decide how long flow records are kept.
 ## 18.3 A Method for Finding the Fault {#sec-method}
 
 Without a method, troubleshooting becomes guessing. This section describes a method that works for
-networks.
+networks. Figure 18.3 sets out the troubleshooting method step by step.
 
-![Figure 18.3 — A troubleshooting method: define, scope, layer by layer, test, fix and record](../../assets/diagrams/rendered/ch18-method.png){#fig-18-3 width="26%"}
+![Figure 18.3 — A troubleshooting method: define, scope, layer by layer, test, fix and record](../../assets/diagrams/rendered/ch18-method.png){#fig-18-3 width="100%"}
 
 ### 18.3.1 Defining the Symptom
 
@@ -300,9 +300,9 @@ Decide when to restore service before finding the cause.
 
 ## 18.4 Tools of the Trade {#sec-network-tools}
 
-A few tools answer most network questions. This section describes them and what each shows.
+A few tools answer most network questions. This section describes them and what each shows. Figure 18.4 places each common tool at the layer it examines.
 
-![Figure 18.4 — Common tools and the layer each examines](../../assets/diagrams/rendered/ch18-tools.png){#fig-18-4 width="27%"}
+![Figure 18.4 — Common tools and the layer each examines](../../assets/diagrams/rendered/ch18-tools.png){#fig-18-4 width="100%"}
 
 ### 18.4.1 Reachability and Path Tools
 
@@ -369,13 +369,13 @@ from the source of truth.
 **Example.** The retailer's debug image, described in Chapter 15, carried the command-line tools
 named here. Store routers could run captures remotely through the SD-WAN controller.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Packet tools | [tcpdump]{product=tcpdump}, [Wireshark]{product=wireshark} | Interface and analysis depth |
 | Path and throughput tools | [mtr]{product=mtr}, [iperf3]{product=iperf3} | Measurements and protocols |
 | Network monitoring platforms | [Zabbix]{product=zabbix}, [LibreNMS]{product=librenms}, [Prometheus]{product=prometheus} | Collection model, discovery and scale |
+
+: Market examples of network diagnosis and monitoring tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -398,9 +398,9 @@ Decide how remote sites are diagnosed.
 
 ## 18.5 Troubleshooting in the Cloud {#sec-cloud-troubleshooting}
 
-Cloud networks hide the wires. This section describes how to troubleshoot them.
+Cloud networks hide the wires. This section describes how to troubleshoot them. Figure 18.5 shows the cloud sources used in troubleshooting.
 
-![Figure 18.5 — Cloud troubleshooting sources: effective routes and rules, flow logs, provider analysers and capture](../../assets/diagrams/rendered/ch18-cloudts.png){#fig-18-5 width="70%"}
+![Figure 18.5 — Cloud troubleshooting sources: effective routes and rules, flow logs, provider analysers and capture](../../assets/diagrams/rendered/ch18-cloudts.png){#fig-18-5 width="100%"}
 
 ### 18.5.1 Effective Routes and Rules
 
@@ -502,12 +502,14 @@ one store, weekdays, 12:00 to 12:20. Link metrics at one-minute resolution showe
 | 12:18 | 100 % | Camera system upload | 4 % |
 | 12:24 | 40 % | Normal mix | 0 % |
 
+: Timeline of the payment loss at noon
+
 **Decisions.** A new camera system, installed by the facilities team in month 28, uploaded
 recordings to its cloud service at noon. The store's quality-of-service policy classified payment
 traffic by port. New terminal firmware had moved payments to another port, so payment traffic sat in
-the default class with the upload.
+the default class with the upload. Figure 18.6 shows the noon failure, its two causes and the fixes.
 
-![Figure 18.6 — The noon failure: a scheduled upload and a stale classification; dashed: the fixes](../../assets/diagrams/rendered/ch18-noon.png){#fig-18-6 width="52%"}
+![Figure 18.6 — The noon failure: a scheduled upload and a stale classification; dashed: the fixes](../../assets/diagrams/rendered/ch18-noon.png){#fig-18-6 width="100%"}
 
 **Failure scenario.** The same firmware ran in 60 stores. The camera system was due in 80 more
 stores that quarter. Without the fix, noon payment failures would have spread with every
@@ -548,7 +550,7 @@ loss was added to every store. New store devices now needed a network review bef
 
 ## 18.8 Further Reading
 
-- *Detection and Incident Response Handbook*, Chapter 9 (Cloud and SaaS Detection) ({DIR:9}): cloud
+- *Detection and Incident Response Handbook*, {DIR:9} (Cloud and SaaS Detection): cloud
   telemetry for security.
 - *Cloud and Network Architecture Handbook*, Chapter 17 (Performance, Capacity and Observability):
   what to measure in infrastructure.

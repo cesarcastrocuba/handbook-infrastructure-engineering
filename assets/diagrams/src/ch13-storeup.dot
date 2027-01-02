@@ -1,3 +1,10 @@
-digraph G { rankdir=LR;
- rankdir=TB; w [label="Wave by\ncountry"]; u [class="focal", label="Night upgrade\nwith health checks"]; o [label="Store healthy:\nnext wave"]; f [label="Boot previous\nimage"]; r [label="Rebuild from\nfleet repository"]; w -> u; u -> o; u -> f [style=dashed]; f -> r [style=dashed];
+digraph G {
+ rankdir=TB; newrank=true;
+ w [class="titled", label="Store waves by country\nprevious image kept on each device"];
+ u [class="focal titled", label="Night upgrade\nwith health checks"];
+ o [class="titled", label="228 clusters in ten weeks\nabout 60 engineer-hours\nagainst 400 in year 1"];
+ f [class="titled", label="Wave 2: three stores\ndisks full; fallback image booted,\nsync stopped; rebuilt by 05:10"];
+ x [class="titled", label="Fix\ndisk space check and image\nclean-up before upgrades"];
+ w -> u; u -> o; u -> f [style=dashed]; f -> x [style=dashed];
+ {rank=same; o; f}
 }

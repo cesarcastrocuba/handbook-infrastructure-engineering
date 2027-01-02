@@ -1,3 +1,11 @@
-digraph G { rankdir=LR;
- rankdir=TB; r [label="New provider or\nmodule release"]; u [class="focal", label="Automated update\nrequest"]; t [label="Plans and tests\nin pipelines"]; m [label="Merge by\nring"]; d [label="Deprecation\nwarnings tracked"]; r -> u; u -> t; t -> m; d -> u;
+digraph G {
+ rankdir=TB; newrank=true;
+ r [class="titled", label="New release\nprovider or module"];
+ w [class="titled", label="Deprecation warnings\nfrom plans, by owner\nand due date"];
+ u [class="focal titled", label="Automated update request\nweekly for every dependency"];
+ t [class="titled", label="Plans and tests\non each request"];
+ n [class="titled", label="Non-production\nstacks first"];
+ p [class="titled", label="Production\na week later"];
+ r -> u; w -> u; u -> t; t -> n; n -> p;
+ {rank=same; r; w}
 }

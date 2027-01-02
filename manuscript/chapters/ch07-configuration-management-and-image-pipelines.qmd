@@ -30,9 +30,9 @@ removes drift by design.
 ## 7.1 Configuration Management {#sec-configuration-management}
 
 Configuration management tools keep servers in a declared state. This section describes how they
-work and where they still fit.
+work and where they still fit. Figure 7.1 shows a declared state applied to many servers, with change and failure reports.
 
-![Figure 7.1 — Configuration management: a declared state applied to many servers, with reports of changes and failures](../../assets/diagrams/rendered/ch07-cm.png){#fig-7-1 width="50%"}
+![Figure 7.1 — Configuration management: a declared state applied to many servers, with reports of changes and failures](../../assets/diagrams/rendered/ch07-cm.png){#fig-7-1 width="100%"}
 
 ### 7.1.1 Configuration Management
 
@@ -103,12 +103,12 @@ truth. Use it at build time there, not at run time.
 against about 830 Linux servers in the data centre. Weekly runs failed on about 4 % of servers,
 often unnoticed for weeks.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Configuration management | [Ansible]{product=ansible}, [Chef]{product=chef}, [Puppet]{product=puppet}, [Salt]{product=salt} | Agent model, language and scale |
 | First-boot configuration | [cloud-init]{product=cloud-init} | Platforms and data sources supported |
+
+: Market examples of configuration management and first-boot tools (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -132,9 +132,9 @@ Decide how long-lived servers are kept configured.
 ## 7.2 Golden Images {#sec-golden-images}
 
 A golden image carries configuration into the server before it starts. This section describes golden
-images and how to keep them few and fresh.
+images and how to keep them few and fresh. Figure 7.2 builds one golden image from a base and roles for every platform.
 
-![Figure 7.2 — A golden image built from a base and roles, then used on every platform](../../assets/diagrams/rendered/ch07-golden.png){#fig-7-2 width="63%"}
+![Figure 7.2 — A golden image built from a base and roles, then used on every platform](../../assets/diagrams/rendered/ch07-golden.png){#fig-7-2 width="100%"}
 
 ### 7.2.1 Golden Images
 
@@ -226,9 +226,9 @@ Decide how much goes into a golden image.
 ## 7.3 Image Pipelines {#sec-image-pipelines}
 
 Images need the same pipelines as code. This section describes how images are built, tested and
-published.
+published. Figure 7.3 follows an image through build, test and scan to each platform's catalogue.
 
-![Figure 7.3 — An image pipeline: build from code, test, scan, publish to each platform's catalogue](../../assets/diagrams/rendered/ch07-pipeline.png){#fig-7-3 width="22%"}
+![Figure 7.3 — An image pipeline: build from code, test, scan, publish to each platform's catalogue](../../assets/diagrams/rendered/ch07-pipeline.png){#fig-7-3 width="100%"}
 
 ### 7.3.1 Image Builds from Code
 
@@ -299,12 +299,12 @@ of images grows again.
 colocation hypervisor and the store image repository. Images moved from test to production channels
 after one week without problems.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Machine image builders | [AWS EC2 Image Builder]{product=aws-ec2-image-builder}, [Azure VM Image Builder]{product=azure-vm-image-builder}, [Packer]{product=packer} | Platforms targeted, definition format and licence |
 | Bootable container tooling | [bootc]{product=bootc} | Distributions supported and update model |
+
+: Market examples of machine image builders (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -328,9 +328,9 @@ Decide how image versions reach production.
 ## 7.4 Operating System Images as Code {#sec-os-images-as-code}
 
 Operating system images can be defined and versioned like application code. This section describes
-how.
+how. Figure 7.4 produces several output formats from one definition in Git.
 
-![Figure 7.4 — One operating system definition in Git producing several output formats](../../assets/diagrams/rendered/ch07-osascode.png){#fig-7-4 width="65%"}
+![Figure 7.4 — One operating system definition in Git producing several output formats](../../assets/diagrams/rendered/ch07-osascode.png){#fig-7-4 width="100%"}
 
 ### 7.4.1 Definitions as Code
 
@@ -419,9 +419,9 @@ Decide how operating system images are defined.
 ## 7.5 Immutable Servers {#sec-immutable-servers}
 
 Immutable servers are replaced instead of changed. This section describes how to run them and what
-they need.
+they need. Figure 7.5 replaces old instances with new ones from a new image.
 
-![Figure 7.5 — Changing an immutable server group: new instances from a new image replace the old ones](../../assets/diagrams/rendered/ch07-immutable.png){#fig-7-5 width="24%"}
+![Figure 7.5 — Changing an immutable server group: new instances from a new image replace the old ones](../../assets/diagrams/rendered/ch07-immutable.png){#fig-7-5 width="100%"}
 
 ### 7.5.1 Immutable Servers
 
@@ -525,11 +525,13 @@ image builder.
 | Store edge image | Supplier tool | Bootable container | Weekly |
 | Container bases (6) | Separate pipeline | Same pipeline | Weekly |
 
+: The retailer's image methods in year 1 and year 2
+
 **Decisions.** Images moved through test, candidate and production channels. Boot tests ran on the
 cloud, the colocation hypervisor and a store test node before promotion. Package repositories were
-snapshotted for each build.
+snapshotted for each build. Figure 7.6 shows one pipeline feeding four targets and the data source missing on one.
 
-![Figure 7.6 — The retailer's single image pipeline: one repository, one pipeline, four targets. Dashed: the data source missing on one platform](../../assets/diagrams/rendered/ch07-onepipe.png){#fig-7-6 width="92%"}
+![Figure 7.6 — The retailer's single image pipeline: one repository, one pipeline, four targets. Dashed: the data source missing on one platform](../../assets/diagrams/rendered/ch07-onepipe.png){#fig-7-6 width="100%"}
 
 **Failure scenario.** In month 15 the first colocation virtual machines from the new pipeline
 started without host names or network settings. The first-boot tool had no data source enabled for
@@ -572,9 +574,8 @@ builds went from about 40 minutes of configuration after start to about 4 minute
 
 ## 7.8 Further Reading
 
-- *Secure Software Delivery Handbook*, Chapter 18 (Container and Kubernetes Delivery Security)
-  ({SSD:18}): securing images in delivery.
-- *Security Architecture Handbook*, Chapter 13 (Platform and Workload Security) ({SEC:13}):
+- *Secure Software Delivery Handbook*, {SSD:18} (Container and Kubernetes Delivery Security): securing images in delivery.
+- *Security Architecture Handbook*, {SEC:13} (Platform and Workload Security):
   hardening hosts and workloads.
 - [CIS Benchmarks]{source=cis-benchmarks}: consensus hardening guides for operating systems and
   platforms.

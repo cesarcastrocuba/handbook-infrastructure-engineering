@@ -1,0 +1,9 @@
+type: funnel
+title: Each test stage catches what the one before cannot
+alt: A network change passes data and syntax checks, then model analysis of reachability and policies, then a virtual lab with device images, then pilot sites and waves with health checks that pause and roll back automatically, then verification against intent.
+items:
+  - {label: Data and syntax checks, text: "schemas, unique addresses, rendering"}
+  - {label: Model analysis, text: "reachability, firewall policies, before and after"}
+  - {label: Virtual lab, text: "device images, test traffic"}
+  - {label: Pilot sites and waves, text: "health checks, automatic pause", highlight: true}
+  - {label: Verification, text: "state against intent"}

@@ -8,7 +8,6 @@ This catalog lists the recurring decisions from the Decision & Trade-off callout
 
 **Which decisions expire.** Choices of tools and products are valid for a year or two. Decisions on repository layout, identity models and rollout rings are valid for several years. Write the expiry into the record.
 
-
 ## F.1 Chapter 1: Infrastructure Engineering Foundations
 
 | Decision | Options compared | Section |

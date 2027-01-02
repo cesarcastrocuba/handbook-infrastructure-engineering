@@ -30,9 +30,9 @@ Reading those kernel objects is how cluster networks are diagnosed.
 ## 15.1 Network Namespaces and Virtual Interfaces {#sec-namespaces-interfaces}
 
 Containers get their own network stacks from Linux namespaces. This section describes namespaces and
-the virtual interfaces that connect them.
+the virtual interfaces that connect them. Figure 15.1 connects a pod's namespace to the node through a virtual Ethernet pair.
 
-![Figure 15.1 — A pod's network namespace connected to the node through a virtual Ethernet pair](../../assets/diagrams/rendered/ch15-netns.png){#fig-15-1 width="24%"}
+![Figure 15.1 — A pod's network namespace connected to the node through a virtual Ethernet pair](../../assets/diagrams/rendered/ch15-netns.png){#fig-15-1 width="100%"}
 
 ### 15.1.1 Network Namespaces
 
@@ -123,9 +123,9 @@ Decide how pod traffic crosses nodes.
 ## 15.2 Packet Filtering with nftables {#sec-nftables}
 
 Linux filters packets in the kernel. This section describes netfilter, nftables and connection
-tracking.
+tracking. Figure 15.2 marks the netfilter hooks on a packet's path through the host.
 
-![Figure 15.2 — Netfilter hooks on the path of a packet through a Linux host](../../assets/diagrams/rendered/ch15-nft.png){#fig-15-2 width="24%"}
+![Figure 15.2 — Netfilter hooks on the path of a packet through a Linux host](../../assets/diagrams/rendered/ch15-nft.png){#fig-15-2 width="100%"}
 
 ### 15.2.1 Netfilter
 
@@ -215,9 +215,9 @@ Decide how host firewall rules are managed.
 ## 15.3 eBPF in the Network Path {#sec-ebpf-path}
 
 eBPF runs programs in the kernel at points where packets pass. This section describes where it hooks
-in and what it changes.
+in and what it changes. Figure 15.3 marks the eBPF hook points from the network card to sockets.
 
-![Figure 15.3 — eBPF hook points on the packet path, from the network card to sockets](../../assets/diagrams/rendered/ch15-ebpfhooks.png){#fig-15-3 width="38%"}
+![Figure 15.3 — eBPF hook points on the packet path, from the network card to sockets](../../assets/diagrams/rendered/ch15-ebpfhooks.png){#fig-15-3 width="100%"}
 
 ### 15.3.1 eBPF Programs and Maps
 
@@ -306,9 +306,9 @@ Decide where node packet handling runs.
 ## 15.4 Container Network Interfaces {#sec-cni}
 
 Kubernetes leaves pod networking to plugins. This section describes the container network interface
-and how plugins differ.
+and how plugins differ. Figure 15.4 shows the container runtime calling the CNI plugin when the kubelet asks it, through CRI, to create each pod sandbox.
 
-![Figure 15.4 — The kubelet asks the CNI plugin to wire each new pod into the network](../../assets/diagrams/rendered/ch15-cni.png){#fig-15-4 width="70%"}
+![Figure 15.4 — The runtime, asked by the kubelet to create a pod sandbox, calls the CNI plugin to wire the pod into the network](../../assets/diagrams/rendered/ch15-cni.png){#fig-15-4 width="100%"}
 
 ### 15.4.1 The Container Network Interface
 
@@ -379,11 +379,11 @@ any upgrade.
 The *Cloud and Network Architecture Handbook*, Chapter 10 (Virtual and Data Centre Network Design),
 records why.
 
-**Market examples (as of December 2026).**
-
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Network plugins | [Cilium]{product=cilium}, [Calico]{product=calico}, [Antrea]{product=antrea}, [Flannel]{product=flannel} | Data plane, policy model, encryption and observability |
+
+: Market examples of network plugins (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current
 documentation.
@@ -406,9 +406,9 @@ Decide which network plugin new clusters use.
 ## 15.5 Kubernetes Services and Network Policies {#sec-services-policies}
 
 Services give pods stable addresses; policies control who may talk to whom. This section describes
-how both become kernel rules.
+how both become kernel rules. Figure 15.5 maps a stable service address to ready pod endpoints.
 
-![Figure 15.5 — A Kubernetes service: a stable address that the data plane maps to ready pod endpoints](../../assets/diagrams/rendered/ch15-svc.png){#fig-15-5 width="44%"}
+![Figure 15.5 — A Kubernetes service: a stable address that the data plane maps to ready pod endpoints](../../assets/diagrams/rendered/ch15-svc.png){#fig-15-5 width="100%"}
 
 ### 15.5.1 Services
 
@@ -513,10 +513,12 @@ plugin's migration mode to run both plugins side by side.
 | Flow visibility | None | All pods, with verdicts |
 | Network plugin and kube-proxy components | 2 | 1 |
 
-**Decisions.** The team kept the host firewall in nftables and moved pod traffic to eBPF. It
-migrated the second region first, then the primary region, one node pool per night.
+: The retailer's network plugin change before and after
 
-![Figure 15.6 — The migration path: sandbox, rebuild of non-production, node pools in production](../../assets/diagrams/rendered/ch15-ebpfmig.png){#fig-15-6 width="53%"}
+**Decisions.** The team kept the host firewall in nftables and moved pod traffic to eBPF. It
+migrated the second region first, then the primary region, one node pool per night. Figure 15.6 follows the plugin migration from non-production to production node pools and the monitoring agent failure found on the way.
+
+![Figure 15.6 — The migration path: non-production first, then production one node pool a night, with the failure found on the way](../../assets/diagrams/rendered/ch15-ebpfmig.png){#fig-15-6 width="100%"}
 
 **Failure scenario.** In non-production, a third-party monitoring agent wrote its own iptables rules
 to capture traffic. Under the new plugin those rules intercepted pod traffic, and two services lost
@@ -560,7 +562,7 @@ order platform's default-deny policies.
 
 - *Cloud and Network Architecture Handbook*, Chapter 14 (Service-to-Service Networking): mesh, eBPF
   and policy design.
-- *Security Architecture Handbook*, Chapter 11 (Network Security Architecture) ({SEC:11}):
+- *Security Architecture Handbook*, {SEC:11} (Network Security Architecture):
   segmentation as a control.
 - [CNI specification]{source=cni-specification}: the plugin contract.
 - [ebpf.io]{source=ebpf-io}: an introduction to eBPF.

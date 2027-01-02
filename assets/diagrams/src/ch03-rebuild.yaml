@@ -1,0 +1,8 @@
+type: steps
+title: Patching by rebuilding
+alt: Base images are rebuilt weekly, derived images when their base changes, then tested and rolled out in stages, and workloads must redeploy within 14 days; image age is measured per workload and team, and the work needed about two engineers at the retailer.
+items:
+  - {label: Base images, text: "rebuilt weekly"}
+  - {label: Derived images, text: "rebuilt on change"}
+  - {label: Tests and staged rollout, text: "canary first"}
+  - {label: Redeploy within 14 days, text: "age measured per team", highlight: true}

@@ -1,0 +1,8 @@
+type: steps
+title: Changing an immutable server group
+alt: A new image version starts a rolling update; new instances pass health checks, traffic moves to them and old instances are terminated, with automatic stop and rollback on failure; by year 2 the retailer's cloud servers outside Kubernetes were patched this way.
+items:
+  - {label: New image, text: "the only way to patch"}
+  - {label: Rolling update, text: "batches, pauses, rollback", highlight: true}
+  - {label: Health checks, text: "minimum healthy capacity"}
+  - {label: Old instances removed, text: "state kept outside"}

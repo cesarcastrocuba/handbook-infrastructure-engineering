@@ -1,3 +1,3 @@
-digraph G { rankdir=LR;
- rankdir=TB; k [class="focal", label="Kubelet"]; r [label="Container runtime\n(CRI)"]; c [label="Containers\nin cgroups and\nnamespaces"]; n [label="CNI plugin:\npod network"]; s [label="CSI driver:\nvolumes"]; p [label="Node problem\ndetection"]; k -> r; r -> c; k -> n; k -> s; p -> k;
+digraph G {
+ rankdir=TB; k [class="focal", label="Kubelet"]; r [label="Container runtime\n(CRI)"]; c [label="Containers\nin cgroups and\nnamespaces"]; n [label="CNI plugin:\npod network"]; s [label="CSI driver:\nvolumes"]; p [label="Node problem\ndetection"]; k -> r; r -> c; r -> n; k -> s; p -> k;
 }

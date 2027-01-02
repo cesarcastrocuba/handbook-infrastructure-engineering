@@ -1,0 +1,9 @@
+type: bands
+title: What to measure for infrastructure agents
+alt: Output (pull requests merged, rework, closed unmerged), review effort (minutes and rounds per pull request), safety (failed applies, rollbacks, incidents, policy blocks) and backlog (age of the oldest routine upgrade, drift age), reported monthly by task type.
+across: "Monthly report by task type"
+items:
+  - {label: Output, text: "merged, reworked, closed unmerged"}
+  - {label: Review effort, text: "minutes and rounds per pull request"}
+  - {label: Safety, text: "failed applies, rollbacks, incidents, policy blocks", highlight: true}
+  - {label: Backlog, text: "oldest upgrade, drift age"}

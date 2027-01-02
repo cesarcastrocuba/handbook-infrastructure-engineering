@@ -1,3 +1,0 @@
-digraph G { rankdir=LR;
- rankdir=TB; u [label="Unit file\nin code"]; s [class="focal", label="systemd\nsupervises service"]; p [label="Processes\nand resources"]; j [label="Journal\nand log files"]; a [label="Log agent"]; c [label="Central log\nplatform"]; u -> s; s -> p; p -> j; j -> a; a -> c;
-}
