@@ -1,5 +1,5 @@
 {
-  "commit": "eb7f3695b3b051d15624dbd2061187a42a351811",
+  "commit": "94e0eb14cf58e05268f308eff11aa829a3878409",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -120,7 +120,7 @@
       "name": "AWS Controllers for Kubernetes",
       "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://aws-controllers-k8s.github.io/community/"
+      "url": "https://aws-controllers-k8s.github.io/docs"
     },
     "aws-ec2-image-builder": {
       "category": "machine-image-builders",
@@ -1755,13 +1755,13 @@
       "year": 2022
     },
     "oci-image-spec": {
-      "citation": "Open Container Initiative. *OCI Image Format Specification*, version 1.1. 2024.",
+      "citation": "Open Container Initiative. *OCI Image Format Specification*, version 1.1.1. 2025.",
       "kind": "standard",
       "label": "OCI Image Format",
       "reviewed": "2027-01-02",
       "title": "OCI Image Format Specification",
       "url": "https://github.com/opencontainers/image-spec",
-      "year": 2024
+      "year": 2025
     },
     "openconfig": {
       "citation": "OpenConfig working group. *OpenConfig* (data models and gNMI specification). Consulted December 2026.",

@@ -20,7 +20,7 @@ Books of the companion series are cited in the text by title, chapter and sectio
 - systemd project. *systemd System and Service Manager*, documentation. Consulted December 2026.
 - NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and
   Technology, 2017.
-- Open Container Initiative. *OCI Image Format Specification*, version 1.1. 2024.
+- Open Container Initiative. *OCI Image Format Specification*, version 1.1.1. 2025.
 - Sigstore project (OpenSSF). *Sigstore documentation*. Consulted December 2026.
 - OpenSSF. *Supply-chain Levels for Software Artifacts (SLSA) Specification*, version 1.2. 2025.
 - Alexandru Agache, Marc Brooker, Andreea Florescu, Alexandra Iordache, Anthony Liguori, Rolf
