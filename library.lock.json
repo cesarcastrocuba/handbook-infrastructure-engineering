@@ -1,5 +1,5 @@
 {
-  "commit": "2f8d1eead14753a9f21699ff7d33d578fd51c0d3",
+  "commit": "fa5b44b0ba79c270c56fb0497ffdea3d65b3914e",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-cloudwatch": {
@@ -997,6 +997,7 @@
       "category": "commercial-virtualization-platforms",
       "licence": "proprietary",
       "name": "Microsoft Hyper-V",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://learn.microsoft.com/windows-server/virtualization/hyper-v/"
     },
@@ -1004,6 +1005,7 @@
       "category": "agent-sandbox",
       "licence": "proprietary service",
       "name": "Modal Sandboxes",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://modal.com/docs/guide/sandbox"
     },
@@ -1011,6 +1013,7 @@
       "category": "network-diagnostics",
       "licence": "GPL-2.0",
       "name": "mtr",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/traviscross/mtr"
     },
@@ -1018,13 +1021,15 @@
       "category": "network-automation",
       "licence": "Apache-2.0",
       "name": "NAPALM",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://napalm-automation.net/"
+      "url": "https://github.com/napalm-automation/napalm"
     },
     "nautobot": {
       "category": "network-source-of-truth",
       "licence": "Apache-2.0",
       "name": "Nautobot",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://networktocode.com/nautobot/"
     },
@@ -1032,6 +1037,7 @@
       "category": "open-source-asset-and-infrastructure-records",
       "licence": "Apache-2.0",
       "name": "NetBox",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/netbox-community/netbox"
     },
@@ -1039,6 +1045,7 @@
       "category": "proxies",
       "licence": "BSD-2-Clause",
       "name": "NGINX",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://nginx.org/"
     },
@@ -1046,6 +1053,7 @@
       "category": "network-automation",
       "licence": "Apache-2.0",
       "name": "Nornir",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://nornir.tech/"
     },
@@ -1053,6 +1061,7 @@
       "category": "commercial-virtualization-platforms",
       "licence": "proprietary",
       "name": "Nutanix AHV",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.nutanix.com/products/ahv"
     },
@@ -1060,6 +1069,7 @@
       "category": "accelerator-operators",
       "licence": "Apache-2.0",
       "name": "NVIDIA GPU Operator",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/index.html"
     },
@@ -1067,6 +1077,7 @@
       "category": "cloud-command-lines",
       "licence": "UPL-1.0 or Apache-2.0",
       "name": "OCI CLI",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.oracle.com/iaas/Content/API/Concepts/cliconcepts.htm"
     },
@@ -1074,6 +1085,7 @@
       "category": "provider-landing-zone-services-and-accelerators",
       "licence": "UPL-1.0",
       "name": "OCI Landing Zones",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/oci-landing-zones"
     },
@@ -1084,6 +1096,7 @@
       "category": "kubernetes-admission-policies",
       "licence": "Apache-2.0",
       "name": "OPA Gatekeeper",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://open-policy-agent.github.io/gatekeeper/"
     },
@@ -1091,6 +1104,7 @@
       "category": "kubernetes-fleet",
       "licence": "Apache-2.0",
       "name": "Open Cluster Management",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://open-cluster-management.io/"
     },
@@ -1098,6 +1112,7 @@
       "category": "open-source-policy-engines-for-guardrails",
       "licence": "Apache-2.0",
       "name": "Open Policy Agent",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.openpolicyagent.org/"
     },
@@ -1110,6 +1125,7 @@
       "category": "coding-agents",
       "licence": "Commercial; CLI Apache-2.0",
       "name": "OpenAI Codex",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://openai.com/codex/"
     },
@@ -1125,6 +1141,7 @@
       "category": "kubernetes-storage",
       "licence": "Apache-2.0",
       "name": "OpenEBS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://openebs.io/"
     },
@@ -1132,6 +1149,7 @@
       "category": "virtual-machines-on-kubernetes",
       "licence": "proprietary subscription",
       "name": "Red Hat OpenShift Virtualization",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.redhat.com/en/technologies/cloud-computing/openshift/virtualization"
     },
@@ -1152,9 +1170,13 @@
       "url": "https://opentofu.org/"
     },
     "oracle-kubernetes-engine": {
+      "aliases": [
+        "Oracle Kubernetes Engine"
+      ],
       "category": "managed-kubernetes",
       "licence": "proprietary service",
-      "name": "Oracle Kubernetes Engine",
+      "name": "OCI Kubernetes Engine",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.oracle.com/cloud/cloud-native/kubernetes-engine/"
     },
@@ -1162,13 +1184,15 @@
       "category": "image-build-tools",
       "licence": "BUSL-1.1",
       "name": "Packer",
+      "reviewed": "2027-01-02",
       "status": "active",
-      "url": "https://www.packer.io/"
+      "url": "https://developer.hashicorp.com/packer"
     },
     "percona-operators": {
       "category": "database-operator",
       "licence": "Apache-2.0",
       "name": "Percona Operators",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.percona.com/software/percona-operators"
     },
@@ -1176,6 +1200,7 @@
       "category": "kubernetes-storage",
       "licence": "commercial",
       "name": "Portworx",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://portworx.com/"
     },
@@ -1183,6 +1208,7 @@
       "category": "dns-servers",
       "licence": "GPL-2.0",
       "name": "PowerDNS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.powerdns.com/"
     },
@@ -1201,6 +1227,7 @@
       "category": "open-source-virtualization",
       "licence": "AGPL-3.0",
       "name": "Proxmox Virtual Environment",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.proxmox.com/en/products/proxmox-virtual-environment/overview"
     },
@@ -1216,6 +1243,7 @@
       "category": "configuration-management",
       "licence": "Apache-2.0 and commercial",
       "name": "Puppet",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.puppet.com/"
     },
@@ -1223,6 +1251,7 @@
       "category": "fleet-gitops-and-configuration",
       "licence": "Apache-2.0",
       "name": "Fleet",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://fleet.rancher.io/"
     },
@@ -1237,6 +1266,7 @@
       "category": "dependency-updates",
       "licence": "AGPL-3.0",
       "name": "Renovate",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.renovatebot.com/"
     },
@@ -1251,6 +1281,7 @@
       "category": "kubernetes-storage",
       "licence": "Apache-2.0",
       "name": "Rook",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://rook.io/"
     },
@@ -1258,6 +1289,7 @@
       "category": "configuration-management",
       "licence": "Apache-2.0",
       "name": "Salt",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://saltproject.io/"
     },
@@ -1265,6 +1297,7 @@
       "category": "secrets-management",
       "licence": "Apache-2.0",
       "name": "Secrets Store CSI Driver",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://secrets-store-csi-driver.sigs.k8s.io/"
     },
@@ -1272,6 +1305,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "SGLang",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.sglang.ai/"
     },
@@ -1286,6 +1320,7 @@
       "category": "encrypted-files",
       "licence": "MPL-2.0",
       "name": "SOPS",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://getsops.io/"
     },
@@ -1300,7 +1335,7 @@
       "category": "certificate-authorities",
       "licence": "Apache-2.0",
       "name": "step-ca",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://smallstep.com/docs/step-ca/"
     },
@@ -1315,6 +1350,7 @@
       "category": "image-scanners",
       "licence": "Apache-2.0",
       "name": "Syft",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/anchore/syft"
     },
@@ -1322,6 +1358,7 @@
       "category": "container-optimized-hosts",
       "licence": "MPL-2.0",
       "name": "Talos Linux",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.talos.dev/"
     },
@@ -1352,6 +1389,7 @@
       "category": "infrastructure-code-documentation",
       "licence": "MIT",
       "name": "terraform-docs",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://terraform-docs.io/"
     },
@@ -1367,6 +1405,7 @@
       "category": "infrastructure-code-orchestration",
       "licence": "MIT",
       "name": "Terragrunt",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://terragrunt.gruntwork.io/"
     },
@@ -1374,6 +1413,7 @@
       "category": "infrastructure-code-orchestration",
       "licence": "MPL-2.0 and commercial",
       "name": "Terramate",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://terramate.io/"
     },
@@ -1381,6 +1421,7 @@
       "category": "infrastructure-test-frameworks",
       "licence": "Apache-2.0",
       "name": "Terratest",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://terratest.gruntwork.io/"
     },
@@ -1388,6 +1429,7 @@
       "category": "infrastructure-linters",
       "licence": "MPL-2.0",
       "name": "TFLint",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://github.com/terraform-linters/tflint"
     },
@@ -1395,6 +1437,7 @@
       "category": "gateway-api",
       "licence": "MIT",
       "name": "Traefik Proxy",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://doc.traefik.io/traefik/"
     },
@@ -1402,6 +1445,7 @@
       "category": "image-scanners",
       "licence": "Apache-2.0",
       "name": "Trivy",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://trivy.dev/"
     },
@@ -1409,6 +1453,7 @@
       "category": "secret-scanning",
       "licence": "AGPL-3.0",
       "name": "TruffleHog",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://trufflesecurity.com/trufflehog"
     },
@@ -1447,7 +1492,7 @@
       "category": "kubernetes-backup",
       "licence": "Apache-2.0",
       "name": "Velero",
-      "reviewed": "2027-01-01",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://velero.io/"
     },
@@ -1455,6 +1500,7 @@
       "category": "model-server",
       "licence": "Apache-2.0",
       "name": "vLLM",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://docs.vllm.ai/"
     },

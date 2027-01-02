@@ -382,7 +382,7 @@ and kubelet from year 2. Node failures from memory pressure stopped after that.
 | Category | Examples | What differs |
 | :--- | :--- | :--- |
 | Container runtimes | [containerd]{product=containerd}, [CRI-O]{product=cri-o} | Scope, defaults and ecosystem |
-| Managed Kubernetes | [Amazon EKS]{product=amazon-eks}, [Azure Kubernetes Service]{product=azure-kubernetes-service}, [Google Kubernetes Engine]{product=google-kubernetes-engine}, [Oracle Kubernetes Engine]{product=oracle-kubernetes-engine} | Control plane limits, upgrade model and integrations |
+| Managed Kubernetes | [Amazon EKS]{product=amazon-eks}, [Azure Kubernetes Service]{product=azure-kubernetes-service}, [Google Kubernetes Engine]{product=google-kubernetes-engine}, [OCI Kubernetes Engine]{product=oracle-kubernetes-engine} | Control plane limits, upgrade model and integrations |
 
 : Market examples of container runtimes and managed Kubernetes (December 2026)
 
